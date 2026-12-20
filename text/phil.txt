@@ -1,0 +1,1171 @@
+Philebus — Plato
+================
+ΦΙΛΗΒΟΣ
+Translation/edition: David Horan
+Language: English
+Read in Plato Scroll: https://plato-scroll.com/s/phil/
+This file: https://plato-scroll.com/text/phil.txt
+Other editions of this work:
+  - Benjamin Jowett: https://plato-scroll.com/text/phil-b.txt
+  - H.N. Fowler (Loeb, 1925): https://plato-scroll.com/text/phil-c.txt
+  - Greek text: https://plato-scroll.com/text/phil-e.txt
+  - Spanish: https://plato-scroll.com/text/phil-h.txt
+  - Floyer Sydenham, ed. Thomas Taylor (1804): https://plato-scroll.com/text/phil-g.txt
+Sources and licences: https://plato-scroll.com/attribution.html
+Numbers in [brackets] are the edition's reference loci (Stephanus, Bekker, book.line, page...). Superscript numerals refer to the Notes at the end.
+
+[11a] SOCRATES: Well, Protarchus, be clear now as to what argument you are about to accept from Philebus, and what argument of mine you are to oppose if it does not accord with your thinking. Would you like us to summarise both?
+[11b] PROTARCHUS: Yes, certainly.
+[11b] SOCRATES: So Philebus, for his part, says that what is good for every creature is enjoyment, pleasure and delight, and anything else that belongs to this class. Whereas I contend that not these, but understanding, reasoning, memory and their kindred, right opinion and true thinking, are better and more desirable than pleasure for all of those who are able to acquire them, and that they are supremely beneficial to anyone who can attain them now or in the future. Isn’t that the sort of thing we both said, Philebus?
+[11c] PL: Yes, entirely so, Socrates.
+[11c] SOCRATES: Well, Protarchus, do you accept the argument that has just been assigned to you?
+[11c] PROTARCHUS: I must accept it, since the fair Philebus has withdrawn.
+[11c] SOCRATES: In that case, should we somehow ascertain the truth about this by all possible means?
+[11c] PROTARCHUS: Yes, we should.
+[11d] SOCRATES: Well then, let us agree on something else besides this.
+[11d] PROTARCHUS: On what?
+[11d] SOCRATES: That each of us will now be attempting to indicate some state or disposition of the soul, capable of providing a happy life to all people. Is this not so?
+[11d] PROTARCHUS: This is so.
+[11d] SOCRATES: Will you say that the state is one of enjoyment, while I in turn say that it is one of understanding?
+[11d] PROTARCHUS: That’s it.
+[11d] SOCRATES: And what if some other state turns out to be better than these? In that case, if it proves to be more akin to pleasure, then both our suggestions would be inferior to the life based firmly upon that condition, while the life of pleasure would be superior to that of understanding. Is this so?
+[12a] PROTARCHUS: Yes.
+[12a] SOCRATES: But if it is more akin to understanding, would understanding be victorious over pleasure, and would pleasure be inferior? Do you say that this is now agreed? Or what do you say?
+[12a] PROTARCHUS: Well, I think so anyway.
+[12a] SOCRATES: And what about Philebus? What do you say?
+[12a] PL: It seems to me that pleasure is and will be completely victorious, but you will recognise this yourself, Protarchus.
+[12a] PROTARCHUS: Having handed the argument over to me, Philebus, you may no longer control my agreements with Socrates, or the disagreements either.
+[12b] PL: What you say is true. In fact, I now renounce it, and call the goddess herself as witness.
+[12b] PROTARCHUS: And we shall act as your supporting witnesses to the fact that you have said this. Anyway, Socrates, we should try to proceed to the next stages of our discussion, regardless of the willingness of Philebus or his wishes.
+[12c] SOCRATES: We should try, beginning with the actual goddess herself, who Philebus here says is called Aphrodite, even though her truest name is Pleasure.
+[12c] PROTARCHUS: Absolutely correct.
+[12c] SOCRATES: Protarchus, my constant awe in relation to the names of the gods is not quite human. No, it is beyond the greatest fear. So, I shall now address Aphrodite in whichever manner is dear to that goddess. However, I know that pleasure is complex, and, as I said, it is necessary to begin with that, and reflect on and consider the sort of nature it possesses. In fact, it sounds as if it is only one thing, yet it has assumed multiple forms, and these are in some way unlike one another. Yes, think about it. We say that an unrestrained person has pleasure, while someone sound-minded is also pleased by that very sound-mindedness. What is more, someone devoid of intelligence and full of stupid opinions and hopes is pleased, and yet the men of understanding take pleasure in that very understanding. Now, how could anyone say that each of these pleasures is like one another and not be regarded, quite rightly, as stupid?
+[12d] PROTARCHUS: Well, Socrates, although they arrive from opposite things, the pleasures themselves are not opposite to one another. Indeed, how could pleasure not be completely like pleasure, and how could this, of all things, not be like itself?
+[12e] SOCRATES: And, indeed, colour, my friend, is like colour. In this respect at any rate, as all being colour, it will not differ. And yet we all realise that black and white are different and happen to be completely opposite. And, of course, shape is like shape on the same basis, and as a class it is all one. However, some of its parts are completely opposite to one another, others have lots of differences, and we shall find numerous other instances of such distinctions. So, do not trust this argument which makes one out of all the complete opposites. No, I am afraid we shall find that some pleasures are the opposite of other pleasures.
+[13a] PROTARCHUS: Perhaps, but why does that harm my argument?
+[13a] SOCRATES: Because I shall maintain that, although they are unlike, you are referring to them by a different name, for you assert that all pleasures are good. Now, no one will put forward the argument that pleasures are not pleasant, but I do say that many are bad while some are good. However, you refer to them all as good, though you agree that they are not alike, if someone compels you to do so in discussion. Well then, what is the same in good and bad pleasures alike, which makes you call all pleasures good?
+[13b] PROTARCHUS: What are you saying, Socrates? Do you really think that anyone who proposes that the good is pleasure will agree with this, and then tolerate your suggestion that there are some good pleasures but others that are bad?
+[13c] SOCRATES: And yet you will state that they are not like one another, and that some are opposites.
+[13c] PROTARCHUS: But not insofar as they are pleasures.
+[13c] SOCRATES: We are carried back again to the same argument, Protarchus, and so we shall say that pleasure is not different from pleasure, and that all pleasures are alike. The examples we gave just now make no impression upon us, and we go on behaving and talking like the most inept beginners in the conduct of discourse.
+[13d] PROTARCHUS: What do you mean?
+[13d] SOCRATES: That if I copy you, and dare to defend myself by saying that the most unlike is most completely like the most unlike, I shall be forced to say the same thing as you. We shall prove worse than beginners, and our discussion will collapse and come to nought. So, let us work backwards, and perhaps we may be able to come to some agreement with one another by reverting to our original propositions.
+[13d] PROTARCHUS: How? Tell me.
+[13e] SOCRATES: Assume, Protarchus, that I in turn am being questioned by you.
+[13e] PROTARCHUS: In what way?
+[13e] SOCRATES: Take understanding, knowledge, reason, and anything else I proposed at the outset and declared to be good when I asked what good is. Now, does this argument not run into the same problem as yours?
+[13e] PROTARCHUS: How?
+[13e] SOCRATES: All the branches of knowledge taken together will seem numerous, and some of them will seem to be unlike one another. And, indeed, if some turn out somehow to be opposites, would I be a worthy dialectician now if I were to say that knowledge does not become unlike knowledge because I was afraid of that statement about opposites? Wouldn’t our discussion then be reduced to nothing, like some, and would we then be saved by something irrational?
+[14a] PROTARCHUS: No, that simply must not happen, except what you said about being saved. Anyway, the equal treatment of your argument and mine is quite acceptable. Assume there are many pleasures, and let them be unlike; and assume there are many kinds of knowledge, and let them be different.
+[14b] SOCRATES: Well, let us not conceal the difference between your concept of the good and mine. We should set them before us for all to see, and be confident that when tested in some way, they may reveal whether we should say that pleasure or understanding, or some third option, is the good. For surely we are not in competition as to whether my views will prevail over yours, or yours over mine. No, somehow we must both strive together for the supreme truth.
+[14b] PROTARCHUS: Yes, we must.
+[14c] SOCRATES: Well, let us make the issue more definite by means of consensus.
+[14c] PROTARCHUS: What issue do you mean?
+[14c] SOCRATES: One which presents a difficulty for everybody, though some meet it willingly, others on occasion unwillingly.
+[14c] PROTARCHUS: Speak more plainly.
+[14c] SOCRATES: I am referring to a natural wonder which has emerged from this discussion. Yes, saying that many things are one, and one is many, is a wonder, and it is easy to argue against anyone who proposes either argument.
+[14d] PROTARCHUS: Do you mean when someone says that I, Protarchus, am one by nature, and again that there are many of me which are opposite to one another, proposing that the same person is large and small, light and heavy, and so on, endlessly?
+[14d] SOCRATES: Protarchus, you have described the more commonplace wonders of the one and the many. But I think most people agree by now not to bother with such instances, appreciating that they are childish, facile and a considerable impediment to the arguments. Nor are we concerned with anyone who uses an argument separating the limbs and the parts of a thing, having secured agreement that they all constitute a single entity, and then argues contemptuously that he has forced us into the monstrous conclusions that the one is many and limitless, and that the many is only one.
+[14e] PROTARCHUS: Yes, Socrates, but what sort of other wonders are you referring to on this particular issue which are not commonplace and regarded as of no interest?
+[15a] SOCRATES: It arises, my boy, when someone proposes a one that is not in the realm of becoming and perishing, as were the examples we were giving just now. Indeed, this sort of one, as we were saying, is agreed to require no scrutiny. On the other hand, if someone attempts to posit man or ox or the beautiful or the good as a one, in the case of these unities and their like, the controversy associated with their division becomes extremely intense.
+[15a] PROTARCHUS: How?
+[15b] SOCRATES: Firstly, over whether we should accept that there are, in truth, units such as these. Then whether we should also accept, somehow, that each of these units – being one, always the same, with no involvement in generation or destruction – is still undeniably this single unit. In which case it is either dispersed among the things which come into being, and which are in turn limitless, or else, though this seems completely impossible, it arises whole, separate from itself, the same and one, simultaneously present in each and every thing. It is not those other contentions, Protarchus, but contentions about this sort of one and many which are responsible for utter perplexity if not properly resolved, and are responsible for excellent progress if they are.
+[15c] PROTARCHUS: So, is this the first issue we should tackle now?
+[15c] SOCRATES: Well, that is how it seems to me anyway.
+[15c] PROTARCHUS: Then take it that we shall all go along with you on this. Though perhaps it is best not to ask Philebus right now, and let the sleeping dog lie.
+[15d] SOCRATES: Very well, then. Where shall we begin this great and complex dispute about these contentious issues? Ah! What about here?
+[15d] PROTARCHUS: Where?
+[15d] SOCRATES: I think we can say that arguments about the many becoming one and the same are in circulation, in various guises, in everything that is ever said from antiquity to the present day. And this did not begin recently, nor will it ever cease. Rather, it seems to me that this sort of thing is an undying and ageless¹ characteristic of our own discourses. And when any young person first gets a taste of it, he is delighted, as though he had found some treasury of wisdom. He is inspired by pleasure, and loves to set every argument in motion, first rolling it out into its distinctions, and then kneading it into one. Then he rolls it out again and takes it apart, casting himself, first and foremost, into perplexity, followed by any of his usual associates, be they younger, older or the same age, sparing neither father nor mother, nor any other potential listener. And, indeed, he would almost involve the other animals, not only humans, since he would show no mercy even to foreigners, if only an interpreter were to be found.
+[16a] PROTARCHUS: Now, Socrates, do you not see how many of us there are, and that we are all young? Are you not afraid in case we join forces with Philebus, and attack you for slandering us? Anyway, we do know what you mean, and if there is any means or contrivance to free our discussion gently from such confusion, and discover some better method than this to approach the argument, please apply yourself to it, Socrates, and we shall follow as best we can. For it is no trivial issue which lies before us.
+[16b] SOCRATES: No, it is not, my boys, as Philebus calls you. Well, there is not, nor could there be, a better method than the method whose constant lover I am, though it has often deserted me and left me alone and perplexed.
+[16b] PROTARCHUS: What is it? Just tell us.
+[16c] SOCRATES: It is not a difficult method to describe, but it is extremely difficult to employ. Indeed, anything which has ever been discovered by means of any skill has been made evident through this method. Look, I will describe it.
+[16c] PROTARCHUS: Yes, describe it.
+[16c] SOCRATES: To me, it is evidently a gift to humanity from the gods, hurled from the realm of the gods, along with the brightest fire, by some Prometheus. And the men of old, being superior to us and dwelling closer to the gods, passed on constantly the statement that all of the things which are generally said to be are from one and many, with limit and limitlessness enshrined within them. Now, since this is how they are arranged, we should always assume that there is a single form associated with everything in each case, and we should search for that, and we shall find that it is there. Then, if we can apprehend it, we should consider two after one, if there is any second, and if not, we should consider three or some other number. And each one of those again in the same manner until we can see that the initial one is not only one, many and limitless, but also how many it is. But we should not apply the form of the limitless to the multiplicity until we can discern its entire number lying between the limitless and the one, and at that stage we may then quite readily allow each one of them to proceed towards the limitless. Now, the gods, as I said, have passed on to us this manner of enquiry, understanding, and teaching one another. But the wise men of today make one and many too quickly or too slowly in a random manner, and after one they go immediately to unlimited, and whatever is in between escapes them. And therein lies the distinction between the dialectical and disputatious approach to our discussions.
+[17a] PROTARCHUS: I think I understand much of what you are saying, Socrates, but I would still like to hear a clearer explanation of some of it.
+[17a] SOCRATES: Well, my meaning is evident, Protarchus, in the case of letters. So, understand it based upon your education in these.
+[17b] PROTARCHUS: How?
+[17b] SOCRATES: Sound which comes through the mouth of each and every person is presumably one. And then again it is also limitless in multiplicity.
+[17b] PROTARCHUS: Of course.
+[17b] SOCRATES: And we are never wiser on account of one or the other of these, neither because we know the limitless aspect of it nor the single aspect. Rather, what makes each of us literate is knowing the number of sounds and their qualities.
+[17b] PROTARCHUS: Very true.
+[17b] SOCRATES: And, indeed, it is the same thing that makes a musician.
+[17b] PROTARCHUS: How?
+[17c] SOCRATES: Well, the sound associated with this art is also presumably one in itself.
+[17c] PROTARCHUS: Yes, it must be.
+[17c] SOCRATES: However, we would propose that there is a high and low pitch, and a third which is neither. Is this so?
+[17c] PROTARCHUS: Quite so.
+[17c] SOCRATES: But you would never be wise with regard to music if you only knew these. Though if you did not know them, I can safely say that you would in a sense be worthless as a musician.
+[17c] PROTARCHUS: I would, indeed.
+[17c] SOCRATES: Rather, my friend, you would have to understand the numerical extent of the intervals of high and low sound, their quality, and the distinctions between the intervals, and the extent of the combinations which arise from these, combinations which our forefathers discovered and passed on to us, their successors, under the name harmonies. And there are ––––– 1 See Iliad viii.539 for this epithet for the gods. Socrates’ characterisation of the problem in this way underscores its seriousness. other internal responses arising in the corresponding movements of the body, which are indeed measured numerically, and, accordingly, they say should be called rhythms and measures. And we should also appreciate that all investigation of one and many must be conducted accordingly. So, once you grasp them in this way, then you become wise, and whenever you select another ‘one’ belonging to anything whatsoever, and investigate it in this way, you become knowledgeable about that. But taking the limitless aspect of each of the multiplicities will make you a second-rate thinker in every case, devoid of any reputation or esteem, since you have never turned your gaze to number in anything at all.
+[17e] PROTARCHUS: Philebus, it seems to me anyway that what Socrates said just now is excellent.
+[18a] PL: It seems so to me too. It is excellent in its own right, but why ever has this argument been presented to us now? And with what precise intention?
+[18a] SOCRATES: Well, Protarchus, Philebus is right to ask us this question.
+[18a] PROTARCHUS: He is indeed, so you had better answer him.
+[18a] SOCRATES: I shall do that, once I have explained a further detail about these particular issues. Now, if we take any ‘one’ whatsoever, we are saying that we must not look immediately to its limitless nature, but to some number. And similarly, in the opposite case, when we are compelled to apprehend the limitless first, we must not proceed to the one immediately, but discern a particular number possessing some multiplicity, and from many finish at one. Once more, let us understand what is now being described, based upon the letters of the alphabet.
+[18b] PROTARCHUS: How?
+[18b] SOCRATES: When some god, or even some divine person – the story from Egypt says his name was Theuth² – observed that sound was limitless, he first noticed the vowel sounds in the limitless, which are not one but multiple, and then other sounds which are not vowels, but can be sounded nevertheless, and that there are a number of these also. Thirdly, he distinguished what we now call mutes, and after that he divided the unsounded mutes until they were single entities, and did the same thing to the vowels and semi-vowels. Once he had understood their number, he gave the additional name ‘letter’ to each and every one of them. But observing that none of us could learn one of them just by itself without all of them, he went on to devise a bond which is one, and somehow makes them all one, and he said that there was a single skill applicable to them, and he called it grammar.
+[18d] PL: Protarchus, I now understand the interaction of these letters more clearly than the other issues, but to me there is the same defect in the argument as there was a moment ago.
+[18d] SOCRATES: Philebus, is it that you don’t see the point of all this?
+[18d] PL: Yes. Both Protarchus and I have been trying to see this for some time.
+[18d] SOCRATES: Then you have actually been trying to see something that, according to you, has been right in front of you for some time now.
+[18e] PL: How so?
+[18e] SOCRATES: Wasn’t our discussion from the outset about understanding and pleasure, and which of the two we should choose?
+[18e] PL: Yes, of course.
+[18e] SOCRATES: And, indeed, we said that each of them is one.
+[18e] PL: Certainly.
+[18e] SOCRATES: Well, this is precisely what the previous argument is asking us. How is each of them one and many? And why are they not limitless immediately, but instead, at some stage, each acquires a particular number before each of them becomes limitless?
+[19a] PROTARCHUS: Socrates has faced us with a far from trivial question, Philebus, though I do not understand the circuitous manner in which he led us here. Anyway, please consider which of us should now respond to what is asked. Now, perhaps it is ridiculous, when I have promised faithfully to take your place in the discussion, to give it back to you again because I cannot answer this question. However, I think it would be much more ridiculous if neither of us could answer. So, please consider what we should do, for Socrates seems to me to be asking whether or not there are forms of pleasure, how many there are, and what they are like. He is also asking the same questions about understanding.
+[19b] SOCRATES: What you say is very true, dear son of Callias. Yes, our previous discussion showed that if we are unable to do this in the case of anything which is one, like or the same, or in the case of their opposites, none of us will ever be of any value in any subject.
+[19c] PROTARCHUS: Socrates, it is quite likely that this is so. Now, while it is good for a wise man to know everything, his second-best course seems to lie in not forgetting himself. Well, why do I say this just now? I shall tell you. You granted this audience and your presence to all of us in order to determine what human acquisition is supreme. Indeed, when Philebus said that it is pleasure, enjoyment and delight, and everything of that sort, you disputed this and said that these are not the best. Rather, it is the other things which we are continually recalling, on purpose, in order to test both possibilities side by side in mind. You seem to be proposing that the good, which is really better than pleasure, is reason, knowledge, understanding, skill, and all that is related thereto. These we must acquire, and not those others. Well, when these two assertions were made and there was a dispute, we threatened, playfully, that we would not let you go home until these discussions had come to an end, and had been duly clarified. You went along with this and made yourself available to us for this purpose. Therefore we are saying now, just like children, that a gift rightly given cannot be taken back. So, please desist from this manner of opposing us in the present discussion.
+[19e] SOCRATES: What do you mean?
+[20a] PROTARCHUS: Casting us into perplexity, and asking questions to which we cannot give you a proper response right now. Indeed, let’s not imagine that our aim is to make us all perplexed. Rather, if we prove unable to answer, then you must do so, as that is what you promised. So decide this for yourself. Should the forms of pleasure and of knowledge be distinguished by you, or instead left alone because you are somehow able to clarify the issues under dispute in some other way, and are willing to do so?
+[20b] SOCRATES: Well, since you put it like that, I no longer expect anything dreadful, for the phrase “if you are willing” takes away all fear about anything. And besides this, I think that one of the gods has given me a reminder to help us.
+[20b] PROTARCHUS: A reminder of what?
+[20b] SOCRATES: Of certain arguments about pleasure and understanding which I once heard a long time ago, whether in a dream or whilst awake. I now realise that they said that the good was neither of these, but a third entity, different from them and better than both of them. And, indeed, if this were now to become evident to us, then pleasure would be deprived of its victory, since the good would no longer be the same as pleasure, would it?
+[20c] PROTARCHUS: Quite so.
+[20c] SOCRATES: And as I see it, we shall no longer need this distinction between the forms of pleasure, but that will become even clearer as we go on.
+[20c] PROTARCHUS: That is very well expressed. Keep discussing it like that.
+[20c] SOCRATES: Well, let us agree on a few more little details first.
+[20c] PROTARCHUS: What sort of details? ––––– 2 Theuth was the Egyptian god of the moon, knowledge, wisdom, writing, hieroglyphics, etc. He was often depicted with the head of an ibis.
+[20d] SOCRATES: Whether that which holds the rank of good is necessarily perfect or imperfect.
+[20d] PROTARCHUS: Surely, Socrates, it is the most perfect of all things?
+[20d] SOCRATES: What about this? Is the good sufficient?
+[20d] PROTARCHUS: How could it not be? Yes, in this regard it exceeds everything else there is.
+[20d] SOCRATES: Indeed, I believe it is imperative to state that whatever recognises the good, pursues and desires it, and wishes to capture and acquire it for itself, and thinks of nothing else except whatever also achieves good.
+[20d] PROTARCHUS: It’s not possible to contradict that.
+[20e] SOCRATES: Well, let us consider the life of pleasure and the life of understanding, and judge them by looking at each on its own.
+[20e] PROTARCHUS: How do you mean?
+[20e] SOCRATES: Let there be no understanding in the life of pleasure, and no pleasure in the life of understanding. For if either of them is the good, it must not stand in further need of anything else at all. And if either of them turns out to be deficient, presumably that is not yet the true good, according to us.
+[21a] PROTARCHUS: No. How could it be?
+[21a] SOCRATES: Now, shall we try testing them out on you?
+[21a] PROTARCHUS: Yes, certainly.
+[21a] SOCRATES: Then answer some questions.
+[21a] PROTARCHUS: Just ask.
+[21a] SOCRATES: Protarchus, would you consent to live your entire life enjoying the greatest pleasures?
+[21a] PROTARCHUS: Yes, why not?
+[21a] SOCRATES: And do you think you would still lack something if this life was yours entirely?
+[21a] PROTARCHUS: Not at all.
+[21a] SOCRATES: Are you sure you wouldn’t need to understand, reason, and work out what was needed, and that sort of thing?
+[21b] PROTARCHUS: But why? Surely I would have everything once I had enjoyment.
+[21b] SOCRATES: So, if you lived like this, would you always enjoy the utmost pleasure throughout life?
+[21b] PROTARCHUS: Why not?
+[21b] SOCRATES: And yet, without acquiring reason, memory, knowledge and true opinion, you must firstly, I presume, be ignorant of the very fact that you are enjoying or not enjoying, since you are devoid of all understanding.
+[21b] PROTARCHUS: I must.
+[21c] SOCRATES: And, indeed, since you have not acquired memory either, you would be unable to remember what you once enjoyed, and no memory whatsoever would remain of the pleasure you experience in any moment. What’s more, when there is enjoyment, you could not form the opinion that you are enjoying something since you have not acquired true opinion. And without calculation, you could not work out what you would enjoy in the future. Your life would not be the life of a man, but of some jellyfish or of sea creatures whose bodies are encased in shells. Are these the facts, or are there alternatives we can consider?
+[21d] PROTARCHUS: No. How could there be?
+[21d] SOCRATES: Well now, do we want a life like that?
+[21d] PROTARCHUS: This last argument has, for the moment, rendered me totally speechless, Socrates.
+[21d] SOCRATES: Let us not give up just yet. We should turn to the life of reason, and consider that.
+[21d] PROTARCHUS: What sort of life do you mean?
+[21d] SOCRATES: It arises if one of us agrees to live in possession of understanding, reason, knowledge and a complete memory of everything, but with no participation, large or small, in pleasure or pain either, but totally devoid of all such experience.
+[21e] PROTARCHUS: Neither of these lives would ever be attractive to me, Socrates, nor I imagine to anyone else.
+[22a] SOCRATES: And what about the composite, Protarchus, a combination formed by mixing the two?
+[22a] PROTARCHUS: Do you mean a combination of the life of pleasure and the life of reason and understanding?
+[22a] SOCRATES: Yes, that’s the sort of thing I mean.
+[22a] PROTARCHUS: Surely everyone would choose that kind of life in preference to the other two. There will be no exceptions.
+[22a] SOCRATES: Now, do we understand what the consequence is for the propositions we are discussing?
+[22b] PROTARCHUS: Yes, certainly. Three lives have been proposed, two of which are not adequate or desirable for man or any other creature.
+[22b] SOCRATES: And isn’t it obvious at this stage that neither of these two lives actually held the good? If one of them did, it would be adequate and complete and desirable to any plants or animals which were capable of living their entire lives in that way. And if any of us chose any other, his choice would be opposed to the nature of the truly desirable, and it would be made unwillingly, under ignorance or some unfortunate compulsion.
+[22b] PROTARCHUS: So it seems, anyway.
+[22c] SOCRATES: Then, I think we have said enough to show that Philebus’ goddess should not be regarded as the same as the good.
+[22c] PL: Yes, Socrates. But your reason is not the good either, since presumably the same objections apply.
+[22c] SOCRATES: Perhaps this is so, Philebus, in the case of my reason. But I think it is somehow different for the true and divine reason. Now, I shall not yet claim first place for reason over the combined life, so we must look at second place and decide what to do about that. Indeed, one of us will probably claim that the basis of this combined life is reason, and the other that it is pleasure, and so, although neither of these two would be the good, perhaps we might appreciate that one of them is the basis of the good. Now, on this issue I would argue more intensely against Philebus, that in the case of this mixed life, the acquisition which renders this life preferable and good – an acquisition which is kindred to it and resembles it – is not pleasure but reason. And on this account, pleasure could never be said to have a true claim to first or second place. No, it is further back than third, if my reasoning is now to be trusted.
+[22e] PROTARCHUS: Well, Socrates, it seems to me that pleasure has now fallen, as if struck down by your present arguments as it battled for first place. Reason, on the other hand, seems to have acted wisely when it did not claim primacy, for the same thing would have happened to it. But if pleasure were now deprived entirely of second place, it would suffer a disgrace in the eyes of its own lovers, for it would no longer appear quite so beautiful even to them.
+[23a] SOCRATES: In that case, is it not better to leave it alone rather than subjecting it to the pain of intense scrutiny and cross-examination?
+[23a] PROTARCHUS: You are talking nonsense, Socrates.
+[23b] SOCRATES: Is that because I am proposing something impossible, namely that pleasure experiences pain?
+[23b] PROTARCHUS: That’s not the only reason. You are also forgetting that none of us will ever let you go until you have brought the discussion of these matters to a conclusion.
+[23b] SOCRATES: Oh, dear Protarchus, then a lengthy discussion lies ahead, while the current issue is hardly an easy one either. Indeed, it also appears that we need another means of securing second place for reason, different weaponry from the previous arguments, though perhaps some will be the same. Is this what we must do?
+[23b] PROTARCHUS: Yes, we must.
+[23c] SOCRATES: But we should try to be careful about where we propose to begin.
+[23c] PROTARCHUS: What do you mean?
+[23c] SOCRATES: Let us divide everything that is now in the universe into two, or better still, if that is alright, into three.
+[23c] PROTARCHUS: On what basis would you propose to do this?
+[23c] SOCRATES: Let us take some elements from our present arguments.
+[23c] PROTARCHUS: Of what kind?
+[23c] SOCRATES: I believe we said that the god revealed the limited, and also the limitless, in things that are.
+[23c] PROTARCHUS: Yes, certainly.
+[23d] SOCRATES: Well, let’s propose these as two of our forms, and the third combines both of them into one. But it does seem that I am a comical fellow when it comes to defining and enumerating forms.
+[23d] PROTARCHUS: My goodness, what are you saying?
+[23d] SOCRATES: It appears to me that a fourth kind is also required.
+[23d] PROTARCHUS: Tell us what it is.
+[23d] SOCRATES: Note the cause of the commingling of these with one another, and grant me that as the fourth in addition to the other three.
+[23d] PROTARCHUS: Would you not also need a fifth element which is able to separate them?
+[23d] SOCRATES: Perhaps, but I do not think we actually need it right now. However, I presume you will forgive me if I do go after a fifth kind, should that prove necessary.
+[23e] PROTARCHUS: Of course.
+[23e] SOCRATES: Well then, having first separated three of the four, and noted that two of these are each multiple as they are split up and dispersed, let us make each of them one again, and try to understand how each was ever both one and many.
+[23e] PROTARCHUS: If you could tell me about them a little more clearly, perhaps I might follow you.
+[24a] SOCRATES: Well, I mean that the two which I am proposing are the same as the two we mentioned just now – the limitless and that which has limit – and I shall try to explain that the limitless is, in some way, many. That which has limit can wait.
+[24a] PROTARCHUS: Yes, let it wait.
+[24a] SOCRATES: Now, think about this. Indeed, what I am asking you to consider is controversial and difficult, but consider it nevertheless. First ask whether you could ever discern any limit to hotter and colder, or whether the greater and the lesser which resides within these kinds themselves would never allow any end to come about, as long as more and less are present. Indeed, if an end were to come about, the more and less would be finished.
+[24b] PROTARCHUS: What you say is very true.
+[24b] SOCRATES: However, we say that both the greater and the lesser are always present in the hotter and the colder.
+[24b] PROTARCHUS: Very much so.
+[24b] SOCRATES: Then our argument shows that these two are always without an end. And surely, since they have no end, they are entirely limitless.
+[24b] PROTARCHUS: Yes, it shows that quite strongly, Socrates.
+[24c] SOCRATES: Now, you have answered very well, dear Protarchus, and have reminded me that the word strongly, which you have just uttered, and the word weakly, have the same force as ‘more’ and ‘less’. Indeed, wherever they are present they do not allow a specific quantity to exist, but they always make activities stronger rather than weaker, or the other way around, and give rise to more and to less, but they eliminate specific quantity. For as we just said, if they did not eliminate quantity, but allowed quantity and measure to arise where greater, lesser, stronger and weaker are situated, these classes themselves would disappear from the very positions they occupied. Indeed, they would no longer be hotter or colder once they had acquired quantity, for hotter is constantly advancing and does not stand still, and the same applies to colder. But quantity is fixed and has stopped advancing. So, based upon this argument, hotter, and its opposite too, turn out to be limitless.
+[24d] PROTARCHUS: So it appears anyway, Socrates. But as you say, this is not easy to follow. And perhaps going over it again and again may demonstrate that questioner and respondent are in quite close agreement.
+[24e] SOCRATES: Yes, that is a good suggestion, and we should try to do that. But first consider whether we shall accept a particular characteristic of the nature of the limitless, so that we do not make the discussion too lengthy and detailed.
+[24e] PROTARCHUS: What sort of characteristic do you mean?
+[24e] SOCRATES: Whatever appears to us to become more and less, or involves strength and mildness, or excess and everything of that sort, should all be placed in the limitless as though it were a single kind. This is based on our previous argument that whatever is split up and dispersed should be brought together, and its single nature indicated, as best we can. Do you remember?
+[25a] PROTARCHUS: I remember.
+[25a] SOCRATES: Again, whatever does not involve these but involves all their opposites – first, the equal and equality, and after the equal, the double, and any relation of number to number or measure to measure – all of these should be counted among the limited. This would appear to be our best approach. What do you think?
+[25b] PROTARCHUS: Yes, very properly, Socrates.
+[25b] SOCRATES: Very well. But what about the third kind, the mixture of these two? What characteristic shall we say that this possesses?
+[25b] PROTARCHUS: I think you are also going to answer that question for me.
+[25b] SOCRATES: A god will certainly answer, if one of the gods happens to hear my prayers.
+[25b] PROTARCHUS: Then pray, and watch.
+[25b] SOCRATES: I am watching, Protarchus, and it seems to me that one of them has befriended us just now.
+[25c] PROTARCHUS: What do you mean? And what evidence have you?
+[25c] SOCRATES: I shall answer of course, but please follow my argument.
+[25c] PROTARCHUS: Just speak.
+[25c] SOCRATES: We described something as hotter and colder just now. Is this so?
+[25c] PROTARCHUS: Yes.
+[25c] SOCRATES: Now add drier and wetter to these, also greater and lesser, faster and slower, larger and smaller, and whatever we previously included in the single nature which involves more and less.
+[25d] PROTARCHUS: Do you mean the nature which is limitless?
+[25d] SOCRATES: Yes. And combine this in turn with the offspring of the limited.
+[25d] PROTARCHUS: What offspring?
+[25d] SOCRATES: I am referring to the nature of the limited, which we should also have drawn into a unity just now, just as we did with the limitless. We did not do so, but perhaps we shall get the same result, if the latter nature is made evident by drawing the other two into a unity.
+[25d] PROTARCHUS: What nature? What do you mean?
+[25d] SOCRATES: The nature which contains equal and double, and whatever prevents opposites from differing from one another, and renders them symmetric and harmonious by introducing number.
+[25e] PROTARCHUS: I understand. I think you mean that when these are mixed, certain products arise as a consequence in each case.
+[25e] SOCRATES: Yes, your understanding is correct.
+[25e] PROTARCHUS: Keep going.
+[25e] SOCRATES: Well, in the case of disease, doesn’t the proper combining of these opposites produce a healthy nature?
+[26a] PROTARCHUS: Yes, certainly.
+[26a] SOCRATES: And in the case of high and low pitch, and fast and slow, which are limitless, the same products arise. And once limit is brought about, the combinations establish all of music in perfection. Is this so?
+[26a] PROTARCHUS: Absolutely.
+[26a] SOCRATES: And, indeed, if the combinations arise where there is cold or heat, having removed the excessive and limitless, they at the same time brought about measure and symmetry.
+[26a] PROTARCHUS: Yes, indeed.
+[26b] SOCRATES: Don’t the seasons and all the other beauties of our world arise from this commingling of the limitless with whatever has limit?
+[26b] PROTARCHUS: It must be so.
+[26b] SOCRATES: Yes. And there are countless other instances which I omit mentioning, such as beauty and strength in addition to health, and also the countless different and varied beauties of the soul. For this goddess, noble Philebus, beholding for herself the insolence and general vice of everyone without any limit on the pleasure or gratification among them, introduced law and order, which do possess limit. You may say that she afflicted us, but I would say the opposite. She saved us. Is this how it seems to you, Protarchus?
+[26c] PROTARCHUS: Socrates, this is very much to my way of thinking.
+[26c] SOCRATES: Well, you may notice that I have now described these three.
+[26c] PROTARCHUS: Yes, I think I can see that. Indeed, you seem to be saying that the limitless is one, and the limit in things is second and is also one. However, I do not quite understand what you wish to designate as third.
+[26c] SOCRATES: Yes, no wonder. The sheer scale of the third class has overwhelmed you. However, the limitless class also demonstrated multiplicity, and yet it turned out to be one, as it was stamped with the mark of the class of more, and its opposite.
+[26d] PROTARCHUS: True.
+[26d] SOCRATES: Nor indeed did we make difficulties by saying that the limited neither involved multiplicity, nor was it one by nature.
+[26d] PROTARCHUS: No, why would we?
+[26d] SOCRATES: There is no reason at all. But assume that I regard the third as the entire offspring of the other two, taken as one, a product brought into being from the measures which are generated along with the limited.
+[26d] PROTARCHUS: I understand.
+[26e] SOCRATES: Well now, besides these three we should also consider the fourth class we mentioned earlier. Let’s share the enquiry. Ask yourself whether it is necessary that everything which comes into being is generated because of some cause.
+[26e] PROTARCHUS: I think so, for how could it come into being without a cause?
+[26e] SOCRATES: But doesn’t the nature of the maker differ from the cause in nothing except its name, and should the maker and the cause properly be described as one?
+[26e] PROTARCHUS: Correct.
+[27a] SOCRATES: And, indeed, we shall also find that what is made is, in turn, different in nothing except name from ‘what comes into being’. Is this so?
+[27a] PROTARCHUS: It is so.
+[27a] SOCRATES: Now, isn’t it natural that the maker always leads, while what is made follows that by coming into being?
+[27a] PROTARCHUS: Certainly.
+[27a] SOCRATES: So, the cause, and whatever serves the cause in the productive process, are different and not the same.
+[27a] PROTARCHUS: Of course.
+[27a] SOCRATES: Therefore, whatever comes into being and whatever everything arises from provide us with the three classes.
+[27a] PROTARCHUS: They do, indeed.
+[27b] SOCRATES: And, indeed, we say that the fourth which produces all these is the cause, since we have adequately demonstrated that it is different from them.
+[27b] PROTARCHUS: Yes, it is different.
+[27b] SOCRATES: Well, now that the four have been distinguished, it is a good idea to list them in sequence as a reminder of each one.
+[27b] PROTARCHUS: Of course.
+[27b] SOCRATES: Then I place the limitless first, the limited second, and the mixed-being produced from these, third. And would it be a mistake to say that the cause of the mixing and production is the fourth?
+[27c] PROTARCHUS: No, how could it be?
+[27c] SOCRATES: Well then, what is our next topic of discussion, and what consideration brought us to these issues? Wasn’t it this? We were deciding whether the second-best life should consist of pleasure or understanding. Wasn’t that it?
+[27c] PROTARCHUS: Yes, that was it.
+[27c] SOCRATES: However, since we have now made this four-fold distinction, perhaps we may be better able to finalise the decision about first and second place, which was of course the first issue we disagreed about.
+[27c] PROTARCHUS: Perhaps.
+[27d] SOCRATES: So come on, we awarded the victory to the mixed life of pleasure and understanding. Is this what we did?
+[27d] PROTARCHUS: It was.
+[27d] SOCRATES: Shouldn’t we look at this life and what it is, and which class it belongs to?
+[27d] PROTARCHUS: Why not?
+[27d] SOCRATES: And we shall say, I presume, that it is part of the third class, for this does not consist of just two elements, but of the sum of all that is limitless, bound by limit. On this basis it is appropriate that this victorious mixed life should be part of that category.
+[27d] PROTARCHUS: Yes, you are quite right.
+[27e] SOCRATES: Very well. But, Philebus, what about your life of pleasure which is unmixed? In which of the classes we mentioned should it properly be included? But before you tell us, let me ask this question.
+[27e] PL: Just ask.
+[27e] SOCRATES: Do pleasure and pain have limit, or are they in the class involving both more and less?
+[27e] PL: Yes, pleasure involves more, Socrates, for it would not be entirely good unless it happened by nature to be limitless in extent and in intensity.
+[28a] SOCRATES: Nor would pain be entirely bad, Philebus, so we should look for something other than the limitless nature of pleasure, in order to furnish it with some part of good. So you may include these two among the classes of limitless things. But, Protarchus and Philebus, into which of the classes we mentioned may we now, without impiety, place understanding, knowledge and reason? Yes, I think there is a lot at stake if we do not get the answer to this question right.
+[28b] PL: Now you are exalting your own god, Socrates.
+[28b] SOCRATES: Yes, and you are exalting your own goddess, my friend. Nevertheless, the question must be answered.
+[28b] PROTARCHUS: What Socrates is saying to you is right, Philebus, and you should do as he says.
+[28b] PL: Didn’t you volunteer to speak on my behalf, Protarchus?
+[28b] PROTARCHUS: I did, indeed. But now I am a bit perplexed, Socrates, and I need you yourself to act as our spokesman, so that we don’t miss the point and make some inappropriate statement about your contestant for second place.
+[28c] SOCRATES: I should do as you say, Protarchus, as you are not making a difficult request. But did I really upset you with that playful exaltation, as Philebus calls it, when I asked what sort of class reason and knowledge should be in?
+[28c] PROTARCHUS: You certainly did, Socrates.
+[28c] SOCRATES: Anyway, it is easy to answer, for all of the wise concur, in genuine self-exaltation, that reason is our lord of heaven and earth. And perhaps they are right. But we may carry out a more lengthy investigation of the class itself, if you wish.
+[28d] PROTARCHUS: Proceed as you wish, Socrates! Regardless of the length, you will not bore us.
+[28d] SOCRATES: Well said! Let us begin by repeating this question.
+[28d] PROTARCHUS: What question?
+[28d] SOCRATES: Whether we should say, Protarchus, that this so-called universe and everything else is ruled by an irrational and random power, and that things happen by chance, or conversely as our predecessors said, that it is governed by reason and ordered by a wonderful understanding.
+[28e] PROTARCHUS: It’s you, Socrates, who is wonderful. But the two accounts have nothing in common. I see the first option sounds quite irreverent to me. However, the statement that reason brings order to everything is worthy of the ordered vision of the universe, and sun, moon and stars, and the revolving heavens, and I myself would never say nor even think anything else about them.
+[29a] SOCRATES: Well, is this what you want? Should we agree with our predecessors and join them in declaring that these things are so, not merely speaking the words of others in safety, but sharing the danger and partaking of the abuse whenever a clever man says that the universe is not ordered like this, but is disordered?
+[29a] PROTARCHUS: Yes. What else could I want?
+[29a] SOCRATES: Then come on and think about the argument we are facing here.
+[29a] PROTARCHUS: Please explain.
+[29a] SOCRATES: I presume we realise that fire, water, air and earth – which storm-battered sailors call land – are involved in the formation of the physical nature of all creatures.
+[29b] PROTARCHUS: Very much so, and we are truly being battered by the perplexities of the current argument.
+[29b] SOCRATES: Now, there is something you should understand about these constituents of our nature.
+[29b] PROTARCHUS: What is it?
+[29b] SOCRATES: That the portion of each of these elements in us is small, mundane, and not at all pure, and does not possess the power worthy of its nature. Let’s take a single example, but it is the same for them all. For instance, there is fire in us and also fire in the universe.
+[29b] PROTARCHUS: Of course.
+[29c] SOCRATES: Now, the portion in us is small, weak and insignificant, while the fire in the universe is wondrous in extent, in beauty, and all the power associated with fire.
+[29c] PROTARCHUS: Yes. What you say is very true.
+[29c] SOCRATES: Well then, is the universal fire sustained, given existence and augmented by the fire within us? Or is it the other way around, that the fire in you and in me and in the other creatures derives everything from the universal?
+[29c] PROTARCHUS: This question is not even worthy of a reply.
+[29d] SOCRATES: Correct. And I imagine you will say the same thing about the earth which is here in the creatures and the earth in the universe, and will answer likewise in the case of all of the other elements I asked you about a little earlier. Would you reply in this way?
+[29d] PROTARCHUS: Well, could anyone answer differently and still appear sane?
+[29d] SOCRATES: Hardly anyone at all. But follow this next point. When we see all the elements we mentioned combined into one, don’t we call it a body?
+[29d] PROTARCHUS: Of course.
+[29e] SOCRATES: Now, understand that the same applies to what we call the universe, which is composed of the same elements and would, therefore, I suppose, be a body on the same basis.
+[29e] PROTARCHUS: Absolutely correct.
+[29e] SOCRATES: And are our bodies sustained by this body, or is it sustained by ours? And has it acquired and does it possess whatever we ascribed to them just now?
+[29e] PROTARCHUS: That, Socrates, is another question which is not worth asking.
+[30a] SOCRATES: Well then, is this next question worth asking? What do you think?
+[30a] PROTARCHUS: What is the question?
+[30a] SOCRATES: Wouldn’t we say that our body has a soul?
+[30a] PROTARCHUS: Obviously we would.
+[30a] SOCRATES: But where, my dear Protarchus, did it get it, unless the body of the universe – a body which has the same as our body but in far greater beauty – is also ensouled?
+[30a] PROTARCHUS: Obviously there is nowhere else it could come from, Socrates.
+[30a] SOCRATES: Now, Protarchus, in the case of the four classes – limit, limitless, their combination and the causal class – I presume we realise that this fourth, present in everything, furnishing us with soul, producing regimen and exercise for the body when it falls ill, is called extensive and multifaceted wisdom when we hear of it in other instances. But do we believe that when these same four are present in the whole universe on a large scale, and, what is more, in greater beauty and purity, this wisdom would fail to generate a beautiful and hallowed nature among them?
+[30c] PROTARCHUS: That would not be at all reasonable.
+[30c] SOCRATES: Well, if that is invalid, we had better go with the other account which suggests, as we have often said, that there is extensive limitlessness in the universe, sufficient limit, and an extraordinary cause which governs them, ordering and arranging the years, seasons and months, which may rightly be referred to as wisdom and reason.
+[30c] PROTARCHUS: Rightly so, indeed.
+[30c] SOCRATES: But there could never be wisdom and reason without soul.
+[30c] PROTARCHUS: There could not.
+[30d] SOCRATES: Then, you will say that there is a lordly soul in the nature of Zeus, and lordly reason is engendered through the power of the cause, while in other gods there are other glories, and each of them likes to be described accordingly.
+[30d] PROTARCHUS: Very much so.
+[30d] SOCRATES: Now, Protarchus, do not imagine that this statement we have made is some trifle. No, it lends support to those people of old who said that reason always rules the universe.
+[30d] PROTARCHUS: Yes, it does indeed.
+[30d] SOCRATES: And, in fact, it has provided an answer to my query, by saying that of the four classes, reason belongs to the one which we referred to as the cause of everything. I presume that you have got our answer to the question at this stage.
+[30e] PROTARCHUS: Yes I have, and it is most satisfactory, though I did not realise you were answering me.
+[30e] SOCRATES: Indeed, Protarchus, playfulness sometimes brings relief from seriousness.
+[30e] PROTARCHUS: Well put.
+[31a] SOCRATES: Surely, my friend, we have now explained quite plausibly the class to which reason belongs, and the power it possesses.
+[31a] PROTARCHUS: Yes, certainly.
+[31a] SOCRATES: And, indeed, the class to which pleasure belongs was evident in like manner some time ago.
+[31a] PROTARCHUS: Very much so.
+[31a] SOCRATES: So, let us also recall some facts about both. Reason was akin to a cause, and fitted that class quite well, while pleasure itself was limitless, and belonged in the class which does not possess beginning, middle or end within itself, from itself, nor will ever do so.
+[31b] PROTARCHUS: We shall remember. Indeed, how could we forget?
+[31b] SOCRATES: Now, the next thing we need to do is see what each of them reside in, and what condition causes them to arise when they do arise. Let us take pleasure first since we examined its class first. Let us do the same with these questions. However, we could never examine pleasure adequately in isolation from pain.
+[31b] PROTARCHUS: Well, if it is necessary to proceed in that way, let’s proceed in that way.
+[31b] SOCRATES: Does the generation of these appear to you as it does to me?
+[31c] PROTARCHUS: How is that?
+[31c] SOCRATES: It appears to me that, by nature, pleasure and pain both arise at the same time in the combined class.
+[31c] PROTARCHUS: But Socrates, my friend, please remind us which of the four classes, from our earlier discussion, you wish to designate as ‘combined’.
+[31c] SOCRATES: Well, you’re a wonder! I’ll do the best I can.
+[31c] PROTARCHUS: Well said.
+[31c] SOCRATES: Well, we should regard the ‘combined’ as the third of the classes we mentioned.
+[31c] PROTARCHUS: Is it the one you listed after the limitless and limit, and in which, I think, you placed health and harmony?
+[31c] SOCRATES: Excellent! Now give me your closest attention.
+[31c] PROTARCHUS: Speak on.
+[31d] SOCRATES: Then, I claim that when harmony is disrupted in us living creatures, then a disruption of our natural state and a generation of pain arise at the same time.
+[31d] PROTARCHUS: Quite likely.
+[31d] SOCRATES: But if harmony is again restored and it returns to its own nature, we should say that pleasure arises, if we must speak on a vast subject briefly and most hastily.
+[31e] PROTARCHUS: I do think that what you are saying is correct, Socrates, but let’s try to describe these particular issues more clearly.
+[31e] SOCRATES: Aren’t the commonplace and obvious instances somehow easiest to understand?
+[31e] PROTARCHUS: What instances?
+[31e] SOCRATES: Is hunger, in a sense, a disruption and a pain?
+[31e] PROTARCHUS: Yes.
+[31e] SOCRATES: And is eating, and being filled once more, a pleasure?
+[31e] PROTARCHUS: Yes.
+[32a] SOCRATES: Thirst, for its part, is a disturbance and a pain, while pleasure is the ability of a liquid to replenish what has dried out. Again, the unnatural dispersal and dissolution which are the effects of heat is a pain, while the natural restoration and cooling is a pleasure.
+[32a] PROTARCHUS: Yes, certainly.
+[32a] SOCRATES: Also, the unnatural congealing of the fluids in a creature due to cold is a pain, whereas their dispersal and return to their former state, the natural course, is a pleasure. And in short, consider whether it would be reasonable for someone to say that when the natural form of limit and limitless, which as we said earlier constitutes an ensouled being, is disrupted, this disruption is a pain, while the restoration of them all once more, back to the course of their own being, is a pleasure.
+[32b] PROTARCHUS: Good. That sounds to me like a fair summary.
+[32b] SOCRATES: Then, may we propose that either of these experiences constitutes one form of pleasure and of pain?
+[32b] PROTARCHUS: We may.
+[32c] SOCRATES: Also, let us propose that there is expectation of these experiences by the soul itself, the sweet and confident anticipation prior to the pleasures, and the fear and anxiety prior to the pains.
+[32c] PROTARCHUS: Yes, and this is a different form of pleasure and pain, which arises in the soul itself independently of the body, through anticipation.
+[32c] SOCRATES: Your understanding is correct. For in these instances, in my opinion, I believe that each arises in a pure form, and seemingly are not mixtures of pleasure and pain. So, it will be evident, in the case of pleasure, whether the entire class is desirable, or whether we should say this about one of the other classes we mentioned, rather than about pleasure and pain. In which case, pleasure and pain, just like hot and cold and everything of that sort, should sometimes be desired and sometimes not, as they are not actually good, though some of them, on occasion, assume the nature of things that are good at the time.
+[32d] PROTARCHUS: You are quite right to say that we should work through the difficulty we are now pursuing in this sort of manner.
+[32e] SOCRATES: Well, let’s agree on something first, that if what was said is indeed the case, and pain is disruptive while pleasure is restorative, we should also reflect upon the absence of disruption and restoration, and the precise state of each living creature under such circumstances. Think hard about this, and then respond. Isn’t it inescapable that the creature, at that particular time, experiences neither pleasure nor pain to any degree?
+[32e] PROTARCHUS: Yes, it must be so.
+[33a] SOCRATES: Isn’t such a condition a third option for us besides those of pleasure and pain?
+[33a] PROTARCHUS: Of course.
+[33a] SOCRATES: Well, try to remember this as we proceed, for it is quite significant for our decision about pleasure whether we remember this or not. And we should say a little more about it if you have no objection.
+[33a] PROTARCHUS: Tell me.
+[33a] SOCRATES: Note that there is nothing to prevent someone, who has chosen the life of understanding, from living in this manner.
+[33b] PROTARCHUS: Do you mean living without either pleasure or pain?
+[33b] SOCRATES: Yes. For it was stated, I believe, in the comparison of lives, that the person who chooses the life of reason and understanding must not experience pleasure to any degree.
+[33b] PROTARCHUS: Yes, that is certainly what was said.
+[33b] SOCRATES: Therefore, he would live like this, and it would not be surprising if it proved to be the most divine of the lives.
+[33b] PROTARCHUS: Yes, as it is quite unlikely that the gods experience either pleasure or its opposite.
+[33b] SOCRATES: Most unlikely indeed, as it would be quite unbecoming for them to experience either. However, we shall consider this again later, if it is relevant to our discussion, and we shall add it to the evidence that reason should have second place, if we cannot do so for first place.
+[33c] PROTARCHUS: A very appropriate suggestion.
+[33c] SOCRATES: And, indeed, the other form of pleasure, which we said belongs to the soul itself, comes into being entirely through memory.
+[33c] PROTARCHUS: How?
+[33c] SOCRATES: It seems we must first understand what precisely memory is, and may even have to understand perception before memory, if all of these related issues are to become clearer to us in an appropriate manner.
+[33d] PROTARCHUS: How do you mean?
+[33d] SOCRATES: Take the case of the experiences of our body. Some of these are extinguished within the body before they arrive at the soul, leaving soul unaffected, while others proceed through both body and soul, engendering a sort of vibration which is particular to each but common to both.
+[33d] PROTARCHUS: Very well.
+[33d] SOCRATES: Now, in the case where the experiences do not proceed through both body and soul, would we say that the soul is unaware, while, on the other hand, when they do involve both, shall we be quite right to say that it is not unaware?
+[33e] PROTARCHUS: This must be so.
+[33e] SOCRATES: However, you should certainly not assume that I am saying that the unawareness somehow produces forgetfulness in this case. Indeed, forgetfulness is the departure of a memory, which in the case we are describing has not yet arisen. And it would be strange to speak of the loss of something which is not, and has not yet come into existence. Is that so?
+[33e] PROTARCHUS: Of course.
+[33e] SOCRATES: Then you should just change the names.
+[33e] PROTARCHUS: In what way?
+[33e] SOCRATES: Rather than saying that the soul is ‘unaware’ when it is not affected by the vibrations associated with the body, let’s use the term ‘insensible’ for what we now call forgetting.
+[34a] PROTARCHUS: I understand.
+[34a] SOCRATES: On the other hand, the coming together of body and soul in a single experience, where they are also moved together, is a movement which, for its part, could appropriately be referred to by the name ‘perception’.
+[34a] PROTARCHUS: Very true.
+[34a] SOCRATES: So, do we now understand what we mean when we use the term perception?
+[34a] PROTARCHUS: Of course.
+[34a] SOCRATES: So, anyone who says that memory is the preservation of perception would, in my view, be quite right to say so.
+[34b] PROTARCHUS: Yes, correct indeed.
+[34b] SOCRATES: And don’t we say that recollection is different from memory?
+[34b] PROTARCHUS: Perhaps.
+[34b] SOCRATES: Are they not different in the following way?
+[34b] PROTARCHUS: What way?
+[34b] SOCRATES: When the soul itself, without use of the body, retrieves within itself as best it can whatever it once experienced along with the body, presumably we say that it is then recollecting. Is this so?
+[34b] PROTARCHUS: It certainly is.
+[34b] SOCRATES: And, indeed, when memory of either a perception or piece of knowledge has been lost, and the soul itself digs it up again within itself all these occurrences are also called recollections, I presume.
+[34c] PROTARCHUS: You are right.
+[34c] SOCRATES: Now, the reason we have said all this is as follows.
+[34c] PROTARCHUS: Tell me.
+[34c] SOCRATES: So that we may understand the pleasure of the soul without body as comprehensively and clearly as we can, and also its desire at the same time. Indeed, through these two it seems that both will be clarified.
+[34c] PROTARCHUS: In that case, Socrates, we should discuss them next.
+[34c] SOCRATES: It seems that our investigation must involve a lot of discussion about the origin of pleasure and every form it has, and, indeed, it appears the first thing we must understand is what desire is and where it arises.
+[34d] PROTARCHUS: Then let’s investigate it, for we have nothing to lose.
+[34d] SOCRATES: We do have something to lose, Protarchus. If we find what we are now looking for, we lose our perplexity about these very matters.
+[34d] PROTARCHUS: You are right to remind us, but now let’s try to address the next issues.
+[34e] SOCRATES: Didn’t we say just now that hunger and thirst, and numerous other things of that sort, were desires?
+[34e] PROTARCHUS: Most definitely.
+[34e] SOCRATES: So, what precisely is the sameness we look to, whereby we call them by one name though they differ so much?
+[34e] PROTARCHUS: By Zeus, Socrates, that question may not be easy to answer, but it deserves a response nonetheless.
+[34e] SOCRATES: Then let’s resume the discussion again from there, based on the same examples.
+[34e] PROTARCHUS: From where?
+[34e] SOCRATES: We say, do we not, that someone is thirsty?
+[34e] PROTARCHUS: Of course.
+[34e] SOCRATES: And does this mean that he is empty of something?
+[34e] PROTARCHUS: Indeed.
+[34e] SOCRATES: Now, is thirst a desire?
+[34e] PROTARCHUS: Yes, a desire for drink.
+[35a] SOCRATES: For drink, or satisfaction through drink?
+[35a] PROTARCHUS: I think it is for satisfaction.
+[35a] SOCRATES: So, when one of us is empty, it seems that he desires the opposite of whatever he experiences, for being empty he desires satisfaction.
+[35a] PROTARCHUS: Obviously.
+[35a] SOCRATES: What about this? When we are empty for the first time, is there any way we can have contact with satisfaction, either through perception or through memory, when we have no present experience of satisfaction, and have never experienced it before?
+[35a] PROTARCHUS: No, how could we?
+[35b] SOCRATES: And yet we say that whoever is desiring, desires something.
+[35b] PROTARCHUS: It must be so.
+[35b] SOCRATES: So he does not desire that which he is experiencing, for he is thirsty and this is an emptiness, but his desire is for satisfaction.
+[35b] PROTARCHUS: Yes.
+[35b] SOCRATES: Therefore, some aspect of the thirsty person would somehow have contact with satisfaction.
+[35b] PROTARCHUS: It must.
+[35b] SOCRATES: However, it cannot be the body, for it is presumably empty.
+[35b] PROTARCHUS: Yes.
+[35b] SOCRATES: The only other option is that the soul would have contact with satisfaction, obviously through memory, for how else could it have contact with it?
+[35c] PROTARCHUS: There is hardly any alternative.
+[35c] SOCRATES: Do we understand what consequences these arguments have for us?
+[35c] PROTARCHUS: What are they?
+[35c] SOCRATES: This argument is telling us that desire belonging to the body does not arise.
+[35c] PROTARCHUS: In what way?
+[35c] SOCRATES: Because it reveals that every creature consistently strives for the opposite of what it is experiencing.
+[35c] PROTARCHUS: Very much so.
+[35c] SOCRATES: But the urge leading towards the opposite of what is being experienced would presumably make it clear that there is memory of those opposite experiences.
+[35c] PROTARCHUS: Very much so.
+[35d] SOCRATES: So, having shown that memory is what impels us towards objects of desire, the argument has demonstrated that every urge and desire, and the motive principle of the entire creature, belongs to soul.
+[35d] PROTARCHUS: Correct.
+[35d] SOCRATES: Therefore, the argument will not accept that our body experiences thirst or hunger or anything of that sort.
+[35d] PROTARCHUS: Very true.
+[35d] SOCRATES: Now, there is something else we should observe about these same examples. Indeed, the argument seems to want to show us that a certain mode of life is implied in these particular cases.
+[35e] PROTARCHUS: In what cases, and to what sort of life are you referring?
+[35e] SOCRATES: I mean cases where there is satisfaction and deficiency, and whatever else is associated with the preservation or destruction of living beings. When one of us encounters either process, he experiences either pain or pleasure, depending on the transformation.
+[35e] PROTARCHUS: Yes, that is what happens.
+[35e] SOCRATES: And what happens if we are in between the two conditions?
+[35e] PROTARCHUS: How?
+[35e] SOCRATES: When someone is pained by an experience, and remembers the pleasures which would stop the pain but is not yet satisfied, what about that? Shall we say that he is in between the two conditions, or shall we not?
+[36a] PROTARCHUS: Let’s say that he is.
+[36a] SOCRATES: Is he experiencing complete pleasure or complete pain?
+[36a] PROTARCHUS: Not pleasure, by Zeus. Instead he is afflicted by a twofold pain, one based upon what the body is experiencing, the other based upon the soul’s anticipation and longing.
+[36a] SOCRATES: Protarchus, how can you say that the pain is twofold? Is it not the case that sometimes when we lack something we stand in evident hope of being satisfied, while at other times, on the contrary, we have no hope?
+[36b] PROTARCHUS: Yes, very much so.
+[36b] SOCRATES: Don’t you think that we are pleased by the memory when there is hope of being satisfied, even though there is also deficiency and we are in pain at that time?
+[36b] PROTARCHUS: This must be so.
+[36b] SOCRATES: On such an occasion, man and the other creatures experience both pleasure and pain simultaneously.
+[36b] PROTARCHUS: Quite likely.
+[36b] SOCRATES: But what if he is empty, with no hope of attaining satisfaction? Isn’t that when the twofold affliction would arise over the painful experience which you considered just now, when you expressed the view that the pain is always twofold?
+[36c] PROTARCHUS: That is very true, Socrates.
+[36c] SOCRATES: Now, let us make some use of this investigation into these experiences in the following way.
+[36c] PROTARCHUS: In what way?
+[36c] SOCRATES: Should we declare that these pains and pleasures are true, or that they are false? Or are some true and others not?
+[36c] PROTARCHUS: But Socrates, how could pleasures or pains be false?
+[36c] SOCRATES: But Protarchus, how could there be true or false fears, or expectations which are true or untrue, or true and false opinions?
+[36d] PROTARCHUS: Well, I would agree with you about the opinions, but not the others.
+[36d] SOCRATES: Do you realise what you are saying? It is very likely that we are initiating a significant discussion.
+[36d] PROTARCHUS: That’s true.
+[36d] SOCRATES: Son of a great man! But if it is relevant to what has been said before, we should consider this.
+[36d] PROTARCHUS: Perhaps, in this case anyway.
+[36d] SOCRATES: Then we must forgo any lengthy digression or irrelevant discussions.
+[36d] PROTARCHUS: Correct.
+[36e] SOCRATES: So, discuss this with me, for the very perplexities we presented just now are a source of constant wonder to me. What have you to say? Are there not false as well as true pleasures?
+[36e] PROTARCHUS: How could there be?
+[36e] SOCRATES: In that case, you are saying that no one in a dream or awake, in madness or mental disorder, ever presumes that he is experiencing pleasure when he is not experiencing pleasure, or, on the other hand, presumes that he is experiencing pain when he is not experiencing pain.
+[36e] PROTARCHUS: Socrates, we all presume that these things do happen.
+[36e] SOCRATES: But are we right to presume so or should we consider whether this is correct or incorrect?
+[36e] PROTARCHUS: I’d say we should consider this.
+[37a] SOCRATES: Then let us be more precise and clear in discussing pleasure and opinion. Indeed, we do have the power to form opinions, I presume?
+[37a] PROTARCHUS: Yes.
+[37a] SOCRATES: And to experience pleasure?
+[37a] PROTARCHUS: Yes.
+[37a] SOCRATES: And, indeed, is there also an object of opinion?
+[37a] PROTARCHUS: How could there not be?
+[37a] SOCRATES: And is there something by which the enjoyer is pleased?
+[37a] PROTARCHUS: Again, there must be.
+[37a] SOCRATES: Now, whether the one who forms opinions forms them correctly or incorrectly, the actual opinion forming is never lost.
+[37b] PROTARCHUS: No, how could it?
+[37b] SOCRATES: And again, whether the enjoyer enjoys correctly or incorrectly, obviously he will never lose the actual enjoying.
+[37b] PROTARCHUS: Yes, that is also the case.
+[37b] SOCRATES: Therefore, we must consider how it comes about that opinion can be either true or false, while pleasure is only true. And yet, the opinion forming and the enjoying are both alike designated as actual.
+[37b] PROTARCHUS: We should consider this.
+[37c] SOCRATES: True and false are applicable to opinion, and on that account it becomes not just opinion, but opinion with one of these qualities. Is this what you say we should consider?
+[37c] PROTARCHUS: Yes.
+[37c] SOCRATES: But, besides this, we also need to agree whether in general there are things which have qualities, while on the other hand pleasure and pain are just as they are and do not take on any qualities.
+[37c] PROTARCHUS: Obviously.
+[37c] SOCRATES: But it is not hard to see that these two have qualities. For we said a while ago that pleasures and pains can become great or small in varying degrees of intensity.
+[37d] PROTARCHUS: We certainly did.
+[37d] SOCRATES: And yet, Protarchus, if some badness attaches to any of these, shall we say that the opinion becomes bad in this way, and the pleasure also becomes bad?
+[37d] PROTARCHUS: But of course, Socrates.
+[37d] SOCRATES: And what if correctness or the opposite of correctness attaches to any of these? Won’t we say that the opinion is correct if it possesses correctness, and that the same goes for pleasure?
+[37d] PROTARCHUS: We must.
+[37e] SOCRATES: But if the formation of the opinion involves an error, then the opinion involves an error, and we must agree that it is not correct, and is not being correctly formed.
+[37e] PROTARCHUS: Yes, how could it be?
+[37e] SOCRATES: Then again, if we discern that pain or pleasure involve an error about the object which pains or pleases, should we refer to them as correct, or useful, or apply any other term of praise?
+[37e] PROTARCHUS: No, we should not, if pleasure can actually be in error.
+[37e] SOCRATES: And, indeed, it seems anyway that pleasure often arises in us in conjunction with false opinion rather than correct opinion.
+[38a] PROTARCHUS: Yes, of course, Socrates. But in that case, it is the opinion which we then call false, but no one would ever refer to the pleasure itself as false.
+[38a] SOCRATES: Protarchus, you are putting up a brave defence with your current statement about pleasure.
+[38a] PROTARCHUS: Not really. I’m just reporting what I hear.
+[38a] SOCRATES: But, my friend, is there no difference for us between the pleasure accompanied by correct opinion and knowledge, and the pleasure accompanied by false opinion and ignorance which frequently arises in each of us?
+[38b] PROTARCHUS: There is probably a significant difference.
+[38b] SOCRATES: Then let’s proceed to contemplate the difference between them.
+[38b] PROTARCHUS: Proceed as you see fit.
+[38b] SOCRATES: Then I shall proceed in a particular way.
+[38b] PROTARCHUS: What way?
+[38b] SOCRATES: Do we say that our opinion is sometimes true, sometimes false?
+[38b] PROTARCHUS: It is.
+[38b] SOCRATES: And as we said, pleasure and pain often follow these – follow true and false opinion I mean.
+[38b] PROTARCHUS: Certainly.
+[38b] SOCRATES: Don’t opinion, and the attempt to form definite opinions, always arise in us, in each case, from memory and perception?
+[38c] PROTARCHUS: Very much so.
+[38c] SOCRATES: Now, do we believe that the following example must be relevant in these cases?
+[38c] PROTARCHUS: What example?
+[38c] SOCRATES: Would you agree that often, when someone happens to see things from a distance, not very clearly, he will want to decide what the objects he is looking at actually are?
+[38c] PROTARCHUS: I would agree.
+[38c] SOCRATES: And wouldn’t he go on to a particular question?
+[38c] PROTARCHUS: Such as?
+[38d] SOCRATES: “What exactly is it that appears to be situated beside that rock under a tree?” Do you think he might say that to himself, when presented with appearances of that nature?
+[38d] PROTARCHUS: Yes, certainly.
+[38d] SOCRATES: And after this, as an answer to such a question, might he say that it is a man, and be correct in his assertion?
+[38d] PROTARCHUS: Absolutely.
+[38d] SOCRATES: And if he makes a mistake, he might say instead that he is looking at a statue, the work of some shepherds.
+[38d] PROTARCHUS: Very much so.
+[38d] SOCRATES: And if someone was with him, he might repeat once more, out loud to his companion, the very words he had spoken to himself. And in this way, what we previously called an opinion would then become a statement.
+[38d] PROTARCHUS: Of course.
+[38e] SOCRATES: However, if he is alone, he thinks the same thing to himself and sometimes proceeds for a considerable time with that idea in mind.
+[38e] PROTARCHUS: Yes, certainly.
+[38e] SOCRATES: Well, I wonder if your view of these situations is like mine.
+[38e] PROTARCHUS: What is yours like?
+[38e] SOCRATES: It seems to me that our soul is then like a book.
+[38e] PROTARCHUS: How so?
+[39a] SOCRATES: When memory coincides with the perceptions and the experiences which are associated with them, they almost seem to me then, in a way, to write words in our souls. And when the truth is written, it results in the generation of true opinion and true arguments within us. However, when our so-called internal scribe writes what is false, it results in the opposite of true opinions and arguments.
+[39b] PROTARCHUS: Yes, that is how it seems to me, and I accept this manner of describing it.
+[39b] SOCRATES: Then you should also accept that another craftsman arises in our souls at the same time.
+[39b] PROTARCHUS: Who is he?
+[39b] SOCRATES: A painter, who is beside the writer of whatever is said, drawing images of this in the soul.
+[39b] PROTARCHUS: Yes, but how do we say he does this, and when?
+[39b] SOCRATES: It occurs when a person has derived opinions and formulations from sight or some other sense perception, and then somehow beholds images of the opinions and formulations within himself. Doesn’t this happen to us?
+[39c] PROTARCHUS: It certainly does.
+[39c] SOCRATES: And aren’t the images of the true opinions and formulations true, while the images of the false ones are false?
+[39c] PROTARCHUS: Entirely so.
+[39c] SOCRATES: Now, if we have described this correctly, there is an additional point we must consider.
+[39c] PROTARCHUS: What is it?
+[39c] SOCRATES: Whether this is how we must experience the present or the past events, but not, however, the future events.
+[39c] PROTARCHUS: Surely it applies to all divisions of time.
+[39d] SOCRATES: Wasn’t it stated earlier that pleasures and pains arising from the soul itself may come into being before pleasures and pains arising from the body? As a consequence, anticipated pleasures and pains about the future arise in us.
+[39d] PROTARCHUS: Very true.
+[39d] SOCRATES: Now, we proposed a little earlier that writings and drawings are produced within us. But do these relate only to past and present time, and not to the future?
+[39e] PROTARCHUS: They definitely relate to the future.
+[39e] SOCRATES: So, are you stating emphatically that all these are hopes for the future, and that we, for our part, are always full of hopes throughout our entire life?
+[39e] PROTARCHUS: Entirely so.
+[39e] SOCRATES: Come now, I have a further question from what we have just said.
+[39e] PROTARCHUS: What is it?
+[39e] SOCRATES: Isn’t a just and holy and entirely good man also divinely favoured?
+[39e] PROTARCHUS: Of course.
+[40a] SOCRATES: And what about an unjust and utterly bad man? Isn’t he in the opposite case?
+[40a] PROTARCHUS: He must be.
+[40a] SOCRATES: Now, every man, as we said earlier, is full of many hopes.
+[40a] PROTARCHUS: How could he avoid it?
+[40a] SOCRATES: Then there are accounts in each of us which we call hopes.
+[40a] PROTARCHUS: Yes.
+[40a] SOCRATES: And what is more, there are the painted images, and a person may often see himself acquiring a huge quantity of gold and a great deal of pleasure on that account. And in this picture he sees himself absolutely delighted with himself.
+[40b] PROTARCHUS: Inevitably.
+[40b] SOCRATES: Now, should we say that the pictures presented to the good people are generally true, due to the divine favour, while the opposite sort are generally presented to the bad people? Should we say this or not?
+[40b] PROTARCHUS: We certainly should say this.
+[40b] SOCRATES: Therefore, the bad people also have just as many pleasures depicted within, but presumably the pleasures are false.
+[40b] PROTARCHUS: Of course.
+[40c] SOCRATES: So the bad people delight for the most part in false pleasures, while the good people delight in the true.
+[40c] PROTARCHUS: What you say is most compelling.
+[40c] SOCRATES: Then, based upon the present argument, there are false pleasures in people’s souls, though they imitate the true pleasures in a ridiculous manner, and the same also applies to pains.
+[40c] PROTARCHUS: There are.
+[40c] SOCRATES: Now, it was shown that it is always possible for someone who forms any opinion actually to form that opinion even though it is sometimes based neither upon the present, the past or the future.
+[40c] PROTARCHUS: Very much so.
+[40d] SOCRATES: And these were, I believe, responsible for false opinions and their formation. Is this so?
+[40d] PROTARCHUS: Yes.
+[40d] SOCRATES: Well now, shouldn’t we also assign to pleasure and pain a condition corresponding to these?
+[40d] PROTARCHUS: In what way?
+[40d] SOCRATES: In the sense that it is always possible for someone who enjoys any pleasure, however unreasonable, to have actual enjoyment, even though it sometimes has no basis in the present or the past, and often – yes, perhaps most often – has no basis in anything that will ever happen.
+[40e] PROTARCHUS: Yes, Socrates, that’s also the way it must be.
+[40e] SOCRATES: Wouldn’t the same argument apply to fear and anger, and everything of that sort, that all such responses are sometimes false?
+[40e] PROTARCHUS: Very much so.
+[40e] SOCRATES: What about this? Can we say whether opinions are bad or good unless we refer to their falsehood?
+[40e] PROTARCHUS: There is no other way.
+[40e] SOCRATES: And we realise, I presume, that there is no other way for pleasures to be bad except by being false.
+[41a] PROTARCHUS: No, Socrates, the precise opposite is the case. Indeed, hardly anyone would suggest that pleasures and pains are bad on account of falsity. No, it is due to the occurrence of a different badness which is extensive and varied.
+[41a] SOCRATES: Well, we shall discuss bad pleasures, and those which are as they are through badness, a little later if we both see fit. But we should now discuss, in a different way, the numerous false pleasures which are so often present and arising within us. For perhaps we may find this useful in making our decision.
+[41b] PROTARCHUS: Yes. It must be helpful, but only if there are, in fact, pleasures like this.
+[41b] SOCRATES: But, Protarchus, in my opinion anyway there are such pleasures. And now that we have raised the issue, this view cannot be left unexamined.
+[41b] PROTARCHUS: Very well.
+[41b] SOCRATES: Then just like athletes, let’s take up our positions in relation to this additional argument.
+[41b] PROTARCHUS: Let’s proceed.
+[41c] SOCRATES: Well, we said a little earlier, if my memory serves me well, that whenever there are so-called desires in us, the body and the soul are then separated, and divided in relation to their experiences.
+[41c] PROTARCHUS: I do remember, and that is what was said.
+[41c] SOCRATES: Wasn’t it soul that desired conditions opposite to the condition of the body, while the body for its part, through its experience, furnished the pain or some pleasure?
+[41c] PROTARCHUS: Yes, that’s how it was described.
+[41c] SOCRATES: Now, work out what is happening in these circumstances.
+[41c] PROTARCHUS: Please tell me.
+[41d] SOCRATES: What happens is this. In this situation, pleasure and pain are present at the same time, and although they are opposite to one another, the perception of them occurs simultaneously, as we have shown just now.
+[41d] PROTARCHUS: Yes, we did.
+[41d] SOCRATES: Now, was there something said and agreed upon by us earlier?
+[41d] PROTARCHUS: What?
+[41d] SOCRATES: That both pleasure and pain admit of greater and lesser, and both are in the class of the limitless.
+[41d] PROTARCHUS: We did say that. What of it?
+[41d] SOCRATES: What means are there of judging them correctly?
+[41e] PROTARCHUS: What sort of judgement? About what?
+[41e] SOCRATES: The aim of our judgement about them in such situations is to decide on any occasion if one is greater or lesser than the other, or more numerous or more intense, by comparing pain to pleasure, pain to pain, and pleasure to pleasure.
+[41e] PROTARCHUS: Yes, this is so. And these are the sorts of things our judgement aims at.
+[42a] SOCRATES: What about this? In the case of sight, seeing the sizes of objects from afar and from close up misrepresents the truth, and gives rise to false opinion. However, does the same thing happen in the case of pain and pleasure?
+[42a] PROTARCHUS: Yes, to an even greater extent, Socrates.
+[42a] SOCRATES: Well, this conclusion turns out to be the opposite of the earlier one.
+[42a] PROTARCHUS: In what way do you mean?
+[42a] SOCRATES: In the previous case, the opinions themselves were true or false, and they simultaneously infected the pleasures and pains with their own characteristics.
+[42b] PROTARCHUS: Very true.
+[42b] SOCRATES: But now they change because they are viewed from near or far, as the case may be. And once they are compared with one another, the pleasures appear greater and more intense compared to the pains, and the pains in turn seem smaller in comparison with the pleasures.
+[42b] PROTARCHUS: This sort of thing must occur under these circumstances.
+[42b] SOCRATES: Now, each appears greater or lesser than it actually is, and if you sever this ‘appearing but not being’ from either of them, you will never propose that its appearance is correct, nor would you ever dare to assert that anything associated with this portion of pleasure and pain is ever correct and true.
+[42c] PROTARCHUS: Not at all.
+[42c] SOCRATES: Then, in addition to these, we shall see whether there is a way in which we may find even more false pleasures and pains than these in living creatures, both actually and apparently.
+[42c] PROTARCHUS: But what are they like? And how shall we find them?
+[42c] SOCRATES: It has been said quite often that when the nature of any creature is disrupted by agglomerations, separations, replenishments, depletions, and certain growths and withering, what follows is pain, suffering, distress, and whatever else goes under such names.
+[42d] PROTARCHUS: Yes, that has often been said.
+[42d] SOCRATES: However, once it is restored to its own nature, we agreed among ourselves that this restoration is pleasure.
+[42d] PROTARCHUS: Correct.
+[42d] SOCRATES: But what about the situation in which neither of these processes is happening to our bodies?
+[42d] PROTARCHUS: But when would that ever happen, Socrates?
+[42e] SOCRATES: The question you just asked is not to the point, Protarchus.
+[42e] PROTARCHUS: Why is that?
+[42e] SOCRATES: Because there is nothing to prevent me putting my original question to you once more.
+[42e] PROTARCHUS: In what way?
+[42e] SOCRATES: I shall say, Protarchus, if something like this may not happen, what must the consequences of this be for ourselves?
+[42e] PROTARCHUS: Are you referring to the consequences of there being no movement of the body by either process?
+[42e] SOCRATES: Just so.
+[42e] PROTARCHUS: Well, one thing is obvious anyway, Socrates. In such a situation, neither pleasure nor any pain would ever arise.
+[43a] SOCRATES: Well said. And yet I think you mean that we are always experiencing one or other of these processes, for as the wise say, everything is constantly flowing back and forth.
+[43a] PROTARCHUS: Yes, that is what they say. And it seems quite important.
+[43a] SOCRATES: Well it would be, wouldn’t it, since the men themselves are quite important? However, I wish to evade this impending argument, so I intend to get away from it in this way, and you should escape with me.
+[43a] PROTARCHUS: Tell me how.
+[43b] SOCRATES: We should tell them that we accept what they say. However, you should tell me whether all living beings always notice everything that happens to them, so that we are not unaware even that we ourselves are growing, or being affected in that sort of way at all. Is that the case, or is it the very opposite?
+[43b] PROTARCHUS: Obviously it is the very opposite, for we are hardly aware of that sort of thing at all.
+[43b] SOCRATES: Then, what we said just now was not well formulated – that the occurrence of changes ‘back and forth’ brings about pleasure and pain.
+[43b] PROTARCHUS: Of course not.
+[43c] SOCRATES: There is a better formulation, which will be less open to criticism.
+[43c] PROTARCHUS: How should we put it?
+[43c] SOCRATES: That significant changes cause pleasure and pain in us, while, on the other hand, moderate minor changes produce neither of them at all.
+[43c] PROTARCHUS: That is a more correct formulation than the other one, Socrates.
+[43c] SOCRATES: Well, if that is the case, then the life we were discussing earlier is making a reappearance.
+[43c] PROTARCHUS: What sort of life?
+[43c] SOCRATES: The one which we said was devoid of pain and without enjoyment.
+[43c] PROTARCHUS: Yes, that is very true.
+[43d] SOCRATES: So, on this basis, we may propose three lives, one pleasant, another painful, and one which is neither. Or what would you say about them?
+[43d] PROTARCHUS: I would not say anything different. There are three lives.
+[43d] SOCRATES: In that case, not experiencing pain could never be the same as experiencing enjoyment.
+[43d] PROTARCHUS: No, how could it?
+[43d] SOCRATES: So when you hear someone say that to live one’s entire life painlessly is the most pleasant thing of all, what do you suppose that he means?
+[43d] PROTARCHUS: It seems to me that he is saying that pleasure consists in not experiencing pain.
+[43e] SOCRATES: Now, select any three entities you wish, say gold and silver and a third which is neither, just to give them more attractive titles.
+[43e] PROTARCHUS: Done.
+[43e] SOCRATES: Well, is there any way that the one which is neither of these could become either gold or silver?
+[43e] PROTARCHUS: No, how could it?
+[43e] SOCRATES: So, based upon a proper account, the middle life may never be correctly regarded as pleasant or painful. And if someone were to think so, it would not be right to think so; and if someone were to say so, it would not be right to say so.
+[43e] PROTARCHUS: It would not.
+[44a] SOCRATES: And yet, my friend, we are aware of people who say this and think this.
+[44a] PROTARCHUS: Very much so.
+[44a] SOCRATES: In that case, do they think they are experiencing pleasure when they experience no pain?
+[44a] PROTARCHUS: So they say, anyway.
+[44a] SOCRATES: Then they believe they are experiencing pleasure at that time, or else they would not have said so I presume.
+[44a] PROTARCHUS: Quite likely.
+[44a] SOCRATES: Well then, they are forming a false opinion about pleasure, if in fact experiencing no pain is, by nature, distinct from experiencing pleasure.
+[44a] PROTARCHUS: And they certainly are distinct.
+[44b] SOCRATES: Now, we should decide for ourselves whether there are three lives, as we said just now, or only two – pain, which is bad for people, and freedom from pain, which in itself is good and should be called pleasure.
+[44b] PROTARCHUS: But why are we asking ourselves this question now, Socrates? I don’t really understand.
+[44b] SOCRATES: Then, Protarchus, you do not really understand who Philebus’ enemies are.
+[44b] PROTARCHUS: To which enemies are you referring?
+[44b] SOCRATES: Men who give very brilliant accounts of natural phenomena, and who deny that pleasures have any being at all.
+[44b] PROTARCHUS: In what way?
+[44c] SOCRATES: They say that whatever Philebus here and his circle now call pleasures are all escapes from pains.
+[44c] PROTARCHUS: And do you recommend that we believe them? Or what do you suggest, Socrates?
+[44c] SOCRATES: No. But we should make use of them, as if they were prophets prophesying without skill but with a certain harshness of nature which is not devoid of nobility. They have developed a strong hatred of the power of pleasure, and have come to regard it as unsound to such an extent that even its very attractiveness is beguilement, not pleasure. Now, you may make use of these doctrines on these issues once you have also given further consideration to their other harsh judgements. Then, after that, you will hear what pleasures seem to me to be true, so that having considered both arguments, we may come to a decision about the power of pleasure.
+[44d] PROTARCHUS: That is a good suggestion.
+[44d] SOCRATES: Well, let us follow them just as if they were allies, relying on the footprints of their harshness. For I believe they say something like this, beginning with a basic question. If we wished to discern the nature of any form at all, such as the nature of hardness, for instance, would we recognise it better by referring to the very hardest things or those with the most minute degrees of hardness? Now, Protarchus, you must reply to these harsh fellows just as you reply to me.
+[44e] PROTARCHUS: Yes, certainly. And I say to them that we should refer to the highest standard.
+[44e] SOCRATES: Therefore, if we wish to discern the precise nature which belongs to the class of pleasure, we must not refer to minute degrees of pleasure, but to those regarded as most extreme and intense.
+[45a] PROTARCHUS: Everyone nowadays would agree with you on that point.
+[45a] SOCRATES: Now, do we usually say that the commonest and, indeed, greatest pleasures are those associated with the body?
+[45a] PROTARCHUS: Yes, of course.
+[45a] SOCRATES: Now, are the pleasures greater, and do they become greater, in the case of people suffering diseases or in the case of the healthy people? And let’s be careful lest we trip ourselves up by answering in haste. Indeed, we might perhaps say that it is in the case of the healthy people.
+[45b] PROTARCHUS: Quite likely.
+[45b] SOCRATES: What about this? Aren’t the most overpowering of pleasures those which are preceded by the greatest desires?
+[45b] PROTARCHUS: Yes, that’s true.
+[45b] SOCRATES: But don’t people with fever, and who have similar diseases, experience thirst and cold and everything else which they normally suffer through the body, to a greater extent? And as they are more acquainted with deprivation, won’t they derive greater pleasure from the replenishment? Or shall we deny that this is true?
+[45b] PROTARCHUS: Well, now that you have said it, it certainly appears to be true.
+[45c] SOCRATES: What about this? Are we actually right in saying that someone who wishes to see the pleasures that are greatest must turn his consideration not to health but to disease? And take care not to assume that my intention is to ask you if extremely sick people experience more pleasure than the healthy. No, assume that I am interested in the magnitude of pleasure and the occasions in which the extreme of such magnitude arises. For we are saying that it is necessary to understand its nature and what those people mean when they state that pleasure does not have any being.
+[45d] PROTARCHUS: I am following your argument fairly well.
+[45d] SOCRATES: And you will actually prove that quite soon, Protarchus, for you are going to answer a question. Can you recognise greater pleasures in a wanton life than in a sound-minded one? Now, I do not mean a greater number of pleasures, but a greater intensity and extent. Think about this, and answer me.
+[45d] PROTARCHUS: Yes, I understand what you are asking, and I see a significant distinction. The proverbial maxim, “Nothing in excess”, constantly restrains the sound-minded, and they are convinced by it. However, the intense pleasure possesses the uncontrolled and wanton people to the point of insanity, and renders them notorious.
+[45e] SOCRATES: Very good. And if this is the case, it is obvious that the greatest pleasures, and indeed the greatest pains, arise from a certain degeneracy of soul and body, but not from their excellence.
+[45e] PROTARCHUS: Yes, certainly.
+[45e] SOCRATES: Then we should select some of these pleasures, and consider what precise characteristic they possess which made us say they are the greatest.
+[46a] PROTARCHUS: We must.
+[46a] SOCRATES: Then let us consider the pleasures associated with diseases of a certain sort, and what precise characteristic they possess.
+[46a] PROTARCHUS: Diseases of what sort?
+[46a] SOCRATES: Of an unseemly sort, which the men we called harsh utterly detest.
+[46a] PROTARCHUS: Such as?
+[46a] SOCRATES: Like the relief of an itch and other such ailments by scratching, as they require no other remedy. By the gods, whatever should we call this condition when it arises in us? Is it pleasure or pain?
+[46a] PROTARCHUS: Well, Socrates, it seems to constitute a mixture, something bad.
+[46b] SOCRATES: Now, I was not actually thinking of Philebus when I offered that example. Yet we would not really be able ever to come to a decision on the current issue, Protarchus, without reviewing these pleasures and those that follow them.
+[46b] PROTARCHUS: In that case, we should proceed to the pleasures which are related to these.
+[46b] SOCRATES: You mean the pleasures which involve admixture?
+[46b] PROTARCHUS: Yes, certainly.
+[46c] SOCRATES: Well there are mixtures which are physical, residing in the bodies themselves, while others belong to the soul itself, and are in the soul. Then again, we shall find pains of the body and of the soul which are mixed with pleasures, and the combinations are sometimes called pleasures and sometimes pains.
+[46c] PROTARCHUS: How so?
+[46c] SOCRATES: Whenever a condition is being established or is abating, and the person experiences the opposite effects and is warmed as he is cooling down or cooled whilst warming up, I believe he will try to attain the one condition and be free of the other; while if this so-called bittersweet mixture is persistent, it produces irritation and leads on to a violent state.
+[46d] PROTARCHUS: Yes, what you say is very true.
+[46d] SOCRATES: Don’t these mixtures sometimes have a balance of pleasure and pain, and sometimes more of one than the other?
+[46d] PROTARCHUS: Yes, they must.
+[46d] SOCRATES: Now, say that more pain than pleasure arises in the case of a tickle or the itch we just mentioned. When the seething and inflammation is internal, and one does not reach it by scratching and rubbing, only the superficial symptom is dissipated. In such circumstances, the application of fire to the external parts changes the pain to the opposite place by means of the externally applied heat, and sometimes produces enormous pleasure. At other times, however, the opposition of internal to external combines pleasure with pain, either of which may be dominant. The outcome is a violent dispersal of what has been accumulated, and an aggregation of what has been dispersed, yielding pleasure and pain alike.
+[47a] PROTARCHUS: Very true.
+[47a] SOCRATES: When more pleasure is included in such mixtures, the reduced admixture of pain causes tickling and a mild irritation, while a much greater influx of pleasure for its part brings tension, and sometimes makes the heart jump. Producing all sorts of complexions, and a variety of physical distortions and irregularities of breath, it induces complete insanity and mindless ranting.
+[47b] PROTARCHUS: That’s exactly what happens.
+[47b] SOCRATES: Yes, my friend, and this condition makes others and the man himself say that he is almost dying of enjoyment of these pleasures. Indeed, the more intemperate and mindless he becomes, the more comprehensively does he pursue them. And he actually calls these the greatest pleasures, and he accounts the man who lives as much as possible in their enjoyment the happiest of all.
+[47b] PROTARCHUS: Socrates, you have described adequately the entire predicament of most of humanity.
+[47c] SOCRATES: Yes, at least in relation to the pleasures from the common experiences of the body itself when internal and external are combined. However, when the soul’s contribution is the opposite of the body’s, pain is concurrent with pleasure or pleasure with pain, and the pair constitutes a single combination. We described these situations earlier, that when the body is depleted the soul desires satisfaction, and is pleased by the expectation but pained by being depleted. But, at the time, we did not explain this aspect. But now we are stating that in all these countless diverse experiences, where soul is at odds with body, a single mixture of both pain and pleasure is the result.
+[47d] PROTARCHUS: I suspect you are absolutely right.
+[47d] SOCRATES: But there is one of the mixtures of pleasure and pain still left.
+[47d] PROTARCHUS: Will you tell me what it is?
+[47d] SOCRATES: A combination, which we said the soul often acquires by itself.
+[47d] PROTARCHUS: Yes, but what do we actually mean by this?
+[47e] SOCRATES: Don’t you include anger, fear, longing, sadness, love, ambition, envy, and the like, among the pains of the soul itself?
+[47e] PROTARCHUS: Yes, I do.
+[47e] SOCRATES: Won’t we find them full of extraordinary pleasures, or need we be reminded about desire and anger?
+
+Wrath that spurs on the wisest man to rage
+Sweeter by far than stream of flowing honey.³
+
+And of the pleasures which are mixed with the pains, in the case of sadness and longing?
+[48a] PROTARCHUS: No, this is what happens in these cases.
+[48a] SOCRATES: Remember too that the audiences at tragedies are experiencing pleasure and are weeping at the same time.
+[48a] PROTARCHUS: Of course.
+[48a] SOCRATES: And do you realise that the condition of our souls at a comedy would also involve a mixture of pleasure and pain?
+[48a] PROTARCHUS: I don’t really understand.
+[48b] SOCRATES: Indeed, Protarchus, it is not at all easy to recognise this sort of experience in that situation.
+[48b] PROTARCHUS: It doesn’t seem easy for me, anyway.
+[48b] SOCRATES: All the more reason to take this example as it is more obscure and will enable us to appreciate this mixing of pleasure and pain more easily in other instances.
+[48b] PROTARCHUS: Please explain.
+[48b] SOCRATES: Would you count envy, which we mentioned just now, as a pain of the soul or not?
+[48b] PROTARCHUS: I would.
+[48b] SOCRATES: And, indeed, an envious person will be manifestly pleased by the misfortunes of his neighbours.
+[48b] PROTARCHUS: Very much so.
+[48c] SOCRATES: Now, ignorance is a misfortune which constitutes what we call a stupid disposition.
+[48c] PROTARCHUS: Of course.
+[48c] SOCRATES: Well, on this basis, behold what the nature of the comical is.
+[48c] PROTARCHUS: Please explain.
+[48c] SOCRATES: It is, in short, a degeneracy named after a particular disposition. And what’s more, this degeneracy, more than any other, has characteristics opposed to what is enjoined by the Delphic inscription.
+[48c] PROTARCHUS: Do you mean ‘Know Thyself’, Socrates?
+[48d] SOCRATES: I do. And the opposite of this would obviously be not to know yourself at all, as enjoined by the inscription.
+[48d] PROTARCHUS: Of course.
+[48d] SOCRATES: Now, Protarchus, try to make a threefold division of this.
+[48d] PROTARCHUS: In what way? I am unable to do this.
+[48d] SOCRATES: Are you saying that I have to make this division now?
+[48d] PROTARCHUS: I am saying so. And what’s more, I am asking you to do this.
+[48d] SOCRATES: Mustn’t anyone who does not know himself experience this condition in one of three ways?
+[48d] PROTARCHUS: How so?
+[48e] SOCRATES: Well, the first is financial, when they think they are wealthier than they actually are.
+[48e] PROTARCHUS: Yes, there are many people in that sort of situation.
+[48e] SOCRATES: But there are even more who believe that they are greater and fairer, and superior in all such physical qualities, than in truth they are.
+[48e] PROTARCHUS: Very much so.
+[48e] SOCRATES: But I think the greatest number by far have made a serious error about the third form, at the level of soul, by thinking themselves superior in excellence when they are not.
+[48e] PROTARCHUS: Most definitely. ––––– 3 Iliad xviii.108-109, Hackforth.
+[49a] SOCRATES: And when it comes to excellence, don’t most people lay unreserved claim to wisdom, being full of contentiousness and false imagined wisdom?
+[49a] PROTARCHUS: Certainly.
+[49a] SOCRATES: And, indeed, it would be right to refer to every such condition as bad.
+[49a] PROTARCHUS: Definitely.
+[49a] SOCRATES: Then we must make a further twofold division, Protarchus, if we are to appreciate this strange mixture of pleasure and pain which we discern in playful envy. “How do we make the twofold split?” you may ask. All those, who unreasonably hold this false opinion about themselves, really must be categorised just like all other human beings – some are strong and powerful, while others are in the opposite case.
+[49b] PROTARCHUS: They must.
+[49b] SOCRATES: Then divide them like that. And you may, in truth, refer to those among them as comical who are unable to retaliate when they are laughed at, due to their weakness, while you will provide yourself with the most accurate description of those who are able to retaliate, by referring to them as powerful, frightening and hostile. Indeed, in the case of powerful men, ignorance is hostile and base for it is harmful to anyone close at hand, whether in fictional representations or in actuality. However, in the case of the weak, ignorance has been allotted the nature and status of comedy.
+[49c] PROTARCHUS: What you say is absolutely correct, but the admixture of pleasure and pain in these cases is not yet obvious to me.
+[49c] SOCRATES: Well, first take the power of envy.
+[49c] PROTARCHUS: Please explain.
+[49d] SOCRATES: Is it somehow an unjust pain and also a pleasure?
+[49d] PROTARCHUS: Yes, it must be.
+[49d] SOCRATES: Now, delight in the misfortunes of enemies is neither injustice nor envy, is it?
+[49d] PROTARCHUS: Of course not.
+[49d] SOCRATES: But is it just to be pleased, rather than pained, if you ever see the misfortunes of your friends?
+[49d] PROTARCHUS: No, how could it be?
+[49d] SOCRATES: And didn’t we say that ignorance is a misfortune for everyone?
+[49d] PROTARCHUS: Correct.
+[49d] SOCRATES: Now, take the imagined wisdom of friends, or their imagined beauty, and any other fancies described just now, saying there were three forms which were comical in the case of the weak, but detestable in the case of the strong. Shouldn’t we repeat what we said earlier, that this condition is comical when it is evidenced by one of our friends, and is harmless to others?
+[49e] PROTARCHUS: Yes, certainly.
+[49e] SOCRATES: But do we not agree that this is bad since it is ignorance?
+[49e] PROTARCHUS: Definitely.
+[49e] SOCRATES: But are we pleased or pained whenever we are amused by it?
+[50a] PROTARCHUS: Obviously we are pleased.
+[50a] SOCRATES: And did we not say that envy is what produces this pleasure at the misfortunes of friends?
+[50a] PROTARCHUS: It must be.
+[50a] SOCRATES: So, the argument states that when we are amused at the ridiculousness of friends, by mixing pleasure with envy, we are combining pleasure with pain. For we agreed some time ago that envy was a pain of the soul, but amusement was a pleasure, yet both arise at the same time in such situations as these.
+[50a] PROTARCHUS: True.
+[50b] SOCRATES: Indeed, our current argument indicates that in laments, tragedies and comedies, not only on stage but in the entire tragedy and comedy of life, pains and pleasures are also mixed together on countless occasions.
+[50b] PROTARCHUS: It is impossible to disagree with that, Socrates, even if someone had a great passion for winning arguments against opponents.
+[50c] SOCRATES: Indeed, we proposed anger, longing, sadness, fear, love, ambition and envy, and the like, as cases where we shall encounter these mixtures which we keep referring to now. Is this so?
+[50c] PROTARCHUS: Yes.
+[50c] SOCRATES: Now, do we appreciate that everything we have just concluded applies to sadness, envy and anger?
+[50c] PROTARCHUS: Yes, how could we fail to appreciate that?
+[50c] SOCRATES: So, are there many cases still left?
+[50c] PROTARCHUS: Yes, very many.
+[50c] SOCRATES: Well, why exactly do you think I showed you this admixture in the case of comedy? Wasn’t I trying to persuade you that the mixing is easier to demonstrate in fear and love, and those other instances? I was hoping that once you had accepted this for yourself, you would release me from the obligation to make the discussion even longer by dealing with the other cases. I thought you would simply accept that the experiences of body without soul, soul without body, or their communion with one another are full of pleasure combined with pain. So, tell me now whether you will release me or keep us here till midnight. I think you are going to release me if I say a little more. Indeed, I am prepared to give you an account of all the instances tomorrow, but now I want to turn to the remaining matters involved in deciding the issue raised by Philebus.
+[50e] PROTARCHUS: Well said, Socrates. Work through the remaining matters in any way you please.
+[50e] SOCRATES: It is natural then to move on to the unmixed pleasures in turn after the mixed ones. In fact it is essential, and there is some need to do so.
+[51a] PROTARCHUS: Excellent.
+[51a] SOCRATES: Then, I shall turn to these and try to point them out to us. For some reason I am not entirely persuaded by those who assert that all pleasures are the cessation of pain, but, as I said, they do bear witness to the fact that some pleasures are imagined and not genuine at all. Others give the appearance of being numerous and extensive, but in fact they are compounded with pains and with the cessation of extreme suffering involved in distress of both body and soul.
+[51b] PROTARCHUS: But Socrates, which pleasures may properly be regarded as true?
+[51b] SOCRATES: Those which involve colours which we call beautiful; also shapes, most smells, pleasant sounds, and any pleasures where the deficiency is painless and unnoticed, while the replenishment they provide is perceptible, pleasant and devoid of pain.
+[51b] PROTARCHUS: Socrates, how do these examples relate to what we are discussing?
+[51c] SOCRATES: Well, the point I am making is certainly not immediately obvious, so I should try to clarify it. Indeed, I am not now trying to discuss the beauty of the shapes which most people may understand, belonging either to living beings or drawings of them. No. What I mean, says the argument, is something straight or round, and the flat or solid shapes produced from these by means of the lathe, ruler and set square, if you understand me. For I mean that these are not beautiful relative to something else, as other objects are. Instead, they are always naturally beautiful by themselves, and they possess certain intrinsic pleasures which bear no comparison with the pleasures of scratching. Now, colours also possess this type of beauty and pleasure. Do you follow? What do you say?
+[51d] PROTARCHUS: Well, I am trying, Socrates. So you should also try to explain this a bit more clearly.
+[51d] SOCRATES: Yes. I mean that sounds which are smooth and clear and send out a single pure note are not beautiful relative to something else, but are beautiful just by themselves, and the pleasures which follow are natural to them.
+[51d] PROTARCHUS: Yes, this is also the case.
+[51e] SOCRATES: But the class of pleasures based upon scents is less divine than that of sounds. Yet, because they do not have pain inevitably mixed in with them, and due to their location and the way that they arise in us, I regard them as a total counterpart to the previous pleasures. Then, if you can follow, these are two forms of the pleasures we are discussing.
+[51e] PROTARCHUS: I follow.
+[52a] SOCRATES: Well then, we should also include the pleasures associated with learning among these if they seem to us not to involve a longing for learning, and no pains owe their origin to such longing.
+[52a] PROTARCHUS: Well, I agree with that.
+[52a] SOCRATES: What about this? If someone who has been filled with knowledge loses it later through forgetfulness, can you envisage any pain at the loss?
+[52b] PROTARCHUS: No, not naturally anyway. But in reflecting on what has happened, someone who has been deprived of the knowledge may be pained by its absence.
+[52b] SOCRATES: Well, bless you! And yet at the moment we are describing only the natural responses themselves, devoid of any reflection upon them.
+[52b] PROTARCHUS: Then what you say is true, and, in the case of learning, we experience no pain when forgetfulness sets in.
+[52b] SOCRATES: Then, we should state that these pleasures of learning are not mixed with pain, and that they are not in the possession of humanity in general, but of a select few.
+[52b] PROTARCHUS: Yes, what else could we say?
+[52c] SOCRATES: Well, since we have now made a measured distinction between the pure pleasures and those which may properly be described as somewhat impure, we should add the further statement that the intense pleasures are unmeasured, while those which are not intense are by contrast measured. And those which involve intensity and strength, whether such pleasure arises frequently or seldom, we may include in that limitless class, the more and the less, which pervades both body and soul. However, those which do not involve intensity and strength belong to the class of things which are measured.
+[52d] PROTARCHUS: You are perfectly right, Socrates.
+[52d] SOCRATES: Then, there is one further aspect of them we must examine.
+[52d] PROTARCHUS: What is that?
+[52d] SOCRATES: We should state precisely how they relate to truth. How do we rank the pure and simple, the intense and extreme, or the strong and vigorous?
+[52d] PROTARCHUS: What exactly do you have in mind, Socrates, when you ask that question?
+[52e] SOCRATES: Protarchus, I want to omit nothing as I scrutinise both pleasure and knowledge. And if there is a pure form of either of them and an impure form too, I want to make the decision easier, for you and me and everyone here, by making the decision about that pure form.
+[52e] PROTARCHUS: Very appropriate.
+[52e] SOCRATES: Come on then, let us think about these so-called pure classes in this way. We could select one of them first and consider it.
+[53a] PROTARCHUS: Which should we select?
+[53a] SOCRATES: We could look at white as a class first, if you wish.
+[53a] PROTARCHUS: Yes, certainly.
+[53a] SOCRATES: Now, can we have purity of whiteness? And what would that purity be? Does it consist in its extreme magnitude and extent, or in the total absence of admixture of any other colours at all?
+[53a] PROTARCHUS: Obviously it is the total purity.
+[53b] SOCRATES: Correct. And, Protarchus, won’t we also suggest that this, and not the most extensive and numerous, is the truest, and also of course the most beautiful, of all whites?
+[53b] PROTARCHUS: Yes, that is perfectly right.
+[53b] SOCRATES: So, a little pure white is whiter and also more beautiful and truer than a great deal of mixed white. If we were to say this, would we be entirely correct in saying so?
+[53b] PROTARCHUS: Yes, perfectly correct.
+[53b] SOCRATES: Well now, we do not really need many examples of this kind for our discussion about pleasure. It is sufficient that we realise from this instance that any small, insignificant pleasure which has been purified of pain would be more pleasant, true and beautiful than a great and extensive pleasure.
+[53c] PROTARCHUS: Very much so. Yes, this example is sufficient.
+[53c] SOCRATES: But what about the following point? Haven’t we heard that pleasure is always a process of becoming, and that there is no being whatsoever of pleasure? Yes, indeed, some subtle thinkers try to explain this argument to us, and we should be grateful to them.
+[53c] PROTARCHUS: What do you mean?
+[53d] SOCRATES: Protarchus, my friend, I shall explain this particular point to you by asking more questions.
+[53d] PROTARCHUS: Explain it, then. Ask the questions.
+[53d] SOCRATES: Well, there is a duality, and one aspect is just what it is, while the other is always aiming at something else.
+[53d] PROTARCHUS: How are there two? What do you mean?
+[53d] SOCRATES: One is by nature always utterly sacred, while the other is deficient in that respect.
+[53d] PROTARCHUS: Please explain even more clearly.
+[53d] SOCRATES: Presumably we have observed handsome and excellent young men, and also their courageous lovers.
+[53d] PROTARCHUS: Definitely.
+[53e] SOCRATES: Search throughout everything that we say there is for another pair which resembles these two.
+[53e] PROTARCHUS: I ask you for the third time, Socrates, please explain what you are saying more clearly.
+[53e] SOCRATES: It is not anything complicated, Protarchus. No, the argument is teasing us by saying that things that are, in one case, are always for the sake of something else; but in the other case are that on account of which, that which arises for the sake of something else, always arises when it does arise.
+[53e] PROTARCHUS: I am understanding you gradually, because of the constant repetition.
+[54a] SOCRATES: And, my boy, it is quite likely that we shall understand more as the argument unfolds.
+[54a] PROTARCHUS: Undoubtedly.
+[54a] SOCRATES: Now, let us take another pair.
+[54a] PROTARCHUS: Of what sort?
+[54a] SOCRATES: One is the becoming of all things, and the other one is their being.
+[54a] PROTARCHUS: I agree with you. There are these two, being and becoming.
+[54a] SOCRATES: Quite right. Now, which of them occurs for the sake of which? Should we say that becoming is for the sake of being, or being is for the sake of becoming?
+[54a] PROTARCHUS: Do you want to know if that which is called being is what it is for the sake of becoming?
+[54a] SOCRATES: Apparently.
+[54b] PROTARCHUS: By the gods, this is like asking me, “Protarchus, tell me whether you would say that shipbuilding arises for the sake of ships, rather than ships for the sake of shipbuilding?” and other questions like that.
+[54b] SOCRATES: I mean just that, Protarchus.
+[54b] PROTARCHUS: Then why not answer the question yourself, Socrates?
+[54b] SOCRATES: There is no reason why not, except that you should also participate in the discussion.
+[54b] PROTARCHUS: Very good.
+[54c] SOCRATES: Now, I am saying that medicine, and all tools and raw materials, are applied to anything for the sake of becoming, but that each process of becoming, for its part, arises for the sake of some particular being, and that becoming in general arises for the sake of being in general.
+[54c] PROTARCHUS: Yes, that could not be clearer.
+[54c] SOCRATES: Therefore, if in fact pleasure is a process of becoming, it would necessarily arise for the sake of some being.
+[54c] PROTARCHUS: Of course.
+[54c] SOCRATES: Well, that for the sake of which anything which comes to be, for the sake of something else, always arises, that belongs to the rank of the good. However, my excellent friend, anything which arises for the sake of something else should be assigned a different rank.
+[54c] PROTARCHUS: Absolutely necessary.
+[54d] SOCRATES: Now, if pleasure is in fact a process of becoming, would we be assigning it correctly if we allocated it a rank other than the rank of the good?
+[54d] PROTARCHUS: Yes, that would be perfectly correct.
+[54d] SOCRATES: Therefore, as I actually said at the beginning of this discussion, we should be grateful to whoever declared that pleasure is a process of becoming which has no being whatsoever. For it is obvious that this person makes a laughing stock of those who assert that pleasure is good.
+[54d] PROTARCHUS: Definitely.
+[54e] SOCRATES: And, indeed, this same person will also make a laughing stock of those whose objective consists in processes of becoming.
+[54e] PROTARCHUS: In what way? And what sort of people are you referring to?
+[54e] SOCRATES: I am referring to all who obtain relief from hunger and thirst, or anything of that sort, which may be relieved by a process of becoming, and are delighted by the process, as it is itself a pleasure. They say that life would be unbearable without the experiences of thirst and hunger, and all the others which may be said to follow upon such conditions.
+[55a] PROTARCHUS: Well, they seem to believe that anyway.
+[55a] SOCRATES: Now, I presume we would all agree that perishing is the opposite of coming into being.
+[55a] PROTARCHUS: It must be.
+[55a] SOCRATES: If someone were to choose a life based upon coming into being and perishing, he would not be choosing that third kind of life, in which there is neither pleasure nor pain, but only the purest possible understanding.
+[55a] PROTARCHUS: It seems, Socrates, that a lot of unreasonable consequences follow, once anyone proposes to us that pleasure is good.
+[55a] SOCRATES: A lot. And there is even more to be said.
+[55a] PROTARCHUS: In what way?
+[55b] SOCRATES: How can it be reasonable that there is nothing good or fair, in body or in anything else, except in soul? And that the good in the soul should be pleasure alone, while courage and self-control and reason, and the other goods which the soul contains, are neither good nor fair? What is more, must we refer to a man who is not experiencing pleasure but is in pain as bad, once he is in pain, even if he is the most excellent of men? And what’s more, must we refer to the man who experiences pleasure as distinguished in excellence, to the extent that he experiences more pleasure when he is pleased?
+[55c] PROTARCHUS: All these conclusions are as unreasonable as can be, Socrates.
+[55c] SOCRATES: Then, we should not be trying our utmost to conduct a comprehensive review of pleasure whilst showing scant regard for reason and knowledge. Let us make bold, and test these thoroughly for any unsoundness, so that we may discern what is naturally purest in them, and then make our joint decision by referring to what is truest in these two and in pleasure.
+[55c] PROTARCHUS: Right.
+[55d] SOCRATES: Well then, I believe that the knowledge involved in learning relates either to a skill or to education and nurture. Is this so?
+[55d] PROTARCHUS: It is so.
+[55d] SOCRATES: Now, in the case of manual skills, let us consider firstly whether some of them involve more knowledge, while others involve less, and whether we should regard the former as entirely pure, and the latter as less pure.
+[55d] PROTARCHUS: Yes, we must do this.
+[55d] SOCRATES: Then, should we deal with the chief skills separately in each case?
+[55d] PROTARCHUS: What are they, and how should we deal with them?
+[55e] SOCRATES: For instance, if someone were to remove counting, measuring and weighing from all of the skills, what was left of each would, so to speak, be worthless.
+[55e] PROTARCHUS: Yes, worthless indeed.
+[55e] SOCRATES: Anyway, after that, what is left would be estimation, and the exercise of the senses through experience and habit, and recourse to the powers of guesswork, which many call skills, since this ability is developed through study and hard work.
+[56a] PROTARCHUS: What you are saying is undeniable.
+[56a] SOCRATES: Now, in the first place, music is presumably full of this as it harmonises the sounds, not through measurement but by inference based on experience. Flute-playing, in general, seeks out the measure of each note by inference, and so to a large extent it involves an absence of clarity, combined with little certainty.
+[56a] PROTARCHUS: Very true.
+[56b] SOCRATES: And we shall find that the same applies to medicine, farming, navigation and military strategy.
+[56b] PROTARCHUS: Yes, certainly.
+[56b] SOCRATES: But building, I believe, uses far more measurements and instruments, and these provide it with much precision, and render it the most skilful of the various branches of knowledge.
+[56b] PROTARCHUS: In what way?
+[56b] SOCRATES: On the basis that both shipbuilding and house-building, along with numerous other skills, involve woodworking. For this skill, I believe, uses the ruler, the compass, lathe, chalk-line and an ingenious kind of set square.
+[56c] PROTARCHUS: Very much so, Socrates. What you are saying is correct.
+[56c] SOCRATES: Then, let us divide these so-called skills in two – those corresponding to music, which involve less precision in their activities, and those corresponding to building, which are more precise.
+[56c] PROTARCHUS: Let’s do that.
+[56c] SOCRATES: And the most precise of these are the skills which we just said are primary.
+[56c] PROTARCHUS: You appear to me to be referring to arithmetic, and whatever skills you mentioned along with it a moment ago.
+[56d] SOCRATES: Yes, certainly. But, Protarchus, should we also say that these subjects in turn are also twofold? What do you think?
+[56d] PROTARCHUS: What two aspects are you referring to?
+[56d] SOCRATES: Shouldn’t we point out first that the arithmetic of the multitude is one thing, while the arithmetic of those who engage in philosophy is something else again?
+[56d] PROTARCHUS: How could anyone ever propose a distinction between one kind of arithmetic and another?
+[56d] SOCRATES: This is no minor distinction, Protarchus. Indeed, there are people who enumerate units which are somehow unequal, such as two armies, or oxen, or two of the smallest or largest possible entities. But there are others who would never go along with this, unless someone was to propose that each of the units does not differ at all from any of the countless other units.
+[56e] PROTARCHUS: Then you are quite right to say that the difference between people who deal with numbers is not minor, so it makes sense that there are two types.
+[56e] SOCRATES: What about calculation and measurement used in building or trading, compared to the geometry and calculation associated with philosophy? Should we say that each subject is one, or should we propose that there are two?
+[57a] PROTARCHUS: Following what was said before, according to my vote there would be two types of each subject.
+[57a] SOCRATES: Correct. But do you appreciate why we have introduced these issues into the discussion?
+[57a] PROTARCHUS: Possibly, but I would like you to reply to the question which has just been asked.
+[57a] SOCRATES: Well, it seems to me anyway that this discussion – no less than when we first commenced it, in looking for a counterpart to pleasures – has gone on from there to investigate whether one kind of knowledge is purer than another kind of knowledge, just as one pleasure was purer than another.
+[57b] PROTARCHUS: Yes, and it is quite clear that that is the reason why these topics were introduced.
+[57b] SOCRATES: What now? Did we not discover previously that there is a skill applicable to various subjects, which may be more definite or less definite in one case than another?
+[57b] PROTARCHUS: Yes, certainly.
+[57b] SOCRATES: Yet, in these cases, did we not refer to a particular skill with a single name, giving the impression that it was one thing? Then again, are we now behaving as if this definite and pure skill is itself two things, when we ask whether the skill of the philosophic or the nonphilosophic people is more precise?
+[57c] PROTARCHUS: Yes, it certainly seems to me that this question does arise.
+[57c] SOCRATES: Well, what answer do we give, Protarchus?
+[57c] PROTARCHUS: Socrates! We have arrived at an amazingly significant distinction in relation to the clarity of various types of knowledge.
+[57c] SOCRATES: Doesn’t that make it easier for us to reply?
+[57c] PROTARCHUS: Of course. And we should state that these pure skills are far superior to the others, and any of them which are concerned with the endeavour of genuinely philosophic people are immeasurably superior, in precision and truth, in relation both to measure and to number.
+[57d] SOCRATES: Let us accept what you say, and placing our trust in you we can reply boldly to those who are so clever at dragging words about.
+[57d] PROTARCHUS: What sort of reply should we give?
+[57d] SOCRATES: That there are two arithmetical and two metrical skills, and countless other similar skills associated with them, which possess this twofold aspect though they share one common name.
+[57e] PROTARCHUS: Let’s give this answer, Socrates, along with our best wishes to these men whom you say are clever.
+[57e] SOCRATES: Are we saying, then, that these are the most precise forms of knowledge?
+[57e] PROTARCHUS: Very much so.
+[57e] SOCRATES: But, Protarchus, the power of dialectic would disown us should we decide that some other skill is preferable to it.
+[57e] PROTARCHUS: Should we explain again what dialectic is?
+[58a] SOCRATES: Obviously it is the skill which understands every skill we are now discussing, at least.⁴ For I believe that anyone who is endowed with even a little reason regards the understanding of being and reality and that which is always entirely the same by nature as the truest knowledge by far. But what about you? How would you decide the issue, Protarchus?
+[58a] PROTARCHUS: Well, Socrates, I heard consistently and repeatedly from Gorgias that skill in persuasion is greatly superior to all other skills, for everyone is enslaved by it, not by force, but willingly, so it is by far the best skill of all. And now I do not wish to take up a position opposed either to you or to him.
+[58b] SOCRATES: I think you wanted to say “take up arms”, but you dropped that wording out of politeness.
+[58b] PROTARCHUS: Let it be so then, if you think it so.
+[58b] SOCRATES: Well, in that case, am I responsible for your inadequate understanding?
+[58b] PROTARCHUS: In what way?
+[58c] SOCRATES: Protarchus, my friend, I was not yet asking what skill or knowledge exceeds all in magnitude, excellence, and the extent of its benefit to us. No, the skill which pursues what is clear and precise and perfectly true, even if it is minor and of little benefit, is what we are searching for now. But look, you will not become an enemy of Gorgias if you grant that his own skill is supreme in relation to its benefit to humanity, while this process we are discussing is the very truest. It is just like the example of whiteness I gave earlier, where even a little pure colour is superior to a lot of colour which is not pure. And now, after intense thought and proper discussion, we should look neither to the benefits of any branch of knowledge, nor to its reputation, but only to whether there is a certain natural capacity in our souls to love the truth and perform all actions for its sake. We should declare that this power deserves close attention, and we should state whether this is most likely to possess pure reason and understanding, or whether we should look for something else which is better.
+[58e] PROTARCHUS: Well, I am considering this, and I think it is hard to accept that any other skill or knowledge adheres more closely to truth than this one.
+[58e] SOCRATES: Now, are you saying what you have just said because you realise that the various skills, and those who work at them, in the first place make use of opinions and are earnestly investigating matters of opinion? And even if they think they are enquiring into nature, you must understand that they are, in fact, spending their lives investigating this universe, how it has arisen, what happens to it, and how it behaves? Is this what we would say? Or how would we express it?
+[59a] PROTARCHUS: In this way.
+[59a] SOCRATES: So, a person like this is not taking on the task of enquiring into things that always are, but into things that are becoming, will become, and have become.
+[59a] PROTARCHUS: Very true.
+[59b] SOCRATES: Now, would we say, in strictest truth, that anything clear arises from these when they have never ever remained the same, never will, and are not so at present?
+[59b] PROTARCHUS: No, how could we?
+[59b] SOCRATES: Well, how could we ever achieve any certainty at all about matters which have never attained any certainty whatsoever? ––––– 4 Following Bury’s text here.
+[59b] PROTARCHUS: I do not think it is possible at all.
+[59b] SOCRATES: So, there is no reasoning or any knowledge about them which is perfectly true.
+[59b] PROTARCHUS: No, that is not likely.
+[59b] SOCRATES: Well then, we should bid a final farewell to you and me, Gorgias and Philebus, and instead use the argument to make the following case.
+[59c] PROTARCHUS: What case?
+[59c] SOCRATES: That we shall attain the certain, the pure, the true, and what we call absolute, among what is ever the same, unchanging and unmixed, or among whatever is most akin to these. All else should be declared to be secondary or inferior.
+[59c] PROTARCHUS: What you say is very true.
+[59c] SOCRATES: And wouldn’t it be most appropriate to assign the most beautiful names for such entities to whatever is most beautiful?
+[59c] PROTARCHUS: That sounds reasonable anyway.
+[59d] SOCRATES: Are not reason and understanding the names which would be most honoured?
+[59d] PROTARCHUS: Yes.
+[59d] SOCRATES: So, these terms are properly applicable, in their most precise sense, to reflections upon what actually is.
+[59d] PROTARCHUS: Yes, certainly.
+[59d] SOCRATES: And these are the very terms I presented for our adjudication earlier.
+[59d] PROTARCHUS: Of course, Socrates.
+[59d] SOCRATES: Very well. Now, if someone were to say that this process of mixing understanding with pleasure turns us into craftsmen, with the materials or constituents for manufacturing something spread before us, he would be making a very good analogy.
+[59e] PROTARCHUS: Very much so.
+[59e] SOCRATES: Then the next thing we should do is set about mixing them.
+[59e] PROTARCHUS: Of course.
+[59e] SOCRATES: Well, would it be appropriate to set out some principles and reminders for ourselves?
+[59e] PROTARCHUS: Of what kind?
+[60a] SOCRATES: We were also reminded of these before, but I think the proverb puts it nicely, that “a good point may be repeated twice or even thrice in a speech”.
+[60a] PROTARCHUS: Of course.
+[60a] SOCRATES: Then, by Zeus, let’s proceed, for I believe that what was said then amounts to something like this.
+[60a] PROTARCHUS: Something like what?
+[60a] SOCRATES: Philebus says that pleasure is the right objective for every creature, and they should all aim for this, and this in itself constitutes the good for all of them. And these two names, good and pleasant, have been correctly assigned to one entity which possesses a single nature. But Socrates denies that these two are one – they are two, just as the names are, and the good and pleasant have different natures from one another – and that understanding involves a greater portion of good than pleasure does. Is that how things stand, Protarchus? And is that what was said before?
+[60b] PROTARCHUS: Yes, definitely.
+[60b] SOCRATES: Isn’t there a further point we agreed about before, and could still agree about now?
+[60b] PROTARCHUS: What is it?
+[60b] SOCRATES: That the nature of the good differs from everything else in a particular way.
+[60c] PROTARCHUS: Which is?
+[60c] SOCRATES: Any creature which possessed it permanently, entirely, and in every way, would not ever stand in need of anything else, and would be completely self-sufficient. Is this so?
+[60c] PROTARCHUS: It is so, indeed.
+[60c] SOCRATES: Didn’t we attempt in the discussion to assign a distinct life to each of them, one a life of pleasure unmixed with understanding, and the other in like manner a life of understanding without the least portion of pleasure?
+[60c] PROTARCHUS: That was it.
+[60c] SOCRATES: Now, did we think at the time that either of these lives was adequate for anyone?
+[60d] PROTARCHUS: No, how could we?
+[60d] SOCRATES: And yet, if we went somewhat astray at the time, anyone may now revise it and state it more correctly. He should assign memory, understanding, knowledge and right opinion to the same class, and consider whether anyone would agree to possess or acquire anything whatsoever in the absence of these. Would he accept the most extensive and intense pleasure without the true opinion that he was enjoying it, without any knowledge at all of the experience he was undergoing, or any memory of the experience, for any period of time? And he should also ask the same question about understanding. Would anyone accept the possession of understanding without any pleasure, even the slightest, rather than having it along with some pleasures? Or would he accept all the pleasure without any understanding, rather than having it in turn along with some understanding?
+[60e] PROTARCHUS: No one would accept it, Socrates, and there is no need to ask these questions so often.
+[61a] SOCRATES: ln that case, would the perfect, the supreme good which everyone desires, be either of these two?
+[61a] PROTARCHUS: How could it be?
+[61a] SOCRATES: Then we need to understand the good, either in its clarity or in outline, so that as we said we may decide how to award second place.
+[61a] PROTARCHUS: Correct.
+[61a] SOCRATES: Well, haven't we found a sort of pathway towards the good?
+[61a] PROTARCHUS: What is it?
+[61b] SOCRATES: It is as if you were looking for a particular person and you first found out exactly where he lived. Surely that would be a significant step in the search for the person.
+[61b] PROTARCHUS: Of course.
+[61b] SOCRATES: And, indeed, a certain argument has now advised us, as it did at the start of our discussion, not to seek the good in the unmixed life, but in the mixed life.
+[61b] PROTARCHUS: Certainly.
+[61b] SOCRATES: In that case, is there greater hope that the good will be more evident in a life which has been beautifully mixed, than in a life which has not?
+[61b] PROTARCHUS: Much greater.
+[61c] SOCRATES: Then, let us set about mixing them, and pray to the gods, either Dionysus or Hephaestus, or whichever god has been allotted the honour of conducting the blending.
+[61c] PROTARCHUS: Yes, certainly.
+[61c] SOCRATES: And, indeed, we have fountains set before us, just as if we were wine-bearers. The fountain of pleasure may be likened to honey, while the sobering, unintoxicating fountain of understanding is like unsweetened healthy water. And we must endeavour to mix these two as beautifully as we can.
+[61c] PROTARCHUS: So we must.
+[61d] SOCRATES: Now, the first question is, would we best achieve a beautiful mixture by combining all pleasure with all understanding?
+[61d] PROTARCHUS: Perhaps.
+[61d] SOCRATES: But this is not safe. I think I have an idea that would enable us to carry out the mixing with less risk.
+[61d] PROTARCHUS: Tell me what it is.
+[61d] SOCRATES: Did we find, so we thought, that one pleasure was more truly a pleasure than another, and indeed that one skill was also more precise than another skill?
+[61d] PROTARCHUS: They must be.
+[61d] SOCRATES: And knowledge actually excels over knowledge, as in one case it was concerned with whatever comes into being and perishes, and in the other with things that neither come to be nor perish, but are always exactly the same as they are. Reflecting on these, on the basis of truth, we regarded the second as truer than the first.
+[61e] PROTARCHUS: Yes, and rightly so.
+[61e] SOCRATES: Now, if we were to look at the truest portions of these two, and mix them together first, would these mixtures be sufficient to provide us with the most prized life? Or would we still need portions which are not like these?
+[62a] PROTARCHUS: It seems to me anyway that we should do as you suggest.
+[62a] SOCRATES: Let us suppose that there is a man among us with an understanding about what justice is, who can give an account accordant with reason, and who also appreciates everything else there is in the very same way.
+[62a] PROTARCHUS: Very well, let’s do that.
+[62a] SOCRATES: Now then, will such a man have sufficient knowledge if he can give an account of the sphere itself and circle itself, which are divine, but is ignorant of this sphere and that circle of the human realm, even when using straight edges and circles in house building and other similar activities?
+[62b] PROTARCHUS: If knowledge consists of only divine knowledge, Socrates, then we are in a ridiculous predicament.
+[62b] SOCRATES: Are you saying that we should put the uncertain and impure skill associated with the false straight edge and circle into the mixture with the others?
+[62b] PROTARCHUS: Yes, we must, if any of us is even going to find his own way home every day.
+[62c] SOCRATES: And what about music? We said a little earlier that it is full of conjecture and imitation, and therefore lacks purity. So, should we add this to the mixture?
+[62c] PROTARCHUS: It appears to me that we must, if we are to have a life which is any kind of life at all.
+[62c] SOCRATES: In that case, do you want me to surrender, like a doorkeeper who is pushed and pressed by a crowd and lets the doors fly open, so that every kind of knowledge floods in, and the pure mixes alike with the deficient?
+[62d] PROTARCHUS: Socrates, I do not know what harm it would do to admit all the other kinds of knowledge once we had the primary kinds.
+[62d] SOCRATES: So, shall I let all of them flood into the receptacle, the valley, which Homer so poetically describes?⁵
+[62d] PROTARCHUS: Yes, certainly.
+[62d] SOCRATES: They have all been admitted. And now we must go once more to the fountain of pleasures. Indeed, we have not carried out our intention of mixing the true portions of the pleasures first. Instead, due to our indiscriminate desire for all knowledge, we have allowed it all in at once even before the pleasures.
+[62e] PROTARCHUS: Very true.
+[62e] SOCRATES: Then it is time for us to decide also whether all these pleasures should be allowed in together, or we should first admit only those which are true.
+[62e] PROTARCHUS: It makes a significant difference in terms of safety to let the true pleasures in first.
+[62e] SOCRATES: Let them in, then! And what is the next question? If there are some necessary pleasures, as in the other case, should we also add these to the mix?
+[62e] PROTARCHUS: Why not? Surely the necessary ones should be added.
+[63a] SOCRATES: And yet we said it was useful, and not harmful, to have knowledge of all skills throughout our lives. Well, if we now say the same thing about pleasures, that it is of benefit to us and not harmful to anyone to enjoy all pleasures throughout life, they should all be included in the mix.
+[63a] PROTARCHUS: In that case, what should we say about the pleasures themselves? And what should we do?
+[63a] SOCRATES: It is not us who should be questioned, Protarchus, but there is a certain question we may put to the pleasures themselves, and to the instances of understanding, in relation to one another.
+[63b] PROTARCHUS: What sort of question?
+[63b] SOCRATES: “My friends, be ye called pleasures or any other name,⁶ would you prefer to live in the presence of all understanding, or in the absence of understanding?” I believe there is a particular response which they must give here.
+[63b] PROTARCHUS: What sort of response?
+[63c] SOCRATES: Exactly what was said before. “It is not really possible or useful for any class to be single, solitary and absolute. Indeed, we believe, comparing one with another, that in the case of all these classes it is best for us to live in the company of knowledge of all the others, and as complete a knowledge as possible of each one of us.”
+[63c] PROTARCHUS: “Yes, what you have just said is excellent,” will be our reply.
+[63c] SOCRATES: And rightly so. Now, we must put our question once more, this time to understanding and reason. “Would you like to include any pleasures in the mixture?” Yes, that is what we would say in questioning reason and understanding. And they would probably reply, “Pleasures of what kind?”
+[63c] PROTARCHUS: Quite likely.
+[63d] SOCRATES: Well anyway, our conversation continues as follows. We shall ask, “In addition to those true pleasures, do you still feel a need for the company of the greatest and most intense pleasures?” And they would probably say, “How could we, Socrates, when they present countless impediments to us, disturbing the souls in which we reside with insane pleasures, and not allowing us to come into being in the first place? Indeed, in most cases, they totally destroy whatever offspring we bring to birth by engendering forgetfulness through inattention. But please regard those true and pure pleasures you mentioned as our near kindred, along with any others which involve health and sound-mindedness, and indeed any pleasures which attend upon the totality of excellence, and follow that everywhere as if it were a god. These you may add to the mix. “But surely it would be quite irrational for someone, who wishes to see a mixture and blend which is as beautiful and as free from strife as possible, to put the pleasures which involve thoughtlessness and all sorts of depravity into the mix with reason, especially if he is trying to understand from this what precisely is good by nature in man and in the universe, and to divine its precise form.” Well, shall we not say that reason has responded sensibly and in accord with itself when it says all this on behalf of itself, memory, and right opinion?
+[64a] PROTARCHUS: Entirely so.
+[64a] SOCRATES: Yes, but something else is needed, otherwise nothing at all would ever have come into being.
+[64b] PROTARCHUS: What is it? ––––– 5 Iliad iv.452. 6 See 11b.
+[64b] SOCRATES: Anything which we do not combine with truth would not ever truly come into being, nor would it ‘be’ once it had come into being.
+[64b] PROTARCHUS: No, how could it?
+[64b] SOCRATES: It simply could not. Now, if anything else is still lacking in this admixture, you and Philebus should say what it is. For it does appear to me that the present account is complete. It is a non-physical order which presides beautifully over an ensouled body.
+[64b] PROTARCHUS: Well, on that basis, Socrates, you may say that I accept the account.
+[64c] SOCRATES: And would we be right in saying that in a sense we are standing before the portals of the good, and the dwelling place of its kindred?
+[64c] PROTARCHUS: So it seems to me, anyway.
+[64c] SOCRATES: What, then, would we say is most valuable in this admixture, and at the same time most responsible for such an arrangement being attractive to everyone? For once we have seen this, we can go on to consider whether it stands in closer natural kinship with pleasure, or with reason, in the overall scheme.
+[64d] PROTARCHUS: And rightly so, for this is of the utmost significance for the decision before us.
+[64d] SOCRATES: And, indeed, it is not difficult to discern the cause whereby any mixture at all becomes either extremely valuable or entirely worthless.
+[64d] PROTARCHUS: What are you referring to?
+[64d] SOCRATES: I believe there is no man who is ignorant of this.
+[64d] PROTARCHUS: Of what?
+[64d] SOCRATES: That any mixture which does not somehow involve some measure – and the nature – of symmetry must destroy its own components and, first and foremost, itself. For something like this is not even a mixture, but is truly a jumble which has been thrown together – in fact, a constant affliction to those who have acquired it.
+[64e] PROTARCHUS: Very true.
+[64e] SOCRATES: And now we see that the power of the good has fled for refuge into the nature of the beautiful. For surely measure and symmetry always turn out to be beauty and excellence.
+[64e] PROTARCHUS: Yes, certainly.
+[64e] SOCRATES: And, indeed, we said that truth is mixed with them in the blend.
+[64e] PROTARCHUS: Certainly.
+[65a] SOCRATES: Therefore, if we are unable to capture the good in a single form, we may comprehend it with these – beauty, symmetry and truth. Let us declare that the three may properly be regarded as a unity, responsible for the condition of the mixture. And because of this unity, which is good, such a mixture becomes good.
+[65a] PROTARCHUS: You are perfectly right.
+[65a] SOCRATES: Then, at this point, Protarchus, anyone may be a satisfactory judge of whether it is pleasure or understanding that is more closely related to the supreme good, and is more valuable among men and gods.
+[65b] PROTARCHUS: Yes, that is obvious. But it is best to complete the discussion nevertheless.
+[65b] SOCRATES: In that case, we should judge each of the three individually in relation to pleasure and reason. For we need to decide which of the two should be assigned greater kinship with the three.
+[65b] PROTARCHUS: Are you referring to beauty, truth and measure?
+[65c] SOCRATES: Yes. But take truth first, Protarchus, and once you have taken it and considered the three – reason, truth and pleasure – take your time, and answer for yourself whether pleasure or reason is more akin to truth.
+[65c] PROTARCHUS: What time do I need? Indeed, I believe that they differ enormously. For pleasure is the most deceptive thing of all. And by report, in the case of amorous pleasures which seem to be the most powerful, even the breaking of oaths is pardoned by the gods, as if the pleasures were just like children who have not attained even the smallest portion of reason. But reason, on the other hand, is either the very same as truth, or resembles it more closely than anything else, and is truer than all else.
+[65d] SOCRATES: Now, consider measure next in the same way, and ask whether pleasure has more than understanding, or understanding has more than pleasure.
+[65d] PROTARCHUS: This question, too, is easy to deal with, for I do not believe that anyone would find anything at all which is more unmeasured than pleasure and excitement. And in contrast, nothing at all could ever be more measured than reason and knowledge.
+[65e] SOCRATES: That is very well expressed. Nevertheless, you should still answer the third question. Do we say that reason partakes of beauty to a greater extent than the class of pleasure, so that reason is more beautiful than pleasure? Or is it the other way around?
+[65e] PROTARCHUS: Now, Socrates, no one either awake or in a dream has ever seen or conceived of understanding and reason as becoming ugly, or being ugly now or in the future in any way whatsoever.
+[65e] SOCRATES: Correct.
+[65e] PROTARCHUS: But somehow when we see anyone enjoying pleasures, particularly if they are quite intense, and we behold the ridiculous or utterly base aspects associated with them, we ourselves are ashamed and remove them from view and hide them as best we can, consigning all such activities to the night because the light of day should not have sight of them.
+[66a] SOCRATES: Then you will proclaim to all, Protarchus, by sending forth messages and speaking to those who are present that pleasure is not the first of possessions, nor indeed the second. No, the first somehow involves measure, moderation and appropriateness, and all that must be regarded as similar to these.⁷
+[66a] PROTARCHUS: That’s how it appears from what we are now saying, anyway.
+[66b] SOCRATES: And the second is associated with symmetry, beauty, completeness, sufficiency, and whatever, for its part, belongs to that family.
+[66b] PROTARCHUS: Quite likely.
+[66b] SOCRATES: And based upon my prophecy, if you assign third place to reason and understanding you would not have strayed far from the truth.
+[66b] PROTARCHUS: Perhaps.
+[66b] SOCRATES: Should fourth place go to knowledge, skill, and what are called right opinions, which we designated as belonging to the soul itself? Do these come fourth after the other three, since they are more akin to the good than pleasure is?
+[66c] PROTARCHUS: Perhaps so.
+[66c] SOCRATES: Then are the pleasures which we defined as devoid of pain in fifth place? We called these the pure pleasures of the soul itself, associated with knowledge in some cases and with sense perception in others.
+[66c] PROTARCHUS: Perhaps.
+[66c] SOCRATES: “In the sixth generation, bring an end to the well-ordered song”, says Orpheus. Then, it is likely that our argument is coming to rest in the sixth decision, and there is nothing left for us after this except to provide a sort of summation of what has been said.
+[66d] PROTARCHUS: Yes, we need to do that.
+[66d] SOCRATES: Come on. With an offering to the saviour, let’s call the same argument to give evidence for the third time.
+[66d] PROTARCHUS: What sort of argument? ––––– 7 Omitting the last three words of this paragraph as corrupt, following D. Frede.
+[66d] SOCRATES: Philebus proposed that, for us, the good is pleasure, complete and entire.
+[66d] PROTARCHUS: Socrates, apparently when you said “for the third time”, you meant that we must simply take up the argument again from the beginning.
+[66e] SOCRATES: Yes, but let us hear what comes next. For once I had appreciated the accounts which have been given just now, and became disgusted by the principle which is stated not only by Philebus but also a countless number of others, I asserted that reason is far superior to pleasure, and also better for the life of humanity.
+[66e] PROTARCHUS: That is what was said.
+[66e] SOCRATES: And yet, suspecting that there were many other candidates, I said that if anything turned out to be better than these two, I would side with reason against pleasure in the struggle for second place, and that pleasure would be deprived even of second place.
+[67a] PROTARCHUS: Yes, you did say that.
+[67a] SOCRATES: And after that, it was shown very adequately that neither of these two is adequate.
+[67a] PROTARCHUS: Very true.
+[67a] SOCRATES: Therefore, on the basis of this argument, pleasure and reason set aside their claim that either of them is the good itself, as they are devoid of self-sufficiency and the capacity for adequacy and completeness.
+[67a] PROTARCHUS: Absolutely correct.
+[67a] SOCRATES: But when a third contestant turned out to be superior to either of these two, reason proved then to be infinitely more akin to and, by nature, closer than pleasure to the character of the victor.
+[67a] PROTARCHUS: It did, indeed.
+[67a] SOCRATES: Therefore, on the basis of the judgment evinced by the current argument, the power of pleasure would get fifth place.
+[67a] PROTARCHUS: So it seems.
+[67b] SOCRATES: But it would never get first place, not even if all the cattle and horses and all of the other wild beasts were to make this assertion through their pursuit of pleasure. Most people believe them, just as soothsayers believe birds and judge pleasures to be the best means to a good life for us, and they regard the animal passions as authoritative witnesses rather than the ardent pronouncements constantly uttered under the inspiration of the Muse, Philosophy.
+[67b] PROTARCHUS: Socrates, we all agree now that what you have said is perfectly true.
+[67b] SOCRATES: Will you also let me go then?
+[67b] PROTARCHUS: There is a small matter still outstanding, Socrates. Indeed, I am sure you will not give up before we do, so I shall remind you of the remaining issues. –––––
+
+## Notes
+
+[1] See Iliad viii.539 for this epithet for the gods. Socrates’ characterisation of the problem in this way underscores its seriousness.
+[2] Theuth was the Egyptian god of the moon, knowledge, wisdom, writing, hieroglyphics, etc. He was often depicted with the head of an ibis.
+[3] Iliad xviii.108-109, Hackforth.
+[4] Following Bury’s text here.
+[5] Iliad iv.452.
+[6] See 11b.
+[7] Omitting the last three words of this paragraph as corrupt, following D. Frede.
