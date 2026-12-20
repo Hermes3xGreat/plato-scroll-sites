@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://plato-scroll.com/sitemap.xml
+# AI guide: https://plato-scroll.com/llms.txt
