@@ -1,0 +1,247 @@
+Hipias Menor — Plato
+====================
+ΙΠΠΙΑΣ ΜΙΚΡΟΣ
+Translation/edition: J. D. García Bacca (UCV 1980–1983)
+Language: Spanish
+Read in Plato Scroll: https://plato-scroll.com/s/hippmin/
+This file: https://plato-scroll.com/text/hippmin-h.txt
+Other editions of this work:
+  - David Horan: https://plato-scroll.com/text/hippmin.txt
+  - Benjamin Jowett: https://plato-scroll.com/text/hippmin-b.txt
+  - H.N. Fowler (Loeb, 1926): https://plato-scroll.com/text/hippmin-c.txt
+  - Greek text: https://plato-scroll.com/text/hippmin-e.txt
+  - Floyer Sydenham, ed. Thomas Taylor (1804): https://plato-scroll.com/text/hippmin-g.txt
+Sources and licences: https://plato-scroll.com/attribution.html
+Numbers in [brackets] are the edition's reference loci (Stephanus, Bekker, book.line, page...). Superscript numerals refer to the Notes at the end.
+
+[363a] Eúdico: Pero, ¿por qué callas, Sócrates, después de tamaña exhibición de Hipias, y no alabas con nosotros algo de lo dicho, o lo refutas si no te parece haberse bellamente dicho? Especialmente porque estamos comprometidos precisamente nosotros a quienes tantísimo, tal pretendemos, nos importan las discusiones en filosofía.
+[363a] Sócrates: Por cierto, Eúdico, cosas hay que gustosamente preguntara a Hipias de entre las que acaba de decir sobre Homero. Pues oí decir a Apemanto tu padre que la llíada de Homero era más bello poema que la Odisea, más bello tanto cuanto es más excelente Aquiles que Ulises, —que uno de estos poemas, afirmaba, se hizo en pro de Ulises; y el otro, en pro de Aquiles. Sobre esto, pues, preguntaría gustosamente a Hipias, si le place, su opinión acerca de ambos varones qué afirma con eso de “'más excelente”, ya que, por cierto, nos ha dado, respecto de otros puntos, una exhibición rica y variada sobre otros poetas y sobre Homero.
+[363c] Eúdico: No va, evidentemente, a recelarse Hipias de responder si le preguntas algo. Pues bien, Hipias: si te pregunta Sócrates algo, ¿responderás? O si no, ¿qué harás?
+[363c] Hipias: Y, ¿pues no haría algo raro, Eúdico, si saliera yo de mi casa en Elis para ir a Olimpia, al gran festival de los griegos, cuando son las olimpíadas y fuera al santuario donde me ofrezco a hablar de lo que alguien elija de entre lo que he preparado para la exhibición, y a responder al que quiera preguntar algo, mas ahora huyera de responder a la pregunta de Sócrates?
+[363d] Sócrates: Feliz de ti, Hipias, que te pasa eso de llegar, cada olimpiada, al templo tan esperanzado de alma en cuanto a sabiduría. Y me admirara de que entre los atletas de cuerpo hubiera alguno tan impertérrito y confiado en su cuerpo, al ir allá a concurrir, como afirmas tú estarlo de mente.
+[364a] Hipias: Razonablemente, Sócrates, me pasa eso, porque, desde que comencé a competir en las olimpíadas, no me encontré jamás con ninguno superior en nada a mí.
+[364b] Sócrates: ¡Bello exvoto, Hipias, es esa tu fama de sabiduría tanto para la Ciudad de Elis como para tus padres! Ahora bien, ¿qué nos dices acerca de Aquiles y de Ulises?; ¿quién es el más excelente, y en qué afirmas serlo? Porque cuando estábamos dentro, y tú hiciste tu exhibición, quedé preso de lo que decías; me retuve, pues, de intervenir con preguntas porque había dentro demasiada gente y para no entorpecer, preguntándote, la exhibición; pero ahora que somos menos y que Eúdico me insta a que pregunte, di e instrúyenos claramente en lo que acerca de ambos varones decías. ¿Cómo los distinguías?
+[364c] Hipias: Pues bien, Sócrates, quiero explicar más claramente lo que sobre ese y otros puntos digo. Afirmo, pues, que Homero hizo a Aquiles el varón mejor de los idos a Troya; a Néstor, el más sabio; y el más astuto, a Ulises.
+[364c] Sócrates: ¡Rebién!, Hipias, ¿me harías el favor de no burlarte de mí, si soy tardo en aprender lo que dices y te lo repregunto muchas veces? A pesar de esto, trata de responderme mansa y benévolamente.
+[364c] Hipias: Vergonzoso fuera, Sócrates, si enseñara eso mismo a otros y cobrara por ello, cual creo se me debe, en dinero; mas que, interrogado por ti, no fuera considerado y no te respondiera mansamente.
+[364d] Sócrates: Muy bellamente dicho. Me pareció que cuando afirmaste haber hecho el poeta a Aquiles el mejor,. —y cuando a Néstor el más sabio— comprender lo que decías; pero al indicar tú que el poeta había hecho, en el poema, a Ulises el más astuto, con eso —para decirte la verdad— no sé de todo en todo qué dices. Tal vez lo comprenda mejor si me contestas: ¿A Aquiles, no lo hizo Homero astuto?
+[364e] Hipias: Nada menos que eso, Sócrates, sino el más sencillo y veraz, porque, en las Preces, cuando Homero hace que dialoguen entre sí, dice entonces Aquiles a Ulises: Laertiades, progenie de Júpiter; hábil en trucos, Ulises; Preciso es que, sin reserva, te declare mi pensamiento: tal cual lo realizaré y cómo pienso llevarlo a cabo: Odioso me es, cual las puertas del Hades.
+[365b] quien una cosa tiene en su mente, y otra dice.
+[365b] Pues bien: yo declararé lo que y cómo se lo llevará a cabo.
+[365b] En tales palabras se manifiesta el talante de cada uno de esos varones; que Aquiles sería el veraz, sencillo; mas Ulises, el astuto y falso, porque el poeta hace que Aquiles diga tales palabras a Ulises.
+[365b] Sócrates: Ahora, pues, Hipias, casi casi comprendo lo que dices: al astuto llamas “falso”, —tal parece.
+[365b] Hipias: Perfectamente, Sócrates; porque tal hizo Homero a Ulises en muchos lugares de la Llíada y de la Odisea
+[365b] Sócrates: Así que, al parecer, para Homero, el uno es varón veraz; el otro, falso; mas no, el mismo.
+[365b] Hipias: Pues, ¿cómo no va a ser así, Sócrates?
+[365b] Sócrates: ¿También así te lo parece, Hipias?
+[365b] Hipias: De todo en todo; porque terrible sería si no fuera así.
+[365b] Sócrates: Dejemos, pues, a Homero; ya que es imposible repreguntarle qué pensaba al hacer tales versos. Mas ya que tú pareces haber tomado esta causa en tus manos y opinas, tal afirmas, decir lo mismo que Homero, respóndeme a la vez por Homero y por ti mismo.
+[365d] Hipias: Así será; pregunta brevemente lo que quieras.
+[365d] Sócrates: Hablas de los falsos cual de impotentes para hacer algo —como lo son los enfermos—, ¿o cual de potentes para algo?
+[365d] Hipias: Por mí, que cual de potentes, grandemente; y, de entre muchas cosas y varias en la de engañar a los hombres.
+[365d] Sócrates: Son, pues, al parecer y según tus palabras, potentes y astutos.
+[365e] ¿Es así?
+[365e] Sócrates: ¿Pero son astutos y engañadores por estupidez e insensatez o por habilidad y una cierta inteligencia?
+[365e] Hipias: — Lo son, sobre todo, por habilidad e inteligencia.
+[365e] Sócrates: Así que son inteligentes, al parecer.
+[365e] Hipias: ¡Por Júpiter!, y demasiado.
+[365e] Sócrates: Mas siendo inteligentes, no conocen, ¿o conocen lo que hacen?
+[365e] Hipias: Y muy bien que lo conocen; por esto son pillos.
+[365e] Sócrates: Mas, conociendo lo que conocen, ¿son ignorantes O sabios? "
+[366a] Hipias: Sabios, pues; y ciertamente, en eso: en engañar.
+[366a] Sócrates: ¡Tente ya!; recordemos qué es lo que dices; ¿afirmas que los falsos son potentes, inteligentes, sabios en lo que son falsos?
+[366a] Hipias: Pues lo afirmo.
+[366a] Sócrates: ¿Pero son diferentes los veraces de los falsos, y contrarísimos entre sí?
+[366a] Hipias: Eso digo.
+[366a] Sócrates: ¡Tente ya!; como parece, según tus palabras, los falsos son algunos de la clase de los potentes y sabios.
+[366a] Hipias: Absolutamente.
+[366b] Sócrates: Pero cuando dices que los falsos son potentes y sabios, ¿dices que son potentes para eso mismo: falsear, si lo quieren, o que son impotentes respecto de eso mismo, de falsear?
+[366b] Hipias: Potentes de seguro.
+[366b] Sócrates: Para decirlo, pues, resumidamente, los falsos son sabios y a la vez potentes en falsear.
+[366b] Hipias: Sí.
+[366b] Sócrates: Quien, pues, sea impotente para falsear, o ignorante, no podría ser falso.
+[366b] Hipias: Así es.
+[366b] Sócrates: Mas es potente quien haga algo cuando lo quiera. Ne me refiere al impedido por enfermedad o cosas tales, al modo que tú puedes escribir mi nombre, cuando quieras, —en este sentido lo digo. ¿Y no es a quien de este modo se haya al que tú llamas “potente”?
+[366c] Hipias: — Si
+[366c] Sócrates: Pues bien: dime, Hipias, ¿no eres tú, ciertamente, experto en cuentas y cálculo?
+[366c] Hipias: Y mucho más que ningún otro, Sócrates.
+[366c] Sócrates: Así, pues, si alguien te preguntara qué número da tres por setecientos, ¿contestarías deprisa y mejor que ninguno la verdad acerca de eso?
+[366d] Sócrates: ¿Porque eres el más potente y sabio en eso?
+[366d] Hipias: — Sí.
+[366d] Sócrates: Por ser, pues, solamente el más sabio y potente, ¿o por ser el mejor precisamente en lo que eres el más potente y sabio, a saber: en cálculo?
+[366d] Hipias: Por ser el mejor, Sócrates.
+[366d] Sócrates: Serías, pues, el más potente para decir lo verdadero acerca de esto, ¿Es así?
+[366d] Hipias: — Así lo creo.
+[366e] Sócrates: Pero, ¿y de lo falso sobre eso mismo? Como anteriormente, respóndeme generosa y espléndidamente, Hipias. Si alguien te preguntara cuántos son tres por setecientos, ¿quién mejor que tú le dijera una falsedad y dijera siempre lo mismo sobre eso, caso de querer falsear y no responder jamás la verdad? ¿O el ignorante en cuentas podría, queriéndolo, falsear mejor que tú? ¿O bien el ignorante, queriendo muchas veces decir una falsedad, diría involuntariamente la verdad, —si tal pasa, será por no saber; mas tú, por sabio, si quisieras falsear, falsearías siempre de la misma manera?
+[367a] Hipias: Sí; así es, tal como lo dices.
+[367a] Sócrates: Mas el falsario lo es respecto de otras cosas, ¿pero no podría falsear sobre Número y números?
+[367a] Hipias: ¡Por Júpiter!, aun sobre Número.
+[367a] Sócrates: Pongamos, pues, Hipias, hasta el que haya un hombre falsario en punto a cálculo y a número.
+[367b] Hipias: — Sí.
+[367b] Sócrates: Pues, ¿quién sería el tal? ¿No ha de poseer, si ha de llegar a ser falsario, como tú acabas de admitir, el poder de falsear? Porque del impotente para falsear, recuérdalo, dijiste que no llegaría, ni por azar a falsario.
+[367b] Hipias: Me recuerdo y así se dijo.
+[367b] Sócrates: Así que, patentemente, eres tú el más poderoso para falsear en cosas de cálculos.
+[367c] Hipias: Ciertamente.
+[367c] Sócrates: ¿Así que el mismo es el potente para decir en falso y en verdadero en materia de cálculos? Pero ese sería el bueno en eso: ¿el calculista?
+[367c] Hipias: —Si.
+[367c] Sócrates: ¿Quién, pues, resulta falsario, Hipias, en cálculos sino el bueno?, porque él es el potente; él es además el veraz.
+[367c] Hipias: Parece.
+[367c] Sócrates: ¿Ves, pues, cómo el mismo es falsario y veraz En este punto, y que en nada es mejor el veraz que el falsario?, son, pues, el mismo y no se han de contrarísima manera, —cual tú, hace un momento, pensabas.
+[367d] Hipias: Parece que no, en este caso.
+[367d] Sócrates: ¿Quieres, pues, que lo consideremos en otro?
+[367d] Hipias: Si tú lo quieres.
+[367d] Sócrates: ¿No eres además, experto en geometría?
+[367d] Hipias: Yo, ciertamente, sí.
+[367d] Sócrates: Pues, ¿qué?; ¿no pasa lo mismo en geometría?; ¿que el mismo es el más potente para falsear y decir lo verdadero sobre figuras, a saber: el geómetra?
+[367d] Hipias: — Sí.
+[367d] Sócrates: Pues, ¿quién otro, sino ése, es el bueno en esto?
+[367e] Hipias: — No otro.
+[367e] Sócrates: ¿Así que el geómetra bueno y sabio es, para ambas cosas, el más potente? ¿Y que si de haber alguien falsario en figuras, tal sería el bueno?, porque él es el potente; mas el malo sería impotente para falsear, de manera que el impotente no llegaría a falsario, —así se convino.
+[367e] Hipias: Así es
+[367e] Sócrates: Pues bien: consideremos un tercer caso: el astrónomo, ¿No te tienes por mejor sabido de tal arte que de las anteriores? ¿Es así, Hipias?
+[368a] Hipias: — Sí.
+[368a] Sócrates: ¿Así que pasa también lo mismo en astronomía?
+[368a] Hipias: Es verosímil, Sócrates.
+[368a] Sócrates: Así, pues, en astronomía, si alguno es falseador, será falseador el buen astrónomo, que es el potente en falsear; mas no, por cierto, el impotente en ello; pues es ignorante.
+[368a] Hipias: Tal parece.
+[368a] Sócrates: Luego el mismo será varón falseador en astronomía.
+[368a] Hipias: Parece.
+[368a] Sócrates: Pues bien, Hipias, considera, sin más, respecto de todas las demás ciencias si pasa de otra manera o así: que, en todo caso, eres el más sabio de todos los hombres en casi todas las artes; que, en una ocasión, te oí vanagloriarte, recontando tú mismo en el ágora, junto a los banqueros, de tu grande y envidiable sabiduría. Afirmabas haber llegado en cierta ocasión a Olimpia, siendo obra tuya cuanto tenías encima; y, primero el anillo —por él comenzaste— que llevabas era obra tuya, y lo eran raspadera y aceitera, —hechas por ti mismo. Después, de los zapatos que tenías afirmaste haber sido tú mismo el zapatero, y haber tejido el manto y la túnica. Empero, lo que a todos pareció sorprendente y muestra de grandísima sabiduría fue cuando afirmaste que el cinturón de la túnica que llevabas era de la calidad de los recamados en Persia, —pero tejido por ti mismo. Además: que llegabas cargado de poemas, epopeyas, tragedias y ditirambos, y compuestos en prosa muchos y variados discursos. Y que acerca de las artes de que acabo de hablar yo, llegabas sabedor de ellas mejor que los demás, —sobre lo correcto en ritmos, armonías y letras; y, además de esto, de otras muchas cosas, que creo recordar. Y por cierto, me olvidaba de la mnemotecnia —al parecer artificio tuyo— en que te creías brillantísimo; mas creo que de muchas otras cosas me olvido. Pero lo que digo, mirando a tus artes —muchas, por cierto— y a las de los demás, dime si, según lo que tú y yo hemos admitido, ¿hallas una en que uno sea el veraz, y otro, el falsario, aparte uno de otro y no el mismo? En la sabiduría que quieras considera esto —o en cualquier destreza— o dale el nombre que te plazca; no lo hallarás, compañero, porque no la hay, —que si la hay, dila.
+[369a] Hipias: Así, tan de repente, Sócrates, no la hallo.
+[369a] Sócrates: Ni la hallarás, como creo; pero si digo verdad, recuérdate, Hipias, del resultado de nuestro razonamiento.
+[369a] Hipias: No entiendo, Sócrates, gran cosa de lo que me dices.
+[369a] Sócrates: Pues, tal vez, no estás empleando tu artificio mnemónico, evidentemente porque no crees haga falta; pero yo te lo recordaré. Afirmaste, lo sabes, que Aquiles era veraz; mas que Ulises, falso y astuto.
+[369b] Hipias: — Sí.
+[369b] Sócrates: Ahora bien: ¿notas haber quedado en claro que el mismo está siendo falso y veraz, de manera que si Ulises fuera falso, resultaría ser veraz; y que si Aquiles fuese veraz, sería también falso, y que estos varones ni se diferenciaran entre sí ni fueran contrarios, sino semejantes?
+[369b] Hipias: — Sócrates, tales son los razonamientos que tú tejes. Y echando mano de lo más dificultoso del razonamiento, eso es lo que retienes y tratas en detallito, y no discutes sobre el asunto íntegro del que se razona. Ahora bien: si quieres, te demostraré con muchas pruebas, en adecuado razonamiento, que Homero hizo en sus poemas a Aquiles mejor que a Ulises, además no falso; mas al otro, doloso, gran falsario y peor que Aquiles. Pero si quieres, opón, a tu vez, razonamiento a razonamiento que aquél es mejor. Y así los presentes sabrán quién de nosotros dos razona mejor.
+[369d] Sócrates: Hipias, por cierto que no dudo sobre que tú seas más sabio que yo, sino que es mi eterna costumbre la de Tue, mientras alguien dice algo, parar en ello mientes, especialmente cuando me pareciere sabio quien habla; y, por mi anhelo de aprender lo que dice le repregunto, reconsidera y comparo los dichos, a fin de aprender. Mas si quien habla me pareciere flojo, ni le repregunto ni me cuido de lo que dice. Y esto conocerás a quiénes tengo por sabios: en que me hallarás hecho un pelmazo para con el sabio y sus dichos, que le repregunto a fin de, aprendiendo algo, salga aprovechado. Pues, también ahora, puse mientes, cuando hablabas, en que en los versos por ti entonces citados para mostrar que Aquiles habla a Ulises cual si fuera engañador había algo a mi parecer, desconcertante, si es que tú dices verdad: que Ulises no aparece jamás falseando —él, el astuto: mas Aquiles aparece, según tus palabras, cual astuto, pues falsea; ya que, comenzando a decir esos mismos versos que tú entonces citabas: Odioso me es, cual las puertas de Hades Quien una cosa tiene en su mente, y otra dice; un poco después dice que ni lo persuadirán Ulises y Agamenón ni, en todo caso, permanecerá en 'Troya, sino mañana, en ofreciendo sacrificio a Júpiter, afirma, y 4 [todos los dioses.
+[370b] cargaré bien las naves, las echaré a la mar; verás. Si lo quieres, y si eso te preocupa.
+[370b] mis naves bogando, bien de mañana, por el piscisrico y en ellas, varones ansiosos de remar.
+[370c] Y si el glorioso Terremotos da buena travesía llegaríamos al tercer día a Ftía la fértil. Pero aún más: cuando anteriormente a esto dice, insultando a Agamenón: Ahora mismo me voy a Ftía, pues es mucho mejor vámonos a casa con las encorvadas naves; ni pienso quedándome aquí, deshonrado, apartarte fortuna y riqueza.
+[370d] En habiendo dicho esto —sea ante el ejército entero, sea a sus propios compañeros —, por parte alguna se le ve ni prepararse ni ponerse a arrastrar las naves para partirse a casa; sino, con gran desfachatez, tiene en bien poco el decir la verdad. Pues bien, Hipias; ya desde el principio, desconcertado, te preguntaba por a cuál de ambos varones hizo el poeta mejor; y tenía a ambos por óptimos y por difícil de juzgar cuál fuera mejor, tanto respecto de falsedad como de verdad y de cualquier otra virtud, porque, aun en esto, ambos eran pariguales.
+[370e] Hipias: Pues no lo consideras bellamente, Sócrates; porque cuando Aquiles falsea, no parece falsear de intento, sino involuntariamente, —forzado, por las calamidades del ejército, a permanecer y ayudar; mas Ulises, voluntariamente y de intento.
+[370e] Sócrates: Me estás engañando, queridísimo Hipias, y estás tú mismo imitando a Ulises.
+[371a] Hipias: En manera alguna, Sócrates, ¿qué es lo que dices y para qué?
+[371a] Sócrates: Que afirmas no falsear de intento Aquiles quien era tan tramposo y conspirador, aparte de su charlatanería —tal lo hizo Homero—, que aun parece más listo que Ulises; tanto que, charlando, le haga pasar fácilmente desapercibido el atrevimiento de contradecirse ante él mismo a sí mismo, —y sin que se aperciba Ulises. Porque no parece dirigirse a él cual si Ulises notara que él le estaba falseando.
+[371b] Hipias: Con esto, ¿a qué te refieres, Sócrates?
+[371b] Sócrates: No sabes que, hablando más adelante, como si lo hiciera a Ulises, afirmó que con la aurora se daría a la mar; ¿mas a Ayax no le afirmó que partiría, sino le dijo otra cosa?
+[371b] Hipias: ¿Dónde?
+[371b] Sócrates: En los versos que dicen: Que no me ocuparé del sangriento combate antes de que el hijo del campeador Príamo —el divino llegue a las tiendas y naves de los mirmidones.
+[371c] matando Argivos, metiendo fuego a las naves.
+[371c] Pero al derredor de mi tienda y negra nave pienso se detendrá Héctor, au ansioso de pelea.
+[371c] Pues bien, Hipias, ¿tienes por tan olvidadizo al hijo de Tetis y al educado por el sapientísimo Quirón que, insultando poco antes y redobladamente a los charlatanes, afirme inmediatamente a Ulises que va a irse; y a Ayax, que se queda; mas que no sea por intrigar y tener a Ulises por vejestorio, y ganarle en eso mismo de artilugios y falsías?
+[371d] Hipias: Pues no me lo parece, Sócrates; sino que sencillamente convencido, dijo a Ayax otra cosa que a Ulises. Mas Ulises, aun cuando dice la verdad, la dice intrigando, e igualmente cuando falsea.
+[371e] Sócrates: Luego, tal parece, es mejor Ulises que Aquiles.
+[371e] Hipias: Lo menos de todo, eso, Sócrates.
+[371e] Sócrates: Pues, ¿qué?, ¿no quedó en claro ahora mismo que los voluntariamente falsos son mejores que los involuntariamente tales?
+[371e] Hipias: ¿Hay cómo, Sócrates, los voluntariamente injustos y voluntariamente intrigantes y malhechores sean mejores que los involuntarios?, —que parece haber por esto gran indulgencia en el caso de que, sin saberlo, sean injustos, falseen o hagan cualquier otro mal. Y por cierto que las leyes son, para los que voluntariamente hagan un mal y falseen, mucho más graves que para quienes involuntariamente lo hagan.
+[372a] Sócrates: ¿Ves, Hipias, como yo digo la verdad al decir que soy un pelmazo en eso de preguntar a los sabios? Y hasta pudiera ser esto en mí lo único bueno, —en la demás estoy flojo, porque se me escapan de las manos las cosas, y no sé lo que son. Y de esto me es suficiente testimonio el que cuando me trato con alguno de vosotros, los afamados en sabiduría —y de lo cual son testigos todos los griegos— queda patente que nada sé, porque, sea dicho así, nada de lo que me parece a mí os lo parece a vosotros. Y por cierto, ¿qué mayor testimonio de ignorancia que el de estar en desacuerdo con varones sabios? Pero un bien tengo, y éste admirable, y que me salva: que no me avergüenzo de aprender, sino que averiguo, pregunto y quedo grandemente agradecido a quien me responde; y a nadie, jamás, defraudé de mi agradecimiento, porque, por aprender algo, no me «εἰπεῖν. καίτοι τί μεῖζον ἀμαθίας τεκμήριον ἢ ἐπειδάν τις σοφοῖς ἀνδράσι διαφέρηται; ἓν δὲ τοῦτο θαυμάσιον ἔχω ἀγαθόν, ὅ με σῴζει: οὐ γὰρ αἰσχύνομαι μανθάνων, ἀλλὰ πυνθάνομαι καὶ ἐρωτῶ καὶ χάριν πολλὴν ἔχω τῷ ἀποκρινομένῳ, καὶ οὐδένα πώποτε ἀπεστέρησα χάριτος. οὐ γὰρ πώποτε ἔξαρνος ἐγενόμην μαθών τι, ἐμαυτοῦ ποιούμενος τὸ μάθημα εἶναι ὡς εὕρημα: ἀλλ᾽ ἐγκωμιάζω τὸν διδάξαντά με ὡς σοφὸν ὄντα, ἀποφαίνων ἃ ἔμαθον παρ᾽ αὐτοῦ. καὶ δὴ καὶ» (Burnet, 372c)
+[373a] En cuanto a ti, hijo de Apemanto, con justicia te llamaría en mi auxilio, porque tú me excitaste a dialogar con Hipias; y, ahora, si Hipias no quisiere responderme, suplícasela tú en mi favor.
+[373b] Eúdico: Pero, Sócrates, no creo haga falta alguna se lo pidamos a Hipias, porque esto es lo que comenzó por decir: que no rehuiría responder a ningún varón, ¿Es así, Hipias? ¿No es esto lo que dijiste?
+[373b] Hipias: Por mi palabra, que sí. Pero, Eúdico, es siempre Sócrates quien mete el desorden en los razonamientos y parece hacerlo por malevolencia.
+[373b] Sócrates: Optimo de Hipias, no lo hago voluntariamente, que, de ser así, fuera, según tu razonamiento, sabio a la vez que terrible; sino involuntariamente; seme, pues, benévolo, ya que afirmas, por otra parte, deber ser benévolo para con quien haga el mal involuntariamente.
+[373c] Eúdico: Así que, Hipias, no obres en ningún caso de otra manera, sino que, tanto en favor nuestro como de tus anteriores palabras responde a lo que Sócrates te pregunte.
+[373c] Hipias: Pues responderé, ya que tú me lo pides, Pregunta, pues, lo que quieras.
+[373c] Sócrates: Por cierto, Hipias, grandemente anhelo reconsiderar lo que estábamos ahora mismo diciendo: quiénes son mejores, ¿los que faltan voluntariamente o los que involuntariamente?, pues creo que así llegaremos a considerarlo más correctamente. Responde, pues: ¿llamas “buen corredor” a alguien?
+[373c] Hipias: — Yo, sí.
+[373d] Sócrates: ¿Y malo?
+[373d] Hipias: — Sí.
+[373d] Sócrates: Según esto es bueno el que corra bien; y malo, ¿el que mal?
+[373d] Hipias: —Sí.
+[373d] Sócrates: Luego, en carreras y corridas la velocidad es algo bueno; mas la lentitud, ¿algo malo?
+[373d] Hipias: Y esto, ¿a qué viene?
+[373d] Sócrates: Pues a, ¿cuál es mejor corredor el que voluntariamente corre lentamente o el que involuntariamente?
+[373d] Sócrates: Pues bien: ¿correr no es un cierto hacer?
+[373d] Hipias: Pues es ciertamente un hacer.
+[373d] Sócrates: Mas si es un hacer, ¿no hará, también, algo?
+[373d] Hipias: — Sí, Sócrates, luego quien corre mal hace precisamente el correr esto: ¿algo malo y feo?
+[373d] Hipias: Algo malo; pues, ¿cómo no?
+[373d] Sócrates: Mas quien corre lentamente, ¿corre malamente?
+[373d] Sócrates: ¿Así?ue el buen corredor hace voluntariamente ese algo malo y feo?; pero el malo, ¿involuntariamente?
+[373d] Hipias: Tal parece.
+[373d] Sócrates: ¿Luego, en carreras, quien involuntariamente lo hace mal es peor que quien voluntariamente?
+[373d] Hipias: Así, en carreras.
+[374a] Sócrates: Y, ¿qué en lucha? Cuál es mejor luchador, ¿quien voluntariamente cae o quien involuntariamente?
+[374a] Hipias: El que voluntariamente, —tal parece.
+[374a] Sócrates: Mas en la lucha, ¿qué es peor y más feo: el caer o el derribar?
+[374a] Hipias: El caer.
+[374a] Sócrates: ¿Luego también en la lucha, quien voluntariamente hace lo malo y lo feo es mejor luchador que quien involuntariamente lo haga?
+[374a] Hipias: Parece.
+[374a] Sócrates: ¿Y qué en todos los demás ejercicios del cuerpo?; ¿no está mejor en cuanto al cuerpo quien pueda hacer ambas cosas: las fuertes y las débiles, las feas y las bellas?, de manera que cuando, corporalmente se haga algo malo, quien está mejor de cuerpo lo hace voluntariamente: mas quien mal, ¿involuntariamente?
+[374b] Hipias: Tal parece también haberse así respecto de la fuerza.
+[374b] Sócrates: Pero, ¿y qué, respecto de apostura, Hipias? ¿No es del cuerpo mejor el tomar, voluntariamente, las feas y malas posturas; pero del malo, involuntariamente? ¿O cómo te parece?
+[374b] Hipias: — Así.
+[374b] Sócrates: Luego también una mala postura voluntaria se cuenta por virtud del cuerpo; mas la involuntaria, por defecto del cuerpo.
+[374c] Hipias: — Parece.
+[374c] Sócrates: Pero, ¿qué dices respecto de la voz? ¿Cuál afirmas ser mejor: la que desafina voluntaria o la que involuntariamente?
+[374c] Hipias: La que voluntariamente.
+[374c] Sócrates: ¿Mas peor, la que involuntariamente?
+[374c] Hipias: — Sí.
+[374c] Sócrates: Pero, ¿qué aceptarías poseer: lo bueno o lo malo?
+[374c] Hipias: Lo bueno.
+[374c] Sócrates: ¿Qué aceptarías, pues, poseer: pies que voluntariamente cojearon o que involuntariamente?
+[374c] Hipias: Los que voluntariamente.
+[374d] Sócrates: Mos, ¿no es la cojera un mal y mala postura , a J de pies?
+[374d] Hipias: — Sí.
+[374d] Sócrates: Pero, ¿miopía no es un mal de los ojos?
+[374d] Hipias: —Si.
+[374d] Sócrates: ¿Qué ojos, pues, querrías poseer y con cuáles conser: con los que voluntariamente fuera uno miope o bisojo; o con los que, involuntariamente?
+[374d] Hipias: Con los que voluntariamente.
+[374d] Sócrates: ¿Luego tienes por mejores a aquellos de tus propios órganos que trabajan voluntariamente mal que los que involuntariamente?
+[374d] Hipias: A aquéllos, por cierto.
+[374d] Sócrates: Luego respecto de todos: tanto orejas como narices, boca y todos los sentidos vale en común el mismo juicio: los que involuntariamente trabajan mal no son de poseer, por ser malos; empero, los que voluntariamente son de poseer lo son por ser buenos.
+[374e] Hipias: Aun a mí me lo parece.
+[374e] Sócrates: Pero, ¿y qué respecto de instrumentos?; ¿cuáles son mejores: aquellos con los que, voluntariamente, hace uno algo malo, o aquellos con que involuntariamente, —caso: aquel timón con el que involuntariamente uno gobierna mal es mejor que aquel con que voluntariamente...?
+[374e] Hipias: Con el que voluntariamente...
+[374e] Sócrates: ¿Y no, Parecidamente, respecto de arco, lira, flauta., y todo lo tal en general?
+[374e] Hipias: Dices verdad.
+[375a] Sócrates: Pero, ¿qué?; para propietario de brioso caballo, en caso de cabalgarlo mal, ¿qué le es mejor: hacerlo mal voluntaria o involuntariamente?
+[375a] Hipias: Voluntariamente, por cierto.
+[375a] Sócrates: ¿Luego es él mejor?
+[375a] Hipias: — Sí.
+[375a] Sócrates: ¿Así que con caballo, el de más bríos, haría él voluntariamente malas acciones con tales bríos; mas las haría involuntariamente con uno no brioso?
+[375a] Hipias: Enteramente.
+[375a] Sócrates: ¿Así que también, con perros y todos los demás animales?
+[375a] Hipias: — Sí.
+[375a] Sócrates: Ahora bien: para hombre arquero, ¿qué es mejor: poseer alma que, voluntariamente, marre el blanco o la que involuntariamente?
+[375b] Hipias: La que voluntariamente.
+[375b] Sócrates: Así que ésta es la mejor para la arte arquera.
+[375b] Hipias: Sí.
+[375b] Sócrates: Y así, ¿alma que involuntariamente marre es peor que la que voluntariamente lo haga?
+[375b] Hipias: En la arte arquera, ciertamente.
+[375b] Sócrates: Pero, ¿y qué en la medicina? La que voluntariamente hace mal a los cuerpos es la más medicinal?
+[375b] Sócrates: Luego es ésta, en tal arte, mejor que la que no.
+[375b] Hipias: Es mejor.
+[375b] Sócrates: Pero, ¿qué?; citarística. Flautística —y todo lo que se refiera a artes y aun a las ciencias—, ¿no es mejor la que, a voluntad, actúa mal y feamente y yerra; mas es peor la que involuntariamente?
+[375c] Hipias: — Parece.
+[375c] Sócrates: Pero, entonces, ¿aceptaríamos poseer almas de esclavos que voluntariamente, más bien que involuntariamente, yerren y obren mal, por ser mejores aquéllas que éstas para los esclavos?
+[375c] Hipias: Sí.
+[375c] Sócrates: Pero, ¿qué respecto de nuestra alma? ¿No querríamos poseer una óptima?
+[375c] Hipias: — Sí.
+[375d] Sócrates: ¿Será, pues, mejor si voluntariamente obra mal y yerra, o si involuntariamente?
+[375d] Hipias: Terrible, por cierto, fuera, Sócrates, si los que voluntariamente obren mal resultaran mejores que quienes lo hacen involuntariamente.
+[375d] Sócrates: Pero tal parece según lo dicho.
+[375d] Hipias: Pues a mí, no.
+[375d] Sócrates: Pero yo creía, Hipias, parecértelo también a ti. Pero respóndeme una vez más: ¿no es la justicia una cierta potencia o ciencia o ambas cosas? O, ¿no es necesario que sea la justicia una de tales cosas?
+[375d] Hipias: — Sí.
+[375e] Sócrates: Si, pues, la justicia es una cierta potencia del alma, ¿el alma más potente es más justa?, porque, óptimo, nos pareció ser ella mejor.
+[375e] Hipias: Nos lo pareció evidentemente.
+[375e] Sócrates: Pero, ¿y qué?, ¿si fuera una ciencia?, ¿el alma más sabia es la más justa?; empero, ¿más injusta, la más ignorante?
+[375e] Hipias: — Sí.
+[375e] Sócrates: Y, ¿qué si es ambas cosas?; la que tenga ambas —ciencia y potencia—, ¿no es más justa?; empero, la ignorante, ¿más injusta? ¿No es necesario el que así sea?
+[375e] Hipias: — Parece.
+[375e] Sócrates: Pues bien: ¿no quedó en claro que la más potente y más sabia es precisamente la mejor y la que puede mejor hacer ambas cosas: lo bello y lo feo, —en toda clase de obras?
+[376a] Hipias: — Sí.
+[376a] Sócrates: Luego, cuando hace algo feo, hácelo voluntariamente según potencia y arte; mas éstas son, tal parece, propiedades de justicia, —tanto ambas, como una de ellas.
+[376a] Hipias: Parece.
+[376a] Sócrates: Además, obrar injustamente es hacer un mal; empero, no obrar injustamente es hacer algo bello.
+[376a] Hipias: Sí.
+[376a] Sócrates: Según esto; ¿el alma más potente y mejor, cuando obra injustamente lo hará voluntariamente; pero la mala, involuntariamente?
+[376a] Hipias: Parece.
+[376b] Sócrates: Según esto: ¿varón bueno es quien tiene alma buena; malo, quien mala?
+[376b] Hipias: —Sí.
+[376b] Sócrates: Ciertamente, pues, es propio del varón bueno hacer voluntariamente lo injusto; mas del malo, hacerlo involuntariamente, puesto que el bueno tiene alma buena.
+[376b] Hipias: Ciertamente que la tiene.
+[376b] Sócrates: Luego quien voluntariamente yerra y hace cosas feas e injustas, Hipias, si hay alguien tal, no sería sino el bueno.
+[376b] Hipias: No tengo, Sócrates, cómo concederte esto.
+[376b] Sócrates: Pues ni yo a mí mismo, Hipias. Mas es necesario según el razonamiento, que a ti y a mí no lo esté pareciendo así. Aunque ya te dije antes que yo, en esto, erro de aquí para allá y que jamás me parece lo mismo. Y que yo, o un donnadie, erre así, nada tiene de sorprendente. Empero que vosotros, los sabios, erréis de aquí para allá, terrible cosa es aun para nosotros: que ni acudiendo a vosotros cesarán nuestras errancias.
