@@ -1,0 +1,917 @@
+Alcibíades I — Plato
+====================
+ΑΛΚΙΒΙΑΔΗΣ Ι
+Translation/edition: J. D. García Bacca (UCV 1980–1983)
+Language: Spanish
+Read in Plato Scroll: https://plato-scroll.com/s/alc1/
+This file: https://plato-scroll.com/text/alc1-h.txt
+Other editions of this work:
+  - David Horan: https://plato-scroll.com/text/alc1.txt
+  - Benjamin Jowett: https://plato-scroll.com/text/alc1-b.txt
+  - W.R.M. Lamb (Loeb, 1927): https://plato-scroll.com/text/alc1-c.txt
+  - Greek text: https://plato-scroll.com/text/alc1-e.txt
+  - Floyer Sydenham, ed. Thomas Taylor (1804): https://plato-scroll.com/text/alc1-g.txt
+Sources and licences: https://plato-scroll.com/attribution.html
+Numbers in [brackets] are the edition's reference loci (Stephanus, Bekker, book.line, page...). Superscript numerals refer to the Notes at the end.
+
+[103a] Sócrates: Hijo de Clinias, creo que estás sorprendido de que habiendo sido yo el primer enamorado tuyo, sólo yo, partidos los otros, no me haya cambiado; y de que si ellos llegaron a fastidiarte con sus conversaciones, mas yo, en tantos años, ni una palabra te dirigiera. Pero no fue humana la causa de esto, sino algo así como oposición daimoníaca de cuya fuerza más adelante te enterarás. Mas puesto que en este momento aún no se me opone, me acerco a ti con la buena esperanza de que ya no se me oponga más. Pues bien: durante ese tiempo casi llegué a comprender, observándote, cómo te comportabas con los enamorados; porque habiendo sido muchos y pretenciosos no hubo quien no haya huido ante la superioridad y fuerza de tu altanería. Pero la razón de tal altanería quiero explicártela; afirmas que para nada necesitas de hombre alguno, pues tanta es tu magnificencia que de nada necesitas, comenzando por la del cuerpo, terminando por la del alma. Que, primero, te tienes por superlativo en belleza y estatura; y esto, por cierto, está patente, a la vista de todos, de modo que no mientes; después que eres de la familia más en boga en tu propia Ciudad, —que es la mayor de las de Grecia; y en ella, de parte de padre tienes amigos y parientes, muchos y excelentes que, si algo te conviniera, estarían a tu servicio; pero, en esto, los de parte de madre no son ni inferiores ni menos. Pero de todo lo dicho tienes por mayor el estar a tu disposición el poder de Pericles, hijo de Xantipo, a quien tu padre os dejó de tutor, a ti y a tu hermano; de Pericles, quien no sólo puede hacer lo que quiera en esta Ciudad, sino en toda la Grecia y aun en muchas y grandes naciones de bárbaros. Añadiré que eres uno de los ricos; aunque me parece ser de lo que menos te precias. Enorgullecido por todo lo cual llegaste a dominar a los enamorados; y ellos, por inferiores, se dejaron dominar.
+[104c] —y nada de esto se te ocultó. Bien sé dónde viene el que te sorprenda en qué estoy pensando al no cambiar de amor.
+[104c] y qué esperanzas abrigo permaneciendo, aun después de huidos los. otros.
+[104c] Alcibíades: Tal vez, por cierto, Sócrates, no sepas que por bien poco te me adelantaste, porque justamente tenía en mente, acercándome yo primero a ti, preguntarte eso mismo: “¿qué quieres, qué es y con qué esperanza me importunas con tu constante y solícita presencia?”, porque, en realidad, estoy sorprendido de cuál es tu negocio, y gustosísimamente me enteraría.
+[104d] Sócrates: Pues bien; lo oirás de mí, si, como afirmas y es verosímil, anhelas ardientemente, saber qué pienso. Así que hablaré a atento y paciente.
+[104d] Alcibíades: Pues así es, habla.
+[104e] Sócrates: Fíjate bien, pues nada de sorprendente tendría el que, así como dificultosamente comencé, así dificultosamente terminara.
+[104e] Alcibíades: Bueno, bueno, habla; que escucharé.
+[104e] Sócrates: Pues hablaré. Por cierto que dificultoso es para un enamorado dirigirse a varón no vencido por enamorados. No obstante, me atreveré a expresar mi pensamiento. Si yo, Alcibíades, te hubiera visto complacido en lo que reconté y persuadido de que debías pasar en ello la vida entera, desde mucho atrás hubiese cambiado de amor; así, por cierto, me lo persuado. Empero, ahora voy a acusarte de tus propios pensamientos, por lo que conocerás lo que he sacado de observarte. Porque me parece que si uno de los dioses te dijera: “Alcibíades, ¿prefieres vivir teniendo lo que tienes o morir ya si no pudieres adquirir más?', —me parece elegirías morirte. Mas ahora vives con la esperanza, ¿de qué? Te lo explicaré. Crees que si te dirigieras inmediatamente —será dentro de bien pocos días— al pueblo ateniense, crees que, con presentarte ante ellos, les demostrarás que eres digno de que se te honre como ni a Pericles ni a otro cualquiera de los pasados, y que, demostrado eso, llegarás a ser grandísimo potentado en la Ciudad. Mas, si aquí lo fueres, también lo serás entre los demás griegos, y no solamente entre los griegos, sino entre cuántos bárbaros habitan en nuestro mismo continente. Y si, de nuevo, el mismo dios te dijera que habrás de mandar aquí en Europa, mas que no te será posible pasar al Asia ni intervenir en sus asuntos, me parece, una vez más, que, con tales condiciones, no querrías vivir, si no llenares, por decirlo así, con tu nombre y poder a la humanidad entera. Y creo que, a excepción de Ciro y a Jerjes, a nadie has tenido por digno de nombradía. Que tal esperanza abrigues, lo sé bien, —y no lo conjeturo. Pero tal vez me replicarías, aun sabiendo bien que digo la verdad: "¿A qué va esto, Sócrates, respecto de aquella razón tuya en que afirmabas y decías por qué no te cambiabas de mí?”. Pues te lo explicaré, hijo querido de Clinias y Dinomaqué: “porque es imposible que, sin mí, lleves a cabo todos aquellos pensamientos. ¡Tan grande es el poder que creo tener sobre tus asuntos y sobre ti! Por esto precisamente creo que dios no me permitió dialogar contigo, y que yo aguardé hasta que me lo permitiera. Porque así como tú tienes esperanzas de demostrar a la Ciudad que eres, en todo, valioso para ella, y, en mostrándoselo, esperas que no haya nada que, sin más, no puedas, parecidamente yo también espero tener grandísimo poder ante ti, apenas haya demostrado cuán valioso te soy en todo, y que ni tutor ni parentela ni otro alguno es capaz de darte el poder que anhelas, fuera de mí y, naturalmente, de dios”. Pues bien: cuando eras más joven y antes de rebosar en tales esperanzas, no permitía dios, como me parece, que dialogara contigo, a fin de que no dialogara en vano. Mas ahora me soltó, porque ahora me escucharías.
+[106a] Alcibíades: Más desconcertante, Sócrates, me parece ahora, desde que comenzaste a hablar, que cuando me seguías en silencio, —aunque veía lo eras ya grandemente entonces. Pues bien: si tales son, o no, mis pensamientos, al parecer lo has ya determinado; y si afirmo que no lo son, de nada me será bastante para persuadírtelo. Sea, pues. Si esto es, sobre todo, lo que tengo pensado, ¿cómo es que con tu ayuda se realizará, y sin ella no se realizaría? ¿Puedes decírmelo?
+[106b] Sócrates: ¿Preguntas si puedo decirlo con alguno de esos largos razonamientos que estás acostumbrado a oír? No es tal mi modo. No obstante, tal creo, sería capaz de mostrarte el que la cosa es así con sólo que quieras hacerme un pequeño servicio.
+[106b] Alcibíades: Si el servicio de que hablas no es difícil, quiero.
+[106b] Sócrates: ¿Qué tienes por difícil responder a lo que se pregunta?
+[106b] Alcibíades: No por difícil.
+[106b] Sócrates: Responde, pues.
+[106b] Alcibíades: Pregunta.
+[106c] Sócrates: ¿Te pregunto, según esto, cuál si tú hubieses pensado lo que afirmo has pensado?
+[106c] Alcibíades: Sea así, si lo quieres, para que sepa lo que dirás.
+[106c] Sócrates: ¡Tente!, pues: ¿piensas, cual yo afirmo, presentarte a dar consejos a los atenienses dentro de no mucho tiempo? Si, pues, estando a punto de subir a la tribuna, deteniéndote yo te preguntara: “Alcibíades, porque los atenienses han pensado en tomar consejo acerca de algo, ¿te levantas para aconsejarles? ¿No es sino porque de eso sabes tú mejor que ellos? ¿Qué responderías?
+[106d] Alcibíades: Diría, ciertamente, porque de ello sé mejor que ellos.
+[106d] Sócrates: ¿Respecto, pues de lo que, efectivamente, sepas eres buen consejero?
+[106d] Alcibíades: Pues, ¿cómo no?
+[106d] Sócrates: Ahora bien: ¿solamente sabes las cosas que de otro aprendiste o tú mismo hallaste?
+[106d] Alcibíades: Pues, ¿y qué otras?
+[106d] Sócrates: ¿Hay cómo hayas aprendido algo o hallándolo sin querer aprender ni buscarlo tú mismo?
+[106d] Alcibíades: No lo hay.
+[106d] Sócrates: Pero, ¿qué?; ¿querías buscar o aprender lo que creías saber?
+[106d] Alcibíades: No, por cierto.
+[106e] Sócrates: Luego, respecto de lo que ahora se da el caso de que sabes, ¿hubo un tiempo en que no creías saberlo?
+[106e] Alcibíades: Necesariamente.
+[106e] Sócrates: Pues bien: qué es lo que aprendiste, yo casi casi lo sé; pero si algo se me pasa por alto, dilo. Que aprendiste, según mis recuerdos, a leer, tocar cítara y luchar, —por cierto que no quisiste aprender flauta. Esto es lo que sabes, si a ocultas de mí no has aprendido algo más, —pero creo que ni de noche ni de día has salido de dentro.
+[106e] Alcibíades: No he acudido a aprender sino eso.
+[107a] Sócrates: Pues cuando los atenienses quieran aconsejarse de cómo escribir correctamente, ¿entonces te levantas para decirles consejos?
+[107a] Alcibíades: ¡Por Júpiter!, yo no.
+[107a] Sócrates: Pero, ¿y cuándo sobre pulsar la lira?
+[107a] Alcibíades: En modo alguno.
+[107a] Sócrates: Por cierto que no acostumbran en la asamblea a aconsejarse acerca de lo de palestra.
+[107a] Alcibíades: Ciertamente, no.
+[107a] Sócrates: ¿Cuándo, pues, y sobre qué piden les aconsejes? No será sobre construcciones.
+[107a] Alcibíades: Realmente, no.
+[107b] Sócrates: Porque sobre ello un arquitecto aconsejará mejor que tú.
+[107b] Alcibíades: —Sí.
+[107b] Sócrates: ¿Ni cuando se aconsejen acerca de adivinatoria?
+[107b] Alcibíades: No.
+[107b] Sócrates: Que un adivino es, en esto, mejor que tú.
+[107b] Alcibíades: —Sí.
+[107b] Sócrates: Y tanto que sea pequeño o grande, como bello o feo; y aun si noble o ignoble.
+[107b] Alcibíades: Pues, ¿cómo no?
+[107b] Sócrates: Luego, creo que, en cualquier asunto, el consejo se toma del sabio y no del rico.
+[107b] Alcibíades: Pues, ¿cómo no?
+[107b] Sócrates: Que sea pobre o rico quien dé el aviso, nada importa a los atenienses cuando toman consejo acerca de la salud en la Ciudad, sino buscan cual consejero a un médico.
+[107c] Alcibíades: Es acertado parecer.
+[107c] Sócrates: ¡¿Qué han, pues, de poner a consideración para que, entonces, levantándote tú a aconsejar, te levantes correctamente?
+[107c] Alcibíades: Cuando se trate de sus propios asuntos, Sócrates.
+[107c] Sócrates: ¿Hablas de construcciones navales: de qué clase han de construir las naves?
+[107c] Alcibíades: Yo, no, por cierto, Sócrates.
+[107c] Sócrates: Porque, creo, no sabes de construcciones navales. ¿Es ésta, u otra, la causa?
+[107d] Alcibíades: No, sino ésta.
+[107d] Sócrates: Pero, ¿sobre qué asuntos de ellos hablas cuando tomen consejo?
+[107d] Alcibíades: Cuando, Sócrates, sea sobre guerra o sobre paz o sobre cualquier otro asunto de los de Ciudad.
+[107d] Sócrates: ¿Hablas, pues, cuando toman consejo sobre con quiénes hay que hacer paces, con quiénes guerra y de qué manera?
+[107d] Alcibíades: Sí.
+[107d] Sócrates: ¿Pero hay que hacerlas con los que sea mejor?
+[107d] Alcibíades: Sí.
+[107e] Sócrates: Y esto, ¿cuándo sea mejor?
+[107e] Alcibíades: Absolutamente.
+[107e] Sócrates: Y, ¿tanto tiempo, cuanto sea mejor?
+[107e] Alcibíades: Sí.
+[107e] Sócrates: Mas si los atenienses tomaran consejo acerca de con quiénes han de luchar cuerpo a cuerpo en la palestra, y con quiénes a brazo partido y de qué manera, ¿aconsejarías tú mejor o el maestro-de-lucha?
+[107e] Alcibíades: El maestro-de-lucha, seguramente.
+[107e] Sócrates: ¿Puedes, pues, decirme mirando a qué tal maestro aconsejarías respecto de con quiénes se ha de luchar, con cuales no, y cuándo y de qué manera? Estoy hablando de esto precisamente: ¿hase de luchar con quienes sea mejor?, ¿o no?
+[107e] Alcibíades: Sí.
+[108a] Sócrates: ¿Y tanto cuanto sea mejor?
+[108a] Alcibíades: Tanto.
+[108a] Sócrates: ¿Y además cuando sea mejor?
+[108a] Alcibíades: Absolutamente.
+[108a] Sócrates: Pero, ¿el cantor no ha, a veces, de acordar lira con canto y pasos?
+[108a] Alcibíades: Pues ha de hacerlo.
+[108a] Sócrates: ¿Precisamente cuando sea mejor?
+[108a] Alcibíades: Sí.
+[108a] Sócrates: ¿Y en todo cuanto sea mejor?
+[108a] Alcibíades: Lo afirmo.
+[108b] Sócrates: Pues bien: ya que das el nombre de “mejor” a ambos casos: al acordar lira con canto y al luchar cuerpo a cuerpo, ¿a qué llamas “mejor” en tocar cítara?, al modo que en lo de luchar llamo “mejor” a lo gimnástico. Pero, ¿qué llamas a lo otro?
+[108b] «τῷ τε κιθαρίζειν πρὸς τὴν ᾠδὴν καὶ τῷ προσπαλαίειν, τί καλεῖς τὸ ἐν τῷ κιθαρίζειν βέλτιον, ὥσπερ ἐγὼ τὸ ἐν τῷ παλαίειν καλῶ γυμναστικόν: σὺ δ’ ἐκεῖνο τί καλεῖς; Ἀλκιβιάδης οὐκ ἐννοῶ. Σωκράτης ἀλλὰ πειρῶ ἐμὲ μιμεῖσθαι. ἐγὼ γάρ που ἀπεκρινάμην τὸ διὰ παντὸς ὀρθῶς ἔχον, ὀρθῶς δὲ δήπου ἔχει τὸ κατὰ τὴν τέχνην γιγνόμενον: ἢ οὔ; Ἀλκιβιάδης ναί. Σωκράτης ἡ δὲ τέχνη οὐ γυμναστικὴ ἦν; Ἀλκιβιάδης πῶς δ’ οὔ;» (Burnet, 108b)
+[108b] Alcibíades: No comprendo.
+[108b] Sócrates: Trata de imitarme, porque yo respondí con lo que se haya de manera totalmente correcta”. Mas “correctamente” se ha lo que se hace según arte. ¿No es así?
+[108b] Alcibíades: Sí.
+[108b] Sócrates: Pero tal arte, ¿no era la gimnástica?
+[108b] Alcibíades: ¿Cómo no?
+[108b] Sócrates: Mas yo llamé “mejor” en lo de lucha a lo “gimnástico”.
+[108b] Alcibíades: Lo llamaste, en efecto.
+[108b] Sócrates: Pero, ¿bellamente?
+[108b] Alcibíades: Me lo parece.
+[108b] Sócrates: Vamos, ahora tú también —porque aun a ti te convendría dialogar bellamente—, dime, primero, ¿cuál es la arte de la que son parte tocar cítara, cantar y danzar correctamente? En conjunto, ¿cómo se llama? ¿Aún no puedes decirlo?
+[108b] Alcibíades: Realmente, no.
+[108b] Sócrates: Pero inténtalo así: ¿a qué dioses pertenece tal arte?
+[108b] Alcibíades: ¿Hablas, Sócrates, de las Musas?
+[108d] Sócrates: Yo, ciertamente. Mira: de ellas, ¿qué sobrenombre tiene tal arte?
+[108d] Alcibíades: Me parece hablas de la "Música”.
+[108d] Sócrates: Pues de ella hablo. ¿Qué es lo correctamente hecho según ella? Así como yo te dije que lo correctamente hecho según tal arte en el caso anterior era la gimnástica, también tú en este caso, ¿qué dices?, ¿cómo se hace?
+[108d] Alcibíades: “Musicalmente”, me parece.
+[108d] Sócrates: Bien dicho. Adelante; y a conducir “mejor” en guerra y en paz, a eso de “mejor", ¿qué nombre das?, al modo que antes, en un caso, dijiste que era “mejor” “la más Musical"; y en el otro, que “lo más gimnástico”. Intenta, pues, también aquí decir qué es “mejor”.
+[108e] Alcibíades: Pues, en modo alguno podría.
+[108e] SÓCRATES. Vergonzoso, por cierto, fuera el que si, al decir y aconsejar tú acerca de alimentos “esto es mejor que aquello, y ahora y tanto”, alguien te preguntará inmediatamente, ¿“a qué llamas mejor”?, Alcibíades, no pudieras responder acerca de ello con lo que es “lo más saludable”, aunque no te las des de médico; empero, acerca de lo que te las das de entendido y te levantas a hablar, como entendido, preguntado sobre ello si no tuvieras, cual parece, nada que decir, ¿no te avergonzarías? ¿O no parece ser feo?
+[109a] Alcibíades: — Absolutamente.
+[109a] Sócrates: Considera, pues, y esfuérzate en decir, ¿a qué apunta eso de “mejor” en conducción de la paz y en lo de hacer la guerra a los que se les debe?
+[109a] Alcibíades: Pues, aun considerándolo, no puedo entenderlo.
+[109a] Sócrates: Mas, ¿sabes qué es lo que, para hacernos la guerra, nos acusamos unos a otros de haber padecido, y por ello vamos a la guerra y vamos dándole un nombre?
+[109b] Alcibíades: Por cierto que sí; el de “engañados” o el de “violentados” o el de “despojados”.
+[109b] Sócrates: ¡Tente!; ¿“cómo” padecemos todo eso? Intenta decir en qué se diferencia el "como así” o el "como asá”.
+[109b] Alcibíades: Te refieres, Sócrates, con eso de “cómo” a “justamente" o a “injustamente”.
+[109b] Sócrates: Á eso mismo.
+[109b] Alcibíades: Pero, por cierto, que tal diferencia lo es de todo en todo.
+[109b] Sócrates: Pues bien: ¿contra quiénes aconsejarías a los atenienses hicieran la guerra: contra quienes los tratan injusta o contra los que justicieramente?
+[109c] Alcibíades: Dura cosa es lo que preguntas: porque aun en el caso de que uno pensara tener que hacer la guerra contra los que se la hacen justicieramente, no lo admitiera, por cierto.
+[109c] Sócrates: Porque, al parecer, no fuera ello legal.
+[109c] Alcibíades: No, por cierto, ni parece ser bello.
+[109c] Sócrates: Luego, mirando a esto: "a lo justo”, harás aun tú los discursos.
+[109c] Alcibíades: Necesariamente.
+[109c] Sócrates: Pues bien: lo que ahora te estaba preguntando: eso de “mejor” respecto de hacer o no la guerra, con quiénes hay o no que hacerla, y cuándo sí o no, ¿es lo que, en un caso, sea “más justo”?, ¿o no?
+[109c] Alcibíades: Evidentemente.
+[109d] Sócrates: ¿Cómo, pues, querido Alcibíades? ¿Se te pasó por alto el que no sabes precisamente eso; o se me pasó a mí el que lo estabas aprendiendo al acudir a un maestro que te enseñaba a discernir entre lo más justo y lo más injusto? Y, ¿quién es él? Dímelo, para que, aun a mí, me presentes a él cual discípulo.
+[109d] Alcibíades: Bromeas, Sócrates.
+[109d] Sócrates: ¡No, por el dios de la Amistad!, tuyo y mío, por el que, jamás, juraría en vano. Pero si tal maestro tienes, dime quién es.
+[109e] Alcibíades: Pero, ¿y qué si no lo tengo? ¿Que no crees haya, para mí, otra manera de saber lo concerniente a justo e injusto?
+[109e] Sócrates: Sí; la de que lo encontraras.
+[109e] Alcibíades: Pero, ¿es que no crees lo encuentre?
+[109e] Sócrates: Seguro que sí, si lo buscaras.
+[109e] Alcibíades: Pues, ¿qué no crees lo busque?
+[109e] Sócrates: Yo sí, si creyeras que no sabes.
+[109e] Alcibíades: Pues, ¿no hubo un tiempo en que tuve tal creencia?
+[109e] Sócrates: Bellamente dicho. ¿Puedes decirme cuál fue ese tiempo en que creías no saber lo justo y lo injusto? ¡Bueno!; ¿lo buscabas el año pasado, y no creías saberlo aún?
+[110a] ¿O creías...? Y responde la verdad para que nuestro diálogo no resulte vano.
+[110a] Alcibíades: Creía saberlo.
+[110a] Sócrates: Hace tres, cuatro o cinco años, ¿no era así?
+[110a] Alcibíades: Por mi palabra que sí.
+[110a] Sócrates: Pero antes de eso eras un niño, ¿es así?
+[110a] Alcibíades: Sí.
+[110a] Sócrates: Pues sé muy bien que, entonces, creías saberlo.
+[110a] Alcibíades: ¿Cómo es que lo sabes bien?
+[110b] Sócrates: Frecuentemente, cuando eras niño, allá en la escuela y en otras partes, al jugar a las tabas o a otro de los juegos infantiles, no te oí estar tú desconcertado sobre lo justo e injusto, sino hablar bien fuerte y valientemente a cualquiera de los niños que, en algún caso, fuera malo o injusto procediera, ¿O no digo verdad?
+[110b] Alcibíades: Pero, Sócrates, ¿qué iba a hacer si alguien me perjudicaba?
+[110b] Sócrates: Mas si, por caso, ignorabas si te perjudicaba o no, ¿hablarías de lo que "ibas a hacer"?
+[110c] Alcibíades: ¡Por Júpiter!, no lo ignoraba, sino claramente conocía que se me perjudicaba.
+[110c] Sócrates: Luego, ya de niño, creías, parece, saber de lo justo e injusto.
+[110c] Alcibíades: Por cierto que sí; yo mismo lo sabía.
+[110c] Sócrates: Habiéndolo hallado, ¿cuándo?; porque, de seguro, no precisamente cuando creías saberlo.
+[110c] Alcibíades: No, seguramente.
+[110c] Sócrates: Pues, ¿cuándo has creído ignorarlo? Míralo bien, porque no hallarás tal tiempo.
+[110d] Alcibíades: ¡Por Júpiter!, Sócrates, pues no tengo qué decir.
+[110d] Sócrates: Así que no lo sabes por haberlo hallado.
+[110d] Alcibíades: Para mí está evidente que no.
+[110d] Sócrates: Pero acabas de afirmar no saberlo tampoco por haberlo aprendido. Si, pues, ni lo hallaste ni lo aprendiste, ¿cómo y de dónde lo sabes?
+[110d] Alcibíades: Pues tal vez no te respondí correctamente al afirmar que lo sabía por haberlo yo mismo hallado.
+[110d] Sócrates: Pero, ¿cómo fue?
+[110d] Alcibíades: Lo aprendí, creo, yo como los demás.
+[110d] Sócrates: Una vez más revertimos al mismo razonamiento: ¿de quién? Dilo, y dímelo a mí.
+[110d] Alcibíades: De la mayoría.
+[110d] Sócrates: Por cierto que no te refugías en maestros serios, al remitirte a la mayoría.
+[110d] Alcibíades: Pero, ¿qué?; ¿que ella no es capaz de enseñar?
+[110d] Sócrates: Pues no lo es ni en juegos de chaquete ni en los otros, aunque tengo a tales cosas por más insignificantes que las de justicia. Pero, ¿qué?, ¿que no lo crees así?
+[110d] Alcibíades: Sí.
+[110d] Sócrates: Así que incapaces de enseñar lo más insignificante, ¿lo serían, no obstante, de lo serio?
+[110d] Alcibíades: Pues así lo creo, porque son capaces de enseñar muchas cosas más serias que las de jugar al chaquete.
+[110d] Sócrates: ¿Cuáles son ellas?
+[111a] Alcibíades: Cual hablar griego, que también esto lo aprendí de ellos; y no sabría decir quién fue mi maestro, sino que me remito a quienes tú afirmas ser maestros no serios.
+[111a] Sócrates: Es que, generoso, la mayoría es buen maestro en esto, y justicieramente se la alabaría por tal enseñanza.
+[111a] Alcibíades: ¿Por qué?, precisamente.
+[111a] Sócrates: Porque en tal cosa tienen lo que han de tener los buenos maestros.
+[111a] Alcibíades: ¿A qué precisamente te refieres?
+[111a] Sócrates: ¿No sabes que quienes van a enseñar algo, sea lo que fuere, han de saberlo, primero, ellos? ¿No es así?
+[111b] Alcibíades: Pues, ¿cómo no?
+[111b] Sócrates: ¿Y que los sabios en algo han de concordar entre sí y no diferir en eso?
+[111b] Alcibíades: Sí.
+[111b] Sócrates: Mas en lo que difieren, ¿dirás que lo saben?
+[111b] Alcibíades: No, por cierto.
+[111b] Sócrates: Pues, ¿cómo podrían ser maestros?
+[111b] Alcibíades: En modo alguno.
+[111b] Sócrates: Pues, ¿qué?; ¿te parece que la mayoría difiere en eso de qué es piedra o madera?; y que a cualquiera que preguntes, ¿no coincidirán en ello, y que irán a lo mismo cuando quieran coger piedra o madera?, y parecidamente respecto de cosas tales. Pienso, pues, entender que a esto llamas “saber griego”. ¿No es así?
+[111c] Alcibíades: Sí.
+[111c] Sócrates: ¿Así que respecto de esto, tal decimos, concuerdan entre sí y cada uno consigo en privado, y en público las Ciudades entre sí no discrepan, afirmando unas cosas y otras otra.
+[111c] Alcibíades: Pues, no.
+[111d] Sócrates: Es, pues, natural que en esto sean buenos maestros.
+[111d] Alcibíades: —Sí.
+[111d] Sócrates: Si, pues, quisiéramos hacer que alguien llegara a saber eso, ¿correctamente lo enviaríamos a aprender lo de esos: los de la mayoría?
+[111d] Alcibíades: Absolutamente.
+[111d] Sócrates: Pero, ¿y qué si quisiéramos llegar a saber no solamente quiénes son hombres y quiénes caballos, sino además cuáles de ellos son corredores y cuáles no?, —¿que esto serían capaces de enseñarlo?
+[111d] Alcibíades: No, seguramente.
+[111d] Sócrates: Pero, ¿no es suficiente prueba de que ni saben ni son, en esto, aptos maestros el que no lleguen a concordar entre ellos en eso?
+[111e] Alcibíades: Para mí lo es.
+[111e] Sócrates: Pero, ¿y qué si quisiéramos saber no solamente quiénes son hombres sino cuáles están sanos o enfermos?, ¿nos sería maestro capaz la mayoría?
+[111e] Alcibíades: No, por cierto.
+[111e] Sócrates: Pero, ¿no te sería prueba de que es mala maestra en esto el que los vieras diferir en eso?
+[111e] Alcibíades: Para mí, sí.
+[111e] Sócrates: Pero, ¿y qué ahora respecto de estotro?: Acerca de hombres y acciones, justos e injustos, ¿te parece que la mayoría concuerda cada uno de ella consigo mismo y entre sí ellos?
+[112a] «καὶ πραγμάτων οἱ πολλοὶ δοκοῦσί σοι ὁμολογεῖν αὐτοὶ ἑαυτοῖς ἢ ἀλλήλοις; Ἀλκιβιάδης ἥκιστα νὴ Δί’, ὦ Σώκρατες. Σωκράτης τί δέ; μάλιστα περὶ αὐτῶν διαφέρεσθαι; Ἀλκιβιάδης πολύ γε. Σωκράτης οὔκουν οἴομαί γε πώποτέ σε ἰδεῖν οὐδ’ ἀκοῦσαι σφόδρα οὕτω διαφερομένους ἀνθρώπους περὶ ὑγιεινῶν καὶ μή, ὥστε διὰ ταῦτα μάχεσθαί τε καὶ ἀποκτεινύναι ἀλλήλους. Ἀλκιβιάδης οὐ δῆτα. Σωκράτης ἀλλὰ περὶ τῶν δικαίων καὶ ἀδίκων ἔγωγ’ οἶδ’ ὅτι,» (Burnet, 112a)
+[112b] Alcibíades: Sobre todo, Sócrates, por cierto.
+[112b] Sócrates: Pues tales poemas, ¿versan sobre la diferencia entre justo e injusto?
+[112b] Alcibíades: Sí.
+[112b] Sócrates: Y las batallas y muertes para griegos y para los otros: los troyanos, ¿no provinieron de esa diferencia, al igual que entre los pretendientes de Penélope y Ulises?
+[112c] Alcibíades: Dices verdad.
+[112c] Sócrates: Pero creo que, respecto de atenienses, espartanos y beocios muertos en Tanagra y de los posteriormente en Coronea, entre los cuales pereció también tu padre Clinias, ¿fue esa diferencia sobre lo justo e injusto la que causó tales muertes y batallas? ¿Es así?
+[112c] Alcibíades: Dices verdad.
+[112d] Sócrates: ¿Afirmaremos, pues, que saben eso sobre lo que tan grandemente difieren que, en la discusión, llegan unos para con otros a los últimos extremos?
+[112d] Alcibíades: Parece que no, por cierto.
+[112d] Sócrates: ¿No remites, pues, a maestros tales que, confiesas tá mismo, no saben?
+[112d] Alcibíades: Pareciéralo.
+[112d] Sócrates: ¡¿Cómo, pues, va a parecer que sabes lo justo e injusto errando tanto en ello y quedando en claro que no lo aprendiste de alguien ni lo hallaste tú mismo?
+[112d] Alcibíades: Por lo que tú dices, no lo parece.
+[112e] Sócrates: ¿Ves, pues, Alcibíades, que en esto no hablaste bellamente?
+[112e] Alcibíades: ¿En qué?
+[112e] Sócrates: En que afirmas que soy yo quien lo dice.
+[112e] Alcibíades: Pero, ¿no eres tú quien dice ser yo quien nada sabe sobre lo justo e injusto?
+[112e] Sócrates: No, por cierto.
+[112e] Alcibíades: Mas, ¿soy yo?
+[112e] Sócrates: Sí.
+[112e] Alcibíades: ¿Cómo así?
+[112e] Sócrates: Sabrás cómo: si te pregunto cuál es mayor: el uno o el dos, ¿afirmarás que el 505?
+[112e] Alcibíades: Yo, sí.
+[112e] Sócrates: ¿En cuánto?
+[112e] Alcibíades: En una unidad.
+[112e] Sócrates: Pues bien: ¿quién de nosotros está diciendo que el dos es mayor que el uno en una unidad?
+[112e] Alcibíades: Yo.
+[112e] Sócrates: Pues bien: yo preguntaba; pero, ¿tú respondías?
+[112e] Alcibíades: Sí.
+[113a] Sócrates: ¿En esto, pues, yo, el preguntante, soy quien aparece hablando; o tú, el respondiente?
+[113a] Alcibíades: Yo.
+[113a] Sócrates: Pero, ¿qué si yo pregunto cuáles son las letras de “Sócrates”?, y tú las dices, ¿quién está hablando?
+[113a] Alcibíades: Yo.
+[113a] Sócrates: ¡Tente ya!, y di en una palabra: cuando hay pregunta y respuesta, quién habla: ¿el preguntante o el respondiente?
+[113a] Alcibíades: El respondiente, me lo parece, Sócrates.
+[113a] Sócrates: Pues bien: ¿hasta ahora mismo no era yo, durante el razonamiento entero, el preguntante?
+[113b] Alcibíades: Sí.
+[113b] Sócrates: ¿Mas tú, el respondiente?
+[113b] Alcibíades: — Absolutamente.
+[113b] Sócrates: Pues bien: ¿quién de nosotros dijo lo dicho?
+[113b] Alcibíades: Parece, ciertamente, Sócrates, que, según lo admitido, yo.
+[113b] Sócrates: Pues bien: acerca de lo justo e injusto; no se dijo que Alcibíades el bello, hijo de Clinias, no era sabio, mas creía serlo, y que se aprestaba a ir a la Asamblea para aconsejar a los atenienses acerca de lo que nada sabía. ¿No fue así?
+[113c] Alcibíades: Tal parece.
+[113c] Sócrates: Nos pasa, pues, Alcibíades, lo de Eurípides: “de ti, pero no de mí" estás en peligro de haberlo oído; ni soy yo quien tal dice, sino tú; pero, en vano, me encausas por ello. Y por cierto que lo dices bien; porque loca empresa, óptimo, es la que en tu mente emprendes: la de enseñar lo que no sabes, tras descuidar el aprender.
+[113d] Alcibíades: Por cierto, Sócrates, creo que pocas veces los atenienses y los demás griegos se aconsejan acerca de lo más justo e injusto, porque, seguramente, lo tienen por cosa evidente. Dejándolo, pues, de lado pónense a mirar cuál de los dos resultaría más beneficioso. Porque, creo, no son lo mismo lo justo y lo conveniente. Al revés: a muchos les aprovechó haber sido injustos en grande; mas, a otros, creo, el haber obrado justamente no les benefició.
+[113e] Sócrates: Pues, ¿qué?; si son grandemente diversos lo justo, por una parte y, por otra, lo beneficioso, ¿no crees saber de alguna manera qué es para los hombres lo beneficioso y por qué lo es?
+[113e] Alcibíades: Pues, ¿qué inconveniente hay?, Sócrates; a no ser que me preguntes de quién lo aprendí o cómo yo mismo lo hallé.
+[113e] Sócrates: Haces algo así como esto: si dices algo no correcto y sucede demostrártelo por un razonamiento, el mismo que el anterior, cres haber de oír algo nuevo y otras demostraciones, cual si lo anterior fuera vestimenta raída y ya no de llevarla tú; es de que se te traiga pruebas limpias, no usadas. Pero yo, dejando pasar tus iniciales escapadas del razonamiento, te preguntaré, no menos, de dónde has aprendido, a tu vez, a saber lo beneficioso, y quién es el maestro, y que pregunte todo lo demás en una sola pregunta. Pero, evidentemente, llegarás a lo mismo y no podrás demostrar que ni por haberlo hallado sabes qué es lo beneficioso ni por haberlo aprendido. Empero ya que, por melindroso, no gustarías ya con placer del mismo razonamiento, dejaré correr eso de que sabes o-no lo beneficioso para los atenienses. Mas, lo justo y lo beneficioso, ¿son la misma cosa o diversa? ¿Por qué no lo demuestras, si realmente lo quieres, preguntándome tú a mí como yo a ti?; pero, si no, procede a razonar tú a tu manera.
+[114b] Alcibíades: Mas, Sócrates, no $sé si sería capaz de proceder así ante ti.
+[114b] Sócrates: Mas, bueno de ti, tenme por la asamblea y el pueblo, porque allí habrás de convencer a cada uno. ¿Es así?
+[114b] Alcibíades: —Sí.
+[114b] Sócrates: Porque, sobre lo que se sabe, ¿es factible convencer a cada uno aparte y a muchos conjuntamente, a la manera como el gramático convence, acerca de letras, tanto a uno como a muchos?
+[114c] Alcibíades: —Sí.
+[114c] Sócrates: Y ese tal será el sabedor: ¿el aritmético?
+[114c] Alcibíades: Absolutamente.
+[114c] Sócrates: Luego tú también; ¿de lo que eres capaz de convencer a muchos, de eso mismo, también a uno?
+[114c] Alcibíades: Verosímil, por cierto.
+[114c] Sócrates: Esto es así, evidentemente por que lo sabes.
+[114c] Alcibíades: Sí.
+[114c] Sócrates: ¿En qué está, pues, la diferencia entre quien habla ante el pueblo y el que en conversación como esta, sino solamente en que uno convence de lo mismo a muchos juntos; pero el otro, a uno por uno?
+[114d] Alcibíades: Bien pudiera ser.
+[114d] Sócrates: Ahora bien: ya que parece ser cosa del mismo el convencer a muchos y aun a uno, aplícalo a mi caso e intenta demostrarme que lo justo no es, a veces, beneficioso.
+[114d] Alcibíades: Exagerado eres, Sócrates.
+[114d] Sócrates: Pues ahora, exagerado, voy a convencerte de lo contrario a lo que tú no quieres convencerme.
+[114d] Alcibíades: Dilo ya.
+[114d] Sócrates: Tan sólo, responde a las preguntas.
+[114e] Alcibíades: No; sino dilo tú mismo.
+[114e] Sócrates: Pero, ¿qué?, ¿que no quieres convencerte cuanto más mejor?
+[114e] Alcibíades: De todo en todo, por cierto.
+[114e] Sócrates: ¿Quedarías, pues, totalmente convencido, si dijeras “esto es así”?
+[114e] Alcibíades: Me lo parece.
+[114e] Sócrates: Responde, pues. Y si no te oyes a ti mismo decir que “lo justo es beneficioso”, no creas a otro que te lo diga.
+[114e] Alcibíades: No, por cierto; mas responderé, pues creo que en nada me perjudicará.
+[115a] Sócrates: Pues, adivino eres. Y dime: ¿afirmas que entre las cosas justas hay unas beneficiosas, otras, no?
+[115a] Alcibíades: Sí.
+[115a] Sócrates: Pero, ¿y qué de ellas; unas son bellas, otras no?
+[115a] Alcibíades: ¿En qué sentido lo preguntas?
+[115a] Sócrates: En el de si has visto alguna vez quien te pareció hacer cosas feas, mas justas.
+[115a] Alcibíades: Yo, no, por cierto.
+[115a] Sócrates: “¿Así que todas las cosas juntas son también bellas?
+[115a] Alcibíades: — Sí.
+[115a] Sócrates: Pero, ¿qué, en cuanto a las bellas: todas ellas son buenas, o unas sí, otras, no?
+[115a] Alcibíades: Por cierto, Sócrates, yo creo que algunas de las bellas son malas.
+[115a] Sócrates: ¿Y también algunas feas son buenas?
+[115b] Alcibíades: —Sí.
+[115b] Sócrates: Estás hablando de casos como éstos: muchos, por socorrer en una batalla a un compañero o familiar, recibieron heridas y murieron, mientras que algunos por no socorrerlos, debiéndolo hacer, salieron sanos y salvos.
+[115b] Alcibíades: Pues sí.
+[115b] Sócrates: Así que llamas "“bello” a tal socorro por emprender salvar y quienes se debía. Pero esto es valentía. ¿O no?
+[115b] Alcibíades: —Sí.
+[115b] Sócrates: Pero "feo”, por lo de muertes y heridas. ¿Es así?
+[115b] Alcibíades: —Sí.
+[115c] Sócrates: ¿Mas una cosa es la valentía y otra, la muerte?
+[115c] Alcibíades: Absolutamente.
+[115c] Sócrates: ¿Luego socorrer a los amigos no es, según el mismo aspecto, bello y malo?
+[115c] Alcibíades: No lo parece.
+[115c] Sócrates: Mira, pues, si en cuanto bello es también bueno, —como en el caso presente: admites que tal socorro, en cuanto valiente, es bello. Mira, pues, si precisamente la valentía misma es buena o mala. Míralo desde este aspecto: ¿qué preferirías tener: lo bueno o lo malo?
+[115c] Alcibíades: Lo bueno.
+[115d] Sócrates: Así que, máximamente, el mayor bien.
+[115d] Alcibíades: —Sí.
+[115d] Sócrates: ¿Y mínimamente aceptarías el estar privado de él?
+[115d] Alcibíades: Pues, ¿cómo no?
+[115d] Sócrates: ¿Cómo, pues, hablarías respecto de valentía?; ¿por cuánto aceptarías estar privado de ella?
+[115d] Alcibíades: Ni vivir aceptaría yo, por cobarde.
+[115d] Sócrates: Luego la cobardía te parece ser el colmo del mal.
+[115d] Alcibíades: A mí, ciertamente sí.
+[115d] Sócrates: A la par de morir, tal parece.
+[115d] Alcibíades: Lo afirmo.
+[115d] Sócrates: Pues bien: ¿a muerte y cobardía no son los más contrario vida y valentía?
+[115d] Alcibíades: — Sí.
+[115e] Sócrates: ¿Así que a esas las preferirías sobre todo; y a aquéllas menos que nada?
+[115e] Alcibíades: Sí.
+[115e] Sócrates: ¿Porque a éstas tienes por óptimas; a aquéllas, por pésimas?
+[115e] Alcibíades: Absolutamente.
+[115e] Sócrates: Luego tienes a la valentía por una de las mejores cosas; y a la muerte, por una de las peores.
+[115e] Alcibíades: Yo, por cierto, sí.
+[115e] Sócrates: Así que al socorrer en batalla a los amigos, en cuanto que es, ciertamente, bello por ser práctica de ese bien que es la valentía, ¿lo llamaste “bello”?
+[115e] Alcibíades: Me parece que sí, evidentemente.
+[115e] Sócrates: Mas por ser práctica de ese mal que es la muerte, ¿"malo”?
+[115e] Alcibíades: — Sí.
+[115e] Sócrates: Según esto, pues, ¿hay que atribuir lo de “justo” a cada una de las acciones; si produce un mal ha de llamársela “mala”; si un bien, “buena”?
+[116a] Alcibíades: Me lo parece.
+[116a] Sócrates: ¿En cuanto buena, pues, es bella; pero en cuanto mala, fea?
+[116a] Alcibíades: Sí.
+[116a] Sócrates: Luego al decir que socorrer en la batalla a los amigos es ciertamente bella acción, pero mala, no dices nada distinto de si le atribuyeras ser ciertamente buena, pero mala.
+[116a] Alcibíades: Me parece, Sócrates, que dices verdad.
+[116a] Sócrates: Luego nada de la bello, en cuanto bello, es malo; ni nada de lo feo, en cuanto feo, es bueno.
+[116b] Alcibíades: Es evidente que no.
+[116b] Sócrates: Míralo además de esta manera: quien hace una bella acción, ¿no hace también una buena acción?
+[116b] Alcibíades: Sí.
+[116b] Sócrates: Pero los que obran bien, ¿no son bienaventurados?
+[116b] Alcibíades: Pues, ¿cómo no?
+[116b] Sócrates: ¿Son, pues, bienaventurados por poseer el bien?
+[116b] Alcibíades: Sobre todo.
+[116b] Sócrates: ¡¿Pero lo adquieren por obrar bien y bellamente?
+[116b] Alcibíades: — Sí.
+[116b] Sócrates: ¿Luego obrar bien es bueno?
+[116b] Alcibíades: Pero, ¿cómo no?
+[116b] Sócrates: ¿Una buena acción, no es, pues, algo bello?
+[116b] Alcibíades: —Sí.
+[116c] Sócrates: Luego, una vez más, quedó patente el que bello y bueno son lo mismo.
+[116c] Alcibíades: Evidentemente.
+[116c] Sócrates: Luego si encontramos que algo es bello, encontraremos, por este mismo razonamiento, que es bueno.
+[116c] Alcibíades: Necesariamente.
+[116c] Sócrates: Pero, ¿qué?: el bien, ¿es o no provechoso?
+[116c] Alcibíades: Es provechoso.
+[116c] Sócrates: ¿Recuerdas, pues, cómo fue lo que admitimos acerca de lo justo?
+[116c] Alcibíades: Creo fue que quienes obran bien, necesariamente obran bellamente.
+[116c] Sócrates: Pues, ¿y qué quienes obran bellamente obran
+[116c] Alcibíades: — Sí.
+[116d] Sócrates: ¿Y que lo bueno es provechoso?
+[116d] Alcibíades: —Si.
+[116d] Sócrates: luego, Alcibíades, lo justo es provechoso.
+[116d] Alcibíades: — Parece.
+[116d] Sócrates: — ¿Pues qué?, ¿no eres tú quien dice esto, mas yo quien pregunta?
+[116d] Alcibíades: Evidentemente, parece que soy yo.
+[116d] Sócrates: Si, pues, se levantara alguien para aconsejar a atenienses o a peparetios, creyéndose conocedor de lo justo e injusto, mas afirmara que, a veces, lo justo resulta mal, ¿qué otra cosa harías sino burlarte de él, ya que se da el caso de que tú mismo estás diciendo que son lo mismo lo justo y lo provechoso?
+[116e] Alcibíades: ¡Por los dioses!, Sócrates, yo mismo no sé lo que digo; paréceme estoy sencillamente, desconcertado, porque, mientras me preguntas, me parece a veces una cosa y otras otra.
+[116e] Sócrates: — ¿Ignoras, querido, qué es precisamente lo que está pasando?
+[116e] Alcibíades: Enteramente.
+[116e] Sócrates: ¿Crees, pues, que si alguien te preguntara si tienes dos o tres ojos, dos o cuatro manos, o algo a esto parecido, responderías unas veces una cosa, otras otra diversa, o siempre lo mismo?
+[117a] Alcibíades: Estoy ya temiendo por mí mismo, —creo, realmente, que lo mismo.
+[117a] Sócrates: ¿Es así, porque lo sabes?; ¿tal es la causa?
+[117a] Alcibíades: Yo, sí lo creo.
+[117a] Sócrates: Luego respecto de lo que, involuntariamente, respondes cosas contrarias es evidente que no las sabes.
+[117a] Alcibíades: Muy verosímil.
+[117a] Sócrates: Pues bien: acerca de lo justo e injusto, de lo bello y feo, de lo bueno y malo, de lo provechoso 6 no, ¿afirmas andar errátil en tus respuestas? Mas no es claro que, por no saber acerca de ello, ¿por eso precisamente erras?
+[117b] Alcibíades: Yo, sí, por cierto.
+[117b] Sócrates: ¿Es así como pasa?: que si uno no sabe algo, acerca de ello, ¿va necesariamente errátil el alma?
+[117b] Alcibíades: Pues, ¿cómo no?
+[117b] Sócrates: Pues bien: ¿sabes de qué manera se sube al cielo?
+[117b] Alcibíades: ¡Por Júpiter!, yo, no.
+[117b] Sócrates: ¿También sobre esto anda errátil tu opinión?
+[117b] Alcibíades: No, por cierto.
+[117b] Sócrates: ¿Pero sabes la causa, o te la diré?
+[117b] Alcibíades: Dila.
+[117b] Sócrates: Porque, querido, no sabiéndolo no te crees saberla.
+[117b] Alcibíades: ¿En qué sentido lo dices?
+[117b] Sócrates: Veámoslo, de consuno, tú y yo. ¿Acerca de lo que no sabes, mas conoces que no lo sabes, andas acerca de ello errante? Cual respecto de preparación de alimentos, ¿sabes ciertamente que no sabes?
+[117b] Alcibíades: — Absolutamente.
+[117b] Sócrates: Tienes, pues, tú mismo una opinión acerca de cómo se han de preparar, y andas errante; ¿o te encomiendas a un entendido?
+[117b] Alcibíades: Así es.
+[117b] Sócrates: Pero, ¿qué?, embarcado ya, opinarías sobre si hay que dirigir el timón hacia adentro o hacia afuera, y, por no saberlo, andarías errante, ¿o encomendándote al piloto te quedarías tranquilo?
+[117d] Alcibíades: To dejaría al piloto.
+[117d] Sócrates: Luego no andas errante acerca de lo que no sabes, si es que sabes que no sabes
+[117d] Alcibíades: Paréceme que no.
+[117d] Sócrates: ¿Caes, pues, en cuenta de que en la conducta los desaciertos proceden de esa ignorancia precisamente: la de creerse saber lo que no se sabe?
+[117d] Alcibíades: De nuevo: ¿en qué sentido lo dices?
+[117d] Sócrates: ¿Nos ponemos a hacer algo, precisamente cuando creemos saber lo que hacemos?
+[117d] Alcibíades: —Sí.
+[117d] Sócrates: Mas cuando alguien no cree saber, ¿se encomienda a otros?
+[117d] Alcibíades: Pero, ¿cómo no?
+[117d] Sócrates: Así pues: ¿tales ignorantes viven sin cometer desaciertos por encomendarse en tales casos a otros?
+[117d] Alcibíades: —Sí.
+[117d] Sócrates: ¿Quiénes, pues, desaciertan?, porque no han a ser los sabedores.
+[117d] Alcibíades: No, seguramente.
+[117d] Sócrates: Mas, puesto que no lo son ni los sabedores ni de los ignorantes los que saben que no saben, ¿qué otros quedan sino los que no sabiendo se creen saber?
+[118a] Alcibíades: “No, sin éstos.
+[118a] Sócrates: ¿Luego esta Ignorancia es la causa de los males, y es la más reprensible de las insipiencias?
+[118a] Alcibíades: Sí.
+[118a] Sócrates: ¿Así que, cuando verse sobre lo más importante, será entonces la más maléfica y vergonzosa?
+[118a] Alcibíades: — Absolutamente.
+[118a] Sócrates: Pues bien: ¿puedes indicar algo más importante que lo justo, bello, bueno y provechoso?
+[118a] Alcibíades: No, por cierto.
+[118a] Sócrates: ¿Afirmas, pues, que sobre esto andas errante?
+[118a] Alcibíades: — Sí.
+[118a] Sócrates: ¿Si, pues, andas errante, no resulta claro por lo anterior que no solamente ignoras lo más importante, sino también que, sin saberlo, te crees saberlo?
+[118b] Alcibíades: Corro ese peligro.
+[118b] Sócrates: ¡Ay de ti!, Alcibíades, qué grave padecimiento el tuyo!, me resisto a nombrarlo; no obstante, ya que estamos solos, lo diré: estás cohabitando, óptimo, con la más extrema de las insipiencias, —que el razonamiento te acusa de ello y tú a ti mismo. Y ¡Fºr esto te precipitas sobre la política, antes de estar educado. Pero no solamente a ti te ha pasado esto, sino aun a la mayoría de quienes la hacen en esta Ciudad, a excepción de unos. pocos, y tal vez, de Pericles tu tutor.
+[118c] Alcibíades: Por cierto, Sócrates, que se dice no haber llegado de por sí solo a sabio, sino por haber convivido con muchos sabios, —Pitóclides y Anaxágoras. Y aun ahora, a su edad, trátase aquí con Damón para eso.
+[118c] Sócrates: Pues, ¿qué?: ¿has visto ya a un sabio, cualquiera que sea, impotente para hacer sabio a otro en lo que él lo es?; al modo que quien te enseñó a leer, era sabio él mismo e hizo serlo tú y, de los demás, a quien quiso. ¿Es así?
+[118c] Alcibíades: — Sí.
+[118d] Sócrates: ¿Así que, instruido por él, tú también serías capaz de hacer tal a otro?
+[118d] Alcibíades: — Sí.
+[118d] Sócrates: Y parecidamente el citarista y el maestro de gimnástica.
+[118d] Alcibíades: Enteramente.
+[118d] Sócrates: Por tanto: la más bella prueba, ciertamente, de que quienes saben algo saben es ésta: haberse mostrado capaces de hacer sabio a otro.
+[118d] Alcibíades: Me lo parece.
+[118d] Sócrates: Pues, ¿qué?: ¿puedes decirme a quién hizo sabio Pericles, —comenzando por sus hijos?
+[118d] Alcibíades: Pero, Sócrates, ¡si ambos hijos de Pericles resultaron unos imbéciles!
+[118d] Sócrates: Pero, ¿a Clinias tu hermano?
+[118d] Alcibíades: Mas, ¿te refieres a Clinias, el loco?
+[118d] Sócrates: — Puesto (que Clinias está loco, mas ambos hijos de Pericles resultaron imbéciles, ¿a qué causa atribuiremos el que te pase desapercibido tu estado actual?
+[118d] Alcibíades: Creo que yo soy el encausable, por no hacerle caso.
+[119a] Sócrates: Pero de entre los demás atenienses o extranjeros, dime uno, esclavo o libre, que haya llegado a hacerse más sabio por causa del trato con Pericles, —cual yo te puedo decir que, por el de Zenón, Pitodoro, hijo de Isoloco y Calías, habiendo pagado cada uno cien minas a Zenón, llegaron a ser sabios afamados.
+[119a] Alcibíades: ¡Por Júpiter!, pero yo no puedo.
+[119a] Sócrates: Sea: ¿qué piensas, pues, acerca de ti mismo? ¿Quedarte en tu actual estado o preocuparte solícitamente de algo?
+[119b] Alcibíades: Sea por común consejo, Sócrates. Aunque pienso como tú en lo que dices y lu admito, porque quienes están llevando los asuntos de la Ciudad me parecen a Excepción de pocos, unos ineducados.
+[119b] Sócrates: ¿A qué va esto?
+[119b] Alcibíades: A que si estuvieran educados, quien emprendiera enfrentárseles podría, instruido y ejercitado, acometerlos como a atletas. Mas, ahora, van a la política cual aficionados; ¿qué falta hacer ejercitarse y darse el trabajo de aprender?, que yo bien sé que, con solo mi natural, les daré mil vueltas.
+[119c] Sócrates: ¡Ah!, querido, ¡lo que has dicho!; qué indigno de tu buen ver y demás calidades!
+[119c] Alcibíades: Sobre todo, ¿qué y para qué dices esto, Sócrates?
+[119c] Sócrates: Lo siento mucho por ti y por mi amor.
+[119c] Alcibíades: ¿Cómo?
+[119c] Sócrates: Si juzgaras que tu combate es contra los hombres de aquí.
+[119c] Alcibíades: Pero, ¿contra quiénes justamente?
+[119d] Sócrates: ¿Es digno que pregunte esto varón que se
+[119d] Alcibíades: ¿Cómo dices?; ¿que no es contra los tales mi combate?
+[119d] Sócrates: Si pensaras gobernar trirreme en trance de batalla naval, ¿te bastaría con ser, en lo del gobernalle, mejor que tu tripulación?; o creyendo que esto ha de tenerse, ¿no mirarías a los verdaderamente adversarios tuyos, y no como ahora a tus conmilitones? A éstos, por cierto, has de superarlos tanto tanto que no se los tenga por adversarios, sino por rebajarlos a conmilitones tuyos contra los enemigos, si es que, realmente, piensas mostrarte, por una bella acción, digno de ti y de la Ciudad.
+[119e] Alcibíades: En efecto, tal es mi pensamiento.
+[119e] Sócrates: ¿Tendrás por enteramente digno de ti el ser superior a los soldados, sin mirar a los jefes de los enemigos de modo que, estudiándolos y ejercitándote en mirarlos, llegues a superarlos?
+[120a] Alcibíades: ¿De quiénes estás hablando, Sócrates?
+[120a] Sócrates: ¿No sabes que nuestra Ciudad está de continuo en guerra con los espartanos y el Gran Rey?
+[120a] Alcibíades: Dices verdad.
+[120a] Sócrates: Según esto, si tienes en mente ser jefe de esta Ciudad, ¿juzgarías correctamente que tu lucha va a ser contra los reyes de Esparta y el de Persia?
+[120a] Alcibíades: Casi cierto, dices verdad, Sócrates.
+[120b] Sócrates: Pues querido, no has de poner tu mirada en Medias el cría-perdices y en otros tales que se meten a hacer política, teniendo, como dirán las mujeres: “pelo de esclavos en el alma” por no haber aún depuesto su incultura: además de que llegaron, hablando su lengua de bárbaros, más bien para adular que para mandar a la Ciudad. Si en éstos, como digo, pones tu mirada, habrás de descuidarte de ti mismo y no aprenderás lo que ha de aprender quien se apreste a combatir tal y tanto combate, ni te ejercitarás en cuanto hace falta ejercitarse y, preparado así en tal preparación, abordar los asuntos de la Ciudad.
+[120c] Alcibíades: Me parece, ciertamente, Sócrates, que dices verdad; pero no es menos cierto que los jefes de Esparta y el Rey de los Persas en nada se diferencian de los demás.
+[120c] Sócrates: Pero, óptimo, qué opinión la tuya! —reconsidéralo.
+[120c] Alcibíades: ¿En qué punto?
+[120c] Sócrates: Primero, ¿crees que te cuidarás mejor de ti mismo si los temes y tienes por terribles? ¿O no?
+[120d] Alcibíades: Evidentemente, si los creyera terribles.
+[120d] Sócrates: ¿Pues crees que te perjudicará en algo el cuidarte solícitamente de ti mismo?
+[120d] Alcibíades: En modo alguno, más bien me ayudaría grandemente.
+[120d] Sócrates: Esto, pues, tiene de malo aquella tu opinión sobre ellos.
+[120d] Alcibíades: Dices verdad.
+[120d] Sócrates: Segundo: Es falsa. Considera lo más verosímil.
+[120d] Alcibíades: ¿Cómo?
+[120d] Sócrates: ¿No es más verosímil el que las mejores naturalezas se hallen en los de mejor raza? ¿O no?
+[120e] Alcibíades: Es evidente que en los de mejor raza.
+[120e] Sócrates: ¿Y que los bien nacidos, si además son bien criados, lleguen a ser por ello perfectos en virtud?
+[120e] Alcibíades: Necesariamente.
+[120e] Sócrates: Consideremos, pues, contraponiendo lo nuestro con lo de ellos, primero, si los reyes de Esparta y Persia nos parecen ser de raza inferior; ¿o no sabemos que aquéllos descienden de Hércules; mas estotros, de Aquemenes; y que la ascendencia de Hércules y de Aquemenes se remonta a Perseo, hijo de Júpiter?
+[121a] Alcibíades: Pues la nuestra, Sócrates, se remonta hasta Furisaces: y la de Furisaces, a Júpiter.
+[121a] Sócrates: Pues la nuestra, noble Alcibíades, a Dédalo; la de Dédalo, a Vulcano, hijo de Júpiter. Empero las de aquéllos, comenzando por ellos, son reyes de reyes hasta Júpiter. Mas de éstos, unos son reyes de Argos y Esparta: otros, y desde siempre, lo son de Persia, y muchas veces hasta del Asia, —cual ahora. Pero nosotros somos unos particulares, nosotros y nuestros padres. Mas si hubieras de hacer ostentación, ante Artajerjes, hijo de Jerjes, de tus antepasados, de Salamina, patria de Eurisaces, y de Egina, patria de Ayax, su predecesor; ¿piensas con qué risotada lo pagarias? Ve, pues, que, en alteza de genealogía y demás crianza, no seamos inferiores a tales varones. ¿O no sabes cuán grandes son las disposiciones en favor de los reyes de Esparta cuyas mujeres son oficialmente vigiladas por los éforos, para que, en lo posible, conste el que no nazca rey de otro linaje, sino del de los Heráclitas? En cuanto al Rey de los persas, es tal y tanta su alteza que nadie tiene ni aun la sospecha de que rey nazca de otro sino de él; por esto la mujer del rey está guardada no por nada, sino por el miedo. Cuando nace el hijo mayor, a quien pertenece el reino, festéjanlo, primero, todos los súbditos del reino; después, siempre más, en tal día toda el Asia festeja el natalicio del rey, y por él sacrifica. Empero, «cuando nosotros nacemos, apenas si los vecinos», como dice el poeta cómico, «se aperciben de ello», Alcibíades.
+[121d] Después de eso, allá crían al hijo no una nodriza cualquiera, sino de los eunucos los que parecieren mejores a la corte del rey. A ellos se les ordena entre otras cosas cuidarse solícitamente del nacido e ingeniarse para que llegue a ser lo más bello, moldeando y enderezando los miembros. del niño. Y, si lo consiguen, son tenidos en gran honor. Al llegar estos niños a los siete años, dánseles caballos y toman lecciones de los maestros en equitación y comienzan a ir de caza. Al de catorce años entréganlos a los que ellos dan el nombre de “pedagogos reales”; son seleccionados de entre los persas de edad tenidos por los mejores, cuatro: uno, el más sabio; otro. El más justo; otro, el más sensato; otro, el más valiente. De los cuales el primero enseña la magia, la de Zoroastro, hijo de Oromasdo, que no es otra cosa sino el culto divino; enseña además la arte del reinar; el más justo, enseña a decir verdad toda la vida; el más sensato, a no dejarse mandar ni por uno solo de los placeres, a fin de que se acostumbre a ser libre y realmente rey, mandando primero sobre sí; y no, obedeciéndose; el más valiente, lo prepara a ser intrépido e impávido, que cuando se teme se es esclavo. Empero a ti, Alcibíades. Pericles te impuso de pedagogo a uno de los sirvientes, el más inútil por viejo, a Zópiro de Tracia. Te describiría además otras cosas referentes a la crianza y educación de tus adversarios, si no fuera gran trabajo y, a la vez no fuese lo anterior suficiente para declarar lo demás que de ello se sigue. Mas, Alcibíades, de tu nacimiento, crianza y educación o de los de cualquier otro ateniense, nada, por decirlo así, le importa a nadie, fuera de algún casual enamorado tuyo. Si, por una parte, quisieras dar una mirada a riquezas, lujo, vestimenta, ropas de cola, ungüentos perfumados, grandes séquitos de sirvientes y demás refinamientos de los Persas, te avergonzarías ante ti mismo al notar cuánto de ello te falta. Empero, si, por otra parte, quisieras dar una mirada a la templanza, decoro, soltura, buen humor, grandeza de alma, disciplina, valentía, aguante, amor al trabajo, a la competencia y honores de los espartanos, te tendrías a ti mismo por niño frente a tales varones. Si, a tu vez, atiendes a la riqueza y, según ella, te tienes por algo, no lo pasemos en silencio, para que así notes tu posición. Porque si quieres mirar las riquezas de los espartanos, conocerás cuán mucho menores son las de aquí. Cuánto sea el terreno que poseen o en su tierra propia o en Mesenia, nadie de los de aquí dudaría de que es mayor en extensión, fertilidad, posesión de esclavos, en especial de los hilotas, de caballos y de cuantas clases de ganado pasen por Mesenia. Mas dejo correr todo esto; no hay en toda la Grecia tanto oro y plata cuanto los particulares tienen en Esparta, porque desde hace ya muchas generaciones afluye allí de toda la Grecia, y muchas veces, además, de los bárbaros; mas de allí jamás sale. Sencillamente, pasa lo que a la zorra, según el mito de Esopo, dijo al león: que de las huellas del dinero que entra en Esparta las que van hacia ella están, ciertamente, visibles; mas las de salida, por ninguna parte nadie las vería. De modo que es preciso reconocer que aun en oro y plata son los de allá muchísimo más ricos que los griegos; y de entre ellos mismos, lo es el rey, porque las más frecuentes y mayores tajadas de oro y plata son para los reyes, aparte de no ser pequeño el tributo real que los espartanos pagan a los reyes. Cierto que, respecto de las de los griegos, grandes son las riquezas de los espartanos; mas respecto de las de Persia y las de sus reyes, son nada. Que aun yo mismo oí, en cierta ocasión, a un varón digno de fe, de esos que han llegado hasta el Rey, haber atravesado una región fértil y grande como de un día de camino, a la que los habitantes llamaban “cinturón” de la mujer del Rey; y que había además otra a la que se llamaba “velo”: y otros muchos lugares, bellos-y-buenos, seleccionados según el ajuar de la mujer, recibiendo cada uno de tales lugares el nombre de cada uno de los adornos. De manera que si alguien dijera, tal creo, la madre del Rey, mujer de Jerjes: a Amestris: "Con tu hijo tiene en mientes enfrentarse el hijo de Dinomaqué, el ajuar de la cual vale unas cincuenta minas, a lo más; mas su hijo posee en Erquia menos de treinta pletros de tierra", se admiraría ella de qué es lo que tiene tan confiadamente en su mente ese Alcibíades para luchar con Artajerjes; y creo diría ella que, para tal empresa, no puede confiar él en cosa alguna fuera de aplicación y sabiduría, porque solamente eso tiene reconocido valor ante los griegos. Mas si se enterara de que el tal Alcibíades la emprende, primero, con unos veinte años mal cumplidos; después, carente de toda educación; pero, además, de esto, que cuando su enamorado le dice que es preciso aprender, aplicarse y ejercitarse antes de ir a luchar con el Rey, no lo quiere hacer, sino afirma que le basta con lo que es, creo que se admiraría y diría: 'Pues, ¿en qué confía el muchachito?". Si dijéramos que en la hermosura, prestancia, nacimiento, riqueza y dotes del alma, nos tendría, Alcibíades, por locos dando una mirada a eso y comparándolo con lo suyo. Creo también que Lampido, hija de Leotiquidas, mujer de Agis —todos éstos, reyes por nacimiento— se admiraría, dando una mirada a sus recursos, si, tan mal educado, tienes en mente luchar con su hijo. Más aún: ¿no te parece vergonzoso el que las mujeres de los enemigos juzgan, acerca de lo que habríamos de ser para emprendérnaslas con ellos, mejor que nosotros acerca de nosotros mismos?
+[124a] Pero, bendito, créeme a mí y a la inscripción délfica; “conócete a ti mismo”; que éstos son los adversarios, y no los que tú crees; sobre ellos, por ninguna otra cosa podremos sino por aprendizaje y arte, lo que si no alcanzares, no alcanzarás nombradía ni ante griegos ni ante bárbaros, —lo que me parece amas como ningún otro lo suyo.
+[124b] Alcibíades: Pues, ¿a qué, efectivamente, hay que aplicarse, Sócrates? ¿Puedes explicármelo?, porque tus palabras me parecen más que las de ningún otro asemejarse a la verdad.
+[124c] Sócrates: Sí. Pero resolvamos en común acerca de la manera de llegar a la perfección; porque eso de que hay que aplicarse" lo digo no cual si fuera para ti, pero no para mí, que entre tú y yo no hay sino una diferencia.
+[124c] Alcibíades: ¿Cuál?
+[124c] Sócrates: Que mi tutor es mejor y más sabio que Pericles, el tuyo.
+[124c] Alcibíades: ¿Cuál es, Sócrates?
+[124c] Sócrates: Dios, Alcibíades; el que precisamente no me permitía hasta el día de hoy dialogar contigo. Confiado, pues, en él digo que por ningún otro se te hará luz sino por mí.
+[124d] Alcibíades: Bromeas, Sócrates.
+[124d] Sócrates: Tal vez; pero digo verdad en eso de que necesitamos de aplicación mayor todos los hombres, pero muchísimo más nosotros dos.
+[124d] Alcibíades: En cuanto a mi, no yerras.
+[124d] Sócrates: Ni tampoco, en cuanto a mí.
+[124d] Alcibíades: Pues bien: ¿qué haríamos?
+[124d] Sócrates: Nada de rehusarse y aflojar, compañero.
+[124d] Alcibíades: No fuera, por cierto, conveniente, Sócrates.
+[124d] Sócrates: Pues no; considerémoslo en común. Y dime: ¿afirmaremos nuestra voluntad de ser cuanto mejores mejor? ¿Pues sí?
+[124e] Alcibíades: Sí.
+[124e] Sócrates: ¿En qué virtud?
+[124e] Alcibíades: Evidentemente en aquella por la que los varones son buenos.
+[124e] Sócrates: Buenos, ¿en qué?
+[124e] Alcibíades: ¿Evidentemente, buenos en hacer sus quehaceres.
+[124e] Sócrates: ¿Cuáles?: ¿la equitación?
+[124e] Alcibíades: No, por cierto.
+[124e] Sócrates: ¿Porque acudiríamos a los maestros en equitación?
+[124e] Alcibíades: Sí.
+[124e] Sócrates: Pero, ¿te refieres a cosas de naves?
+[124e] Alcibíades: No.
+[124e] Sócrates: ¿Porque acudiríamos a los navieros?
+[124e] Alcibíades: Sí.
+[124e] Sócrates: Pues, ¿a cuáles?, ¿y de quiénes son quehaceres?
+[124e] Alcibíades: Los que son quehacer de los atenienses
+[125a] Sócrates: Pero, ¿llamas "“buenos” a los sensatos, o a los insensatos?
+[125a] Alcibíades: A los sensatos.
+[125a] Sócrates: Ahora bien: ¿en lo que uno es sensato en eso mismo es bueno?
+[125a] Alcibíades: Sí.
+[125a] Sócrates: Pero el insensato, ¿malo?
+[125a] Alcibíades: Pues, ¿cómo no?
+[125a] Sócrates: ¿Es, pues, el zapatero sensato en hacer zapatos?
+[125a] Alcibíades: Absolutamente.
+[125a] Sócrates: ¿Luego es bueno para eso mismo?
+[125a] Alcibíades: Es bueno.
+[125a] Sócrates: Pero, ¿y respecto de hacer mantos, no es un insensato el zapatero?
+[125b] Sócrates: ¿Luego es malo para eso?
+[125b] Alcibíades: — Sí.
+[125b] Sócrates: Luego, según este razonamiento, el mismo es malo a la vez que bueno.
+[125b] Alcibíades: Tal parece.
+[125b] Sócrates: ¿Dices, pues, que los varones buenos son además malos?
+[125b] Alcibíades: No, ciertamente.
+[125b] Sócrates: En este caso: ¿a quiénes llamas “buenos”?
+[125b] Alcibíades: Yo llamara tales, a quienes sean capaces de mandar en la Ciudad.
+[125b] Sócrates: ¿No, por cierto, sobre caballos?
+[125b] Alcibíades: No por cierto.
+[125b] Sócrates: ¿Sino sobre hombres?
+[125b] Alcibíades: — Sí.
+[125b] Sócrates: ¿Sobre los enfermos?
+[125b] Alcibíades: No.
+[125b] Sócrates: ¡¿Sobre los navegantes?
+[125b] Alcibíades: Afirmo que no.
+[125b] Sócrates: ¿Pero, sobre los recolectores?
+[125b] Alcibíades: No.
+[125b] Sócrates: Pero, ¿sobre los que no hacen nada?, ¿o sobre los que hacen algo?
+[125b] Alcibíades: Sobre los que hacen algo, digo.
+[125b] Sócrates: ¿Qué? Trata de declarármelo.
+[125b] Alcibíades: Pues bien: de los que hacen los negocios para sí mismos y sirviéndose unos de otros, —que es como vivimos en las Ciudades.
+[125b] Sócrates: ¿Así, pues, habrías de mandar a hombres sirviéndote de hombres?
+[125b] Alcibíades: —Sí.
+[125b] Sócrates: ¿Tal vez de los cómitres que se sirven de los remeros?
+[125b] Alcibíades: No, por cierto.
+[125b] Sócrates: ¿Qué tal virtud es la del piloto?
+[125b] Alcibíades: — Sí.
+[125b] Sócrates: Pero, ¿hablas de mandar sobre esos hombres flautistas que dirigen a los cantores y se sirven de los coristas?
+[125d] Alcibíades: No, por cierto.
+[125d] Sócrates: Que eso, a su vez, es la virtud del maesecoral.
+[125d] Alcibíades: Enteramente.
+[125d] Sócrates: Pero, en este caso, ¿a qué llamas “ser capaz de mandar” unos hombres sirviéndote de otros hombres?
+[125d] Alcibíades: Yo, por cierto, llamo al mandar en la Ciudad sobre los que coparticipan de los asuntos ciudadanos y de ellos tratan entre sí.
+[125d] Sócrates: Pues, ¿cuál es tal arte? Como si te preguntare una vez más lo mismo: ¿qué arte proporciona el saber mandar sobre los copartícipes en asuntos navieros?
+[125d] Alcibíades: La del piloto.
+[125d] Sócrates: Pero, sobre los copartícipes de canto, de quienes acabamos de hablar, ¿qué ciencia proporciona el mandar bien¹
+[125e] Alcibíades: La misma que acabas de decir: la del maesecoral.
+[125e] Sócrates: Pero a la que proporciona el mandar sobre los copartícipes de los asuntos ciudadanos, ¿cómo la llamas?
+[125e] Alcibíades: Yo la llamo, Sócrates, la “buenconsiliaria”.
+[125e] Sócrates: Pero, ¿qué?: ¿la ciencia del piloto, te parece ser mala consiliaria?
+[125e] Alcibíades: No, por cierta.
+[125e] Sócrates: Sino, buena consiliaria.
+[126a] Alcibíades: Me lo parece así, para eso de salvar a los pasajeros.
+[126a] Sócrates: Bellamente dicho. Pero a lo que llamas “buena consiliaria”, ¿para qué es?
+[126a] Alcibíades: Para la mejor administración y salvación de la Ciudad.
+[126a] Sócrates: Pero, ¿con la presencia de qué o ausencia de qué se administra y salva mejor? Cual si me preguntaras: ¿"con la presencia de qué o ausencia de qué se administra y salva mejor el cuerpo”?, diría que con la presencia de la salud y con la ausencia de la enfermedad. ¿No piensas tú también así?
+[126b] Alcibíades: —Sí.
+[126b] Sócrates: Y si, de nuevo me preguntaras: “¿con la presencia de qué están mejor los ojos?", parecidamente respondería que con la presencia de la vista, mas con la ausencia de la ceguera. Y que con la ausencia de sordera y la presencia de oído las orejas están mejor y sirven mejor.
+[126b] Alcibíades: Correctamente.
+[126b] Sócrates: Pero, ¿qué, en cuanto a Ciudad?; y, ¿con la presencia de qué y ausencia de qué la Ciudad estará mejor, se la sirve y administra mejor?
+[126b] Alcibíades: Me parece, Sócrates, que cuando haya amistad de unos para con otros, mas estén ausentes odios y disensiones.
+[126c] Sócrates: Pues bien: ¿llamas “amistad” a concordia o a discordia?
+[126c] Alcibíades: A concordia.
+[126c] Sócrates: Pues, ¿mediante qué arte pónense de acuerdo las Ciudades acerca de números?
+[126c] Alcibíades: Mediante la aritmética.
+[126c] Sócrates: Pero, ¿y los particulares? No, ¿por esa misma?
+[126c] Alcibíades: Sí.
+[126c] Sócrates: Pues bien: ¿y cada uno consigo mismo?
+[126c] Alcibíades: —Sí.
+[126c] Sócrates: Pero, ¿mediante qué arte cada uno concuerda consigo mismo respecto de palmo y codo, cuál de los dos es mayor? ¿No es, mediante la métrica?
+[126d] Alcibíades: Ciertamente.
+[126d] Sócrates: ¿También, pues, particulares y ciudades entre sí?
+[126d] Alcibíades: Sí.
+[126d] Sócrates: Pero, ¿qué acerca de peso?; ¿no es lo mismo?
+[126d] Alcibíades: Lo afirmo.
+[126d] Sócrates: Pero aquella concordia de que hablas, ¿cuál es, acerca de qué y qué arte la proporciona?; ¿y es la misma para Ciudad que para un particular, para sí respecto de sí mismo y respecto de otro?
+[126d] Alcibíades: Es bien verosímil.
+[126d] Sócrates: ¡¿Cuál es, pues? No te canses de responder, sino anímate a hablar.
+[126d] Alcibíades: Pienso, por cierto, en la amistad y concordia por la que, al amar al hijo, concuerdan padre y madre y hermano con hermano y mujer con varón;
+[126d] Sócrates: ¿Piensas, pues, Alcibíades, que pueden convarón con mujer acerca de filatura, —quien no sabe, la que sabe?
+[126d] Alcibíades: No, ciertamente.
+[126d] Sócrates: Ni hace falta alguna, porque tal materia es de mujeres.
+[126d] Alcibíades: Sí.
+[127a] Sócrates: Pero, ¿qué?: ¿en materia de armas podría mujer —no es su materia— con varón?
+[127a] Alcibíades: No, ciertamente.
+[127a] Sócrates: Porque, en este caso, afirmarías ser ella made varones.
+[127a] Alcibíades: Yo, sí.
+[127a] Sócrates: Luego, según tu razonamiento hay materias de varones; otras, de mujeres.
+[127a] Alcibíades: Pero, ¿cómo no?
+[127a] Sócrates: luego en tales cosas no hay concordia entre y varones.
+[127a] Alcibíades: No.
+[127a] Sócrates: Luego ni amistad, si la amistad es concordia.
+[127a] Alcibíades: No, evidentemente.
+[127a] Sócrates: luego mientras las mujeres hacen sus que no son amadas por los varones.
+[127b] Alcibíades: Parece que no.
+[127b] Sócrates: Ni por las mujeres, los hombres, mientras los suyos.
+[127b] Alcibíades: No.
+[127b] Sócrates: ¿Luego las Ciudades no son bien administradas cuando cada uno hace su quehacer?
+[127b] Alcibíades: Ya creo que sí, Sócrates.
+[127b] Sócrates: ¡¿Cómo dices que sí, no habiendo amistad, con cuya presencia afirmamos eran bien administradas las Ciudades; mas de otra manera, no?
+[127b] Alcibíades: Mas me parece que precisamente de esto - se les engendra amistad: de hacer cada uno su propio quehacer.
+[127c] Sócrates: No te lo parecía hace bien poco; mas ahora, ¿qué otra cosa dices?; ¿que sin engendrarse concordia, se engendre amistad?, ¿o que es posible surja concordia, sabiendo unos algo, mas ignorando otros eso?
+[127c] Alcibíades: “ Imposible.
+[127c] Sócrates: ¡¿Mas se obra justa o injustamente cuando cada uno hace su quehacer?
+[127c] Alcibíades: Cuando, justamente; pues, ¿cómo no?
+[127c] Sócrates: Al obrar, pues, justamente los ciudadanos en la Ciudad, ¿no se engendra entre ellos amistad?
+[127c] Alcibíades: De nuevo, me parece, Sócrates, ser necesario.
+[127d] Sócrates: Pues bien: ¿de qué amistad o concordia estás hablando, por la que hemos de ser sabios y bienaconsejados, a fin de que seamos varones buenos?, porque no puedo entender ni cuál es ni en quiénes está; que, unas veces, me parece hallarse en los mismos; pero, otras, no, —según tu razonamiento.
+[127d] Alcibíades: Pero, por los dioses!, Sócrates, que ni yo mismo sé lo que digo, y temo que, desde hace tiempo, se me haya ocultado cuán malo y feo es mi estado.
+[127d] Sócrates: No obstante haz por animarte, porque si te hubiese pasado esto a los cincuenta años, difícil te fuera cuidarte; mas ahora, con la edad que tienes, estás a tiempo de caer en cuenta de ello.
+[127e] Alcibíades: Pues, caído en cuenta, ¿qué he de hacer, Sócrates?
+[127e] Sócrates: Responder a lo preguntado, Alcibíades; y si lo hicieres, ¡quiéralo dios!, y si en algo son de confiar mis dotes de adivino, tú y yo nos hallaremos mejor.
+[127e] Alcibíades: Así será, ya que yo responderé.
+[127e] Sócrates: Sea, pues: ¿qué es eso de “cuidarse de sí mismo”?; ¿no sucede frecuentemente el que, creyendo cuidarnos, se nos oculte el que no lo hacemos? Y, ¿cuándo lo hace un hombre? ¿Cuándo se cuida de lo suyo, se cuida de sí mismo?
+[128a] Alcibíades: Pues me lo parece
+[128a] Sócrates: Pero, ¿qué?; ¿cuándo un hombre se cuida de los pies?, ¿cuándo se cuida de los pies en lo a ellos referente?
+[128a] Alcibíades: No entiendo.
+[128a] Sócrates: ¿Dices de algo que es de la mano? Como un anillo; ¿de qué otra parte del hombre afirmarías serlo sino del dedo?
+[128a] Alcibíades: No por cierto.
+[128a] Sócrates: ¿También, pues, y parecidamente, del pie el calzado?
+[128a] Alcibíades: —Sí.
+[128a] Sócrates: Y semejante vestidos y cobijas, ¿de otras partes del cuerpo?
+[128b] Alcibíades: — Sí.
+[128b] Sócrates: Pues bien: cuando nos cuidamos del calzado, nos cuidamos de los pies?
+[128b] Alcibíades: No acabo de entenderlo, Sócrates.
+[128b] Sócrates: Pero, ¿qué?, Alcibíades; respecto de cada cosa, ¿hay algo a que llamas “cuidarse de ella correctamente”?
+[128b] Alcibíades: Por mí, que sí lo hay.
+[128b] Sócrates: Pues, cuando alguien la mejora en algo, ¿llamarás a eso “cuidado correcto”?
+[128b] Alcibíades: — Sí.
+[128b] Sócrates: Pues, ¿cuál es la arte que mejora el calzado?
+[128b] Alcibíades: La zapateril.
+[128b] Sócrates: — ¿Luego nos cuidamos del calzado por la arte zapateril?
+[128b] Alcibíades: —Sí.
+[128b] Sócrates: ¿Y también de los pies, por la zapateril?, ¿o por la que los mejore?
+[128c] Alcibíades: Por ésta.
+[128c] Sócrates: ¿Y no es ésta por la que, además de mejorar los pies, se mejora el resto del cuerpo?
+[128c] Alcibíades: Me lo parece.
+[128c] Sócrates: Pero ésta, ¿no es la gimnástica?
+[128c] Alcibíades: Lo es, más que ninguna.
+[128c] Sócrates: ¿Luego por la gimnástica nos cuidamos de los pies; mas por la arte zapateril, de los de los pies?
+[128c] Alcibíades: Enteramente.
+[128c] Sócrates: Y por la gimnástica, de las manos; mas por la de grabar anillos, ¿de lo de las manos?
+[128c] Alcibíades: Sí.
+[128c] Sócrates: Y por la gimnástica, del cuerpo; mas por la textil y demás artes, ¿de lo del cuerpo?
+[128d] Alcibíades: Pues, enteramente así es.
+[128d] Sócrates: Luego una es la arte por la que nos cuidamos de cada cosa; y otra, por la que de lo de ella.
+[128d] Alcibíades: Parece.
+[128d] Sócrates: Luego cuando uno se cuida de lo suyo, ¿se cuida de sí mismo?
+[128d] Alcibíades: En modo alguno.
+[128d] Sócrates: Por tanto, no es, parece, la misma arte aquella por la que uno se cuida de sí mismo y de lo suyo.
+[128d] Alcibíades: Evidentemente, no.
+[128d] Sócrates: Ahora bien: ¿con cuál nos cuidaríamos de nosotros mismos?
+[128d] Alcibíades: No hallo qué decir.
+[128e] Sócrates: Empero, ¿no quedó esto convenido: que no es aquella por la que mejoraríamos cualquier cosa de las nuestras; sino, por la que, a nosotros mismos?
+[128e] Alcibíades: Dices verdad.
+[128e] Sócrates: — ¿Pues conoceríamos qué arte mejora el calzado, si no supiéramos qué es calzado?
+[128e] Alcibíades: Imposible.
+[128e] Sócrates: ¿Ni qué arte mejora los anillos, si ignoramos qué es anillo?
+[128e] Alcibíades: Es verdad.
+[128e] Sócrates: Pero, ¿qué?; ¿ni qué arte nos mejora, lo conoceríamos, ignorando qué somos nosotros?
+[129a] Alcibíades: Imposible.
+[129a] Sócrates: Pues bien: ¿se da el caso de que sea fácil “conocerse a sí mismo”, y que fuera un cualquiera quien inscribió eso en el templo de Delfos?; ¿o es algo dificultoso y no para todos?
+[129a] Alcibíades: A mí, ciertamente, Sócrates, me pareció frecuentemente ser para todos; mas frecuentemente también, ser de todo lo más difícil.
+[129a] Sócrates: Mas, Alcibíades, sea o no sea fácil, no obstante, para nosotros, la cosa se ha así: conociéndonos, tal vez conoceríamos cómo cuidarnos nosotros mismos; mas, desconociéndonos, no habría manera alguna.
+[129a] Alcibíades: Así es.
+[129b] Sócrates: Pues bien: ¿de qué manera hallar eso de “mismo”?, porque tal vez entonces hallaríamos qué somos nosotros, lo que nos sería imposible mientras estemos en la ignorancia.
+[129b] Alcibíades: Hablas correctamente.
+[129b] Sócrates: ¡Tente!, pues, por Júpiter!; ¿con quién estás dialogando ahora?, ¿no con otro, sino conmigo?
+[129b] Alcibíades: Sí.
+[129b] Sócrates: Pues, ¿también yo, contigo?
+[129b] Alcibíades: Sí.
+[129b] Sócrates: ¿Luego es Sócrates quien habla?
+[129b] Alcibíades: Absolutamente.
+[129b] Sócrates: ¡¿Mas Alcibíades es quien escucha?
+[129b] Alcibíades: Sí.
+[129c] Sócrates: ¿Así que Sócrates dialoga mediante palabras?
+[129c] Alcibíades: Naturalmente.
+[129c] Sócrates: Mas dialogar y servirse de la palabra son para ti dos nombres de la misma cosa.
+[129c] Alcibíades: Absolutamente.
+[129c] Sócrates: Mas el usuario y lo usado, ¿no son Cosas diversas?
+[129c] Alcibíades: ¿En qué sentido lo dices?
+[129c] Sócrates: ¿Al modo que el zapatero corta con cuchilla, lezna y otros instrumentos?
+[129c] Alcibíades: —Sí.
+[129c] Sócrates: Pues bien: ¿cortador y usuario no son algo diverso de aquello de que el cortador usa?
+[129c] Alcibíades: Pues, ¿cómo no?
+[129c] Sócrates: Parecidamente, pues: también aquello con que el citarista toca la cítara y el citarista mismo, ¿serían diversos?
+[129c] Alcibíades: —Sí.
+[129d] Sócrates: Pues bien; precisamente preguntaba si el usuario y aquello de que usa no te parecen ser diversos.
+[129d] Alcibíades: Lo parecen.
+[129d] Sócrates: ¿Qué, pues, diremos del zapatero: que corta solamente con instrumentos o también con las manos?
+[129d] Alcibíades: También con las manos.
+[129d] Sócrates: ¿Luego también usa de ellas?
+[129d] Alcibíades: Sí.
+[129d] Sócrates: ¿Y también usa de los ojos al trabajar?
+[129d] Alcibíades: —Sí.
+[129d] Sócrates: ¿Pero admitiremos que son algo diverso y usado?
+[129d] Alcibíades: Sí.
+[129e] Sócrates: ¿Luego son algo diverso zapatero y citarista de manos y ojos con los que trabajan?
+[129e] Alcibíades: Evidentemente.
+[129e] Sócrates: Pues bien: ¿el hombre usa también de todo cuerpo?
+[129e] Alcibíades: Y mucho, por cierto.
+[129e] Sócrates: Pero, ¿no eran diversos usarlo y usado?
+[129e] Alcibíades: —Sí.
+[129e] Sócrates: ¿Luego es el hombre algo diverso de su
+[129e] Alcibíades: — Parece.
+[129e] Sócrates: Pues, ¿qué viene a ser el hombre?
+[129e] Alcibíades: No puedo decirlo.
+[129e] Sócrates: Pero puedes, por cierto, decir quién es el del cuerpo.
+[129e] Alcibíades: Sí.
+[130a] Sócrates: Pues, ¿qué otra cosa sino el alma usa de él?
+[130a] Alcibíades: No otra.
+[130a] Sócrates: Mandando, ¿no es así?
+[130a] Alcibíades: Sí.
+[130a] Sócrates: Aún más: pienso que sobre esto nadie pende otra manera.
+[130a] Alcibíades: ¿Sobre qué?
+[130a] Sócrates: Que no sea el hombre una cierta unidad de tres cosas.
+[130a] Alcibíades: ¿De cuáles?
+[130a] Sócrates: Precisamente, ¿de ese todo de alma, cuerpo y el consuno de ambos?
+[130a] Alcibíades: Así es.
+[130a] Sócrates: Mas, por cierto, ¿no convinimos en que es el hombre el comandante del cuerpo?
+[130b] Alcibíades: Convinimos.
+[130b] Sócrates: Pues, ¿no es el cuerpo mismo quien sobre sí mismo manda?
+[130b] Sócrates: ¿Porque decimos que es el mandado?
+[130b] Alcibíades: Sí.
+[130b] Sócrates: Entonces no sería él lo que buscamos.
+[130b] Alcibíades: Parece que no.
+[130b] Sócrates: Pero, ¿manda sobre el cuerpo el consuno de ambos, y esto es el hombre?
+[130b] Alcibíades: Bien pudiera ser.
+[130b] Sócrates: De todos, él es el que menos; porque si no manda uno de ambos, no hay traza de que mande el consuno de ambos.
+[130b] Alcibíades: Correctamente.
+[130c] Sócrates: Pero, puesto que ni el cuerpo ni el consuno de ambos es el hombre, no queda, pienso, sino o que el hombre es nada o que, si es algo, ninguna otra cosa puede ser sino el alma.
+[130c] Alcibíades: Perfectamente, pues.
+[130c] Sócrates: ¿Es, pues, preciso demostrarte aún más claramente que el alma es el hombre?
+[130c] Alcibíades: ¡Por Júpiter!, me parece suficiente.
+[130c] Sócrates: Pero si no es riguroso, sino suficiente, bástenos; porque lo sabremos rigurosamente justo cuando hayamos encontrado lo que se nos pasó ahora mismo por alto, por ser cosa de larga consideración.
+[130d] Alcibíades: ¿Qué es eso?
+[130d] Sócrates: Lo que decíamos hace poco: que se habría de considerar, ante todo, eso de “lo mismo”. Pero ahora, en vez de “lo mismo”, estamos considerando eso de mismo “respecto de cada cosa”. Y tal vez esto nos bastará, porque afirmaríamos no haber nada de lo nuestro más señorial que el alma.
+[130d] Sócrates: Pues está bien que así lo pensemos; que, al conversar entre nosotros, usando, yo y tú, de razonamientos, dirígese alma a alma.
+[130d] Alcibíades: Pues así realmente es.
+[130e] Sócrates: Luego esto es lo que bien poco antes decíamos: que Sócrates dialoga con Alcibíades usando de razones, no dirigidas a tu cara, al parecer; sino a Alcibíades van los razonamientos. Pero ése, es el alma.
+[130e] Alcibíades: A mí me lo parece.
+[130e] Sócrates: Luego nos manda conocer al alma quien nos ordena conocerse a sí mismo.
+[131a] Alcibíades: Parece.
+[131a] Sócrates: Luego quien conoce algo de lo del cuerpo, conoce algo de la suyo, mas no por eso se conoció a sí mismo.
+[131a] Alcibíades: Así es.
+[131a] Sócrates: Luego ningún médico se conoce a sí mismo en cuanto médico: ni ningún instructor en cuanto instructor de gimnástica.
+[131a] Alcibíades: Parece que no.
+[131a] Sócrates: Luego mucho falta para que los labradores, y demás artesanos, se conozcan a sí mismos, porque ni conocen, me parece, lo suyo; y aun están más lejos de conocer lo suyo, por las artes propias, porque conocen aquellas cosas corporales con que se cultiva cuerpo.
+[131b] Alcibíades: Dices verdad.
+[131b] Sócrates: Luego si la sapiencia consiste en conocerse a sí mismo, ninguno de ellos es sapiente por virtud de su arte.
+[131b] Alcibíades: Me parece que no.
+[131b] Sócrates: Por lo cual, ciertamente, tiénese a estas artes por viles y no por dignas de que varón bueno las aprenda.
+[131b] Alcibíades: Pues así es, ciertamente.
+[131b] Sócrates: ¿Así que, una vez más, quien cultiva el cuerpo, cultiva lo suyo, no a sí mismo?
+[131b] Alcibíades: Casi seguramente.
+[131b] Sócrates: Pero quien cultive los dineros no se cultiva ni a sí mismo ni lo suyo, sino a algo más lejano aún de lo suyo.
+[131c] Alcibíades: A mí me lo parece.
+[131c] Sócrates: Luego el ganaplata, ¿hace aún menos lo suyo?
+[131c] Alcibíades: Correctamente.
+[131c] Sócrates: Luego si alguien está enamorado del cuerpo de Alcibíades, no ama a Alcibíades, sino a algo de lo de Alcibíades.
+[131c] Alcibíades: Dices verdad.
+[131c] Sócrates: Pero sí, quien esté enamorado de tu alma.
+[131c] Alcibíades: Según este razonamiento es evidentemente necesario.
+[131c] Sócrates: Así, pues, el enamorado de tu cuerpo, cuando deje éste de estar en flor, ¿yéndose, te dejará?
+[131c] Alcibíades: Evidentemente.
+[131d] Sócrates: ¿Mas el enamorado del alma no se irá mientras vaya ella hacia lo mejor?
+[131d] Alcibíades: Es verosímil.
+[131d] Sócrates: Pues bien: yo soy justamente el que no se va, sino permanece, aunque decaiga el cuerpo, y los demás se alejen.
+[131d] Alcibíades: Haces bien, por cierto, Sócrates, y no te alejes.
+[131d] Sócrates: Anímate, según esto, a ser el más bello posible.
+[131d] Alcibíades: Pues me animaré a ello.
+[131e] Sócrates: Tu estado es, realmente éste: al parecer, ni ha habido ni hay un enamorado de Alcibíades, hijo de Clinias; fuera de uno solo, y éste, querido: Sócrates, hijo de Sofronisco y Fenareta.
+[131e] Alcibíades: Verdad.
+[131e] Sócrates: Pues, ¿no afirmaste que me había precipitado bien poco en acercarme a ti, ya que tú querías ser el primero en ello para enterarte de por qué yo solo no me alejaba?
+[131e] Alcibíades: Pues así fue.
+[131e] Sócrates: Esta es precisamente la causa: porque yo solo estaba enamorado de fi; mas los otros, de lo tuyo. Pero lo tuyo se pasa con la estación; mas tú, comienzas a florecer. Ahora bien: si no te dejas corromper por el pueblo ateniense y te vuelves feo, no te abandonaré. Pues esto es lo que más teme: que volviéndote enamorado del pueblo, te nos corrompas; que ya a muchos buenos atenienses les ha pasado eso, porque de bello rostro es “el cordialísimo pueblo de Erecteo”. Pero hay que desnudarlo para conocerlo; precávete, pues, con la precaución que te digo.
+[132a] Alcibíades: ¿Cuál?
+[132b] Sócrates: Ejercítate, feliz de ti, en aprender primero lo que has de llevar bien aprendido al meterte en los asuntos de la Ciudad; mas no antes, —a fin de que te metas llevando contravenenos, y nada de terrible te pase.
+[132b] Alcibíades: Me parece bien lo que dices, Sócrates; pero trata de explicarme la manera de cuidarnos solícitamente de nosotros mismos.
+[132b] Sócrates: Pues bien: llevamos, por cierto, mucho adelantado, porque hemos, aceptablemente, convenido en “qué somos”. Temíamos que, si en esto fallábamos, se nos pasaría por alto el que poníamos cuidado en otra cosa, pero no en nosotros.
+[132b] Alcibíades: Esto es así.
+[132c] Sócrates: Y después de esto, que se ha de cuidar el alma, y mirar en ello.
+[132c] Alcibíades: Está claro.
+[132c] Sócrates: Y que se ha de dejar a otros el cuidado de cuerpos y dinero.
+[132c] Alcibíades: Ciertamente.
+[132c] Sócrates: Pues bien: ¿cuál sería la manera más evidente de conocerlo?, ya que, conociéndolo, nos conoceremos, al parecer, aun a nosotros mismos. Mas, por los dioses!, ¿no llegamos aún a comprender cuán bien dicha está la hace poco recordada inscripción de Delfos?
+[132c] Alcibíades: Al hablar así, ¿en qué estás pensando, Sócrates?
+[132d] Sócrates: Te declararé lo que sospecho nos dice y aconseja tal inscripción; porque no hay muchos casos ejemplares, —a no ser, caso único, en la vista.
+[132d] Alcibíades: ¿En qué sentido lo dices?
+[132d] Sócrates: Considéralo tú mismo; si tal consejo dijera a nuestros ojos, cual a hombres, “mírate a ti mismo", ¿en qué sentido tomaríamos lo que nos avisa? ¿Pues no en el de mirar hacia lo que, mirándolo el ojo, pudiera verse a sí mismo?
+[132d] Alcibíades: Está claro.
+[132d] Sócrates: Pensemos, ahora, en ¿mirando hacia qué cosa la veremos a ella y de consuno nos veremos también a nosotros mismos?
+[132e] Alcibíades: Está ya claro, Sócrates, que hacia espejos y cosas tales.
+[132e] Sócrates: Correctamente dicho. Pues, ¿no hay también, en el ojo con que vemos, algo de esa clase?
+[132e] Alcibíades: Ciertamente.
+[132e] Sócrates: — ¿No has notado, pues, que el rostro de quien está mirando otro ojo se le aparece en la vista del que se le enfrenta —cual si fuera un espejo, en eso que llamamos “pupila”— un cierto eidolillo del mirador?
+[133a] Alcibíades: Dices verdad.
+[133a] Sócrates: Luego al darse a ver un ojo a otro ojo y a mirar en él lo que en él es lo mejor y con lo que ve, se vería entonces él a sí mismo.
+[133a] Alcibíades: Evidentemente.
+[133a] Sócrates: Mas si mirara hacia otra parte de las del hombre o de otro objeto cualquiera —a excepción de aquella en que se dé algo semejante al ojo— no se verá a sí mismo.
+[133b] Alcibíades: Dices verdad.
+[133b] Sócrates: Luego si el ojo ha de verse a sí mismo, habrá de mirar a otro ojo y, en él, hacia aquel lugar en que se engendra especialmente la virtud del ojo; pero, ¿no es esto la vista?
+[133b] Alcibíades: Así es.
+[133b] Sócrates: Pues bien. Alcibíades querido, también el alma, si ha de llegar a conocerse a sí misma, ha de mirar a otra alma, y en ella, sobre todo, a aquel lugar de ella en que se engendra la virtud del alma, la sabiduría, y a cualquier otra cosa que en esto sea semejante.
+[133b] Alcibíades: Me lo parece, Sócrates.
+[133c] Sócrates: Pues bien: ¿podemos decir haya en el alma algo de más divino que aquello en que residen saber y pensar?
+[133c] Alcibíades: No podemos.
+[133c] Sócrates: Luego esto de ella parécese a lo divino; y quien ponga en ello la mirada y conozca todo lo divino —a dios y pensamiento— llegaría así aun a conocerse máximamente a sí mismo.
+[133c] Alcibíades: Evidentemente.
+[133c] Sócrates: Pues bien: al modo que los espejos son más claros que el espejo del ojo, y más puros y esplendentes que él, parecidamente también dios es más puro y esplendente que lo mejor de nuestra alma.
+[133c] Sócrates: Luego, mirando a dios, nos servimos del más bello de los espejos, aun para lo humano concerniente a la virtud del alma; y así nos veríamos y conoceríamos máximamente a nosotros mismos.
+[133c] Alcibíades: Sí.
+[133c] Sócrates: ¿Mas no convinimos en que conocerse a sí mismo es sapiencia?
+[133c] Alcibíades: Enteramente.
+[133c] Sócrates: Pues bien: al no conocernos a nosotros mismos, y no ser sapientes, ¿podríamos saber qué, de lo nuestro, es bueno o malo?
+[133c] Alcibíades: ¿Cómo fuera posible, Sócrates?
+[133d] Sócrates: Porque tal vez te parece imposible que quien no conozca a Alcibíades conozca que lo de Alcibíades es de Alcibíades.
+[133d] Alcibíades: Es, ciertamente, imposible, por Júpiter!
+[133d] Sócrates: Pues ni que lo nuestro sea nuestro, si no nos conocemos a nosotros mismos.
+[133d] Alcibíades: Pues, ¿cómo?
+[133d] Sócrates: Luego, si ni lo nuestro, tampoco las propiedades de lo nuestro.
+[133d] Alcibíades: Evidentemente, no.
+[133d] Sócrates: Luego no nos convinimos del todo correctamente al convenirnos hace poco en que hay algunos que a sí mismos no se conocen; mas sí, lo suyo; mientras que hay que conocen las Propiedades de lo suyo, porque, al comprender todo eso: a sí mismo, lo suyo y las de lo suyo compete a un hombre y a una atte.
+[133e] Alcibíades: Casi casi.
+[133e] Sócrates: — Quien ignora, pues, lo suyo; también ignora, según esto mismo, lo Propio de los demás.
+[133e] Alcibíades: — Ciertamente.
+[133e] Sócrates: — Pues, y si lo de los demás, ¿también ignoto de las Ciudades?
+[133e] Alcibíades: Necesariamente.
+[133e] Sócrates: “ Luego tal varón no llegaría a ser político.
+[133e] Alcibíades: — No, por cierto.
+[133e] Sócrates: Ni, seguramente, a administrador.
+[134a] Alcibíades: — No, por cierto.
+[134a] Sócrates: ¿Ni sabrá cuál es su quehacer?
+[134a] Alcibíades: Pues no.
+[134a] Sócrates: Y quien no lo sabe, ¿no habrá de errar?
+[134a] Alcibíades: Enteramente.
+[134a] Sócrates: Y, por errar, ¿no hará malamente su quehacer, en privado y en público?
+[134a] Alcibíades: Pero, ¿cómo no?
+[134a] Sócrates: Pero, por hacerlo mal, ¿no será un desgraciado?
+[134a] Alcibíades: Y mucho.
+[134a] Sócrates: Pero, ¿y aquellos para los que el tal trabaja?
+[134a] Alcibíades: Ellos lo serán también.
+[134a] Sócrates: Luego si alguien no es sapiente y bueno no podrá ser bienaventurado.
+[134b] Alcibíades: No lo podrá, seguramente.
+[134b] Sócrates: Luego los hombres malos son unos desgraciados.
+[134b] Alcibíades: Y mucho, por cierto.
+[134b] Sócrates: Luego ni aun enriqueciéndose escaparían de la desgracia; pero sí, el sapiente.
+[134b] Alcibíades: Evidentemente.
+[134b] Sócrates: Luego las Ciudades, Alcibíades, no necesitan ni de murallas ni de trirremes ni de arsenales para llegar a ser bienaventuradas, ni de grandes población y extensión sin virtud.
+[134b] Alcibíades: No, ciertamente.
+[134b] Sócrates: Si, pues, te aprestas a hacer correcta y bellamente los quehaceres de Ciudad, la virtud es lo que has de dar a los ciudadanos.
+[134c] Alcibíades: Pues, ¿cómo no?
+[134c] Sócrates: Pero, ¿podría dar alguien lo que no tiene?
+[134c] Alcibíades: Y, ¿cómo?
+[134c] Sócrates: Luego, primero, has de adquirir tú la virtud; y también cualquier otro que se apreste a mandar y a cuidarse solícitamente no tan sólo de sí y de lo suyo en privado, sino de la Ciudad y de lo de la Ciudad.
+[134c] Alcibíades: Dices verdad.
+[134c] Sócrates: Luego tampoco te está permitido proporcionarte, ni en favor tuyo ni en el de la Ciudad, el poder de hacer lo que quieras, sino la justicia y la sapiencia.
+[134c] Alcibíades: Evidentemente.
+[134d] Sócrates: Porque obrando justiciera y sapientemente, tanto tú como la Ciudad obraréis de manera agradable a los dioses.
+[134d] Alcibíades: Es de creer.
+[134d] Sócrates: Y, como anteriormente decíamos, obraréis con la mirada puesta en lo divino y esplendente.
+[134d] Alcibíades: Evidentemente.
+[134d] Sócrates: Mirándolo fijamente, os veréis y conoceréis a vosotros mismos y lo para vosotros bueno.
+[134d] Sócrates: ¿Así que obraréis correctamente y bien?
+[134d] Alcibíades: Sí.
+[134d] Sócrates: Pero, obrando vosotros así, yo me decido a garantizaros el que seréis bienaventurados.
+[134d] Alcibíades: Eres garante seguro.
+[134d] Sócrates: Pero, al obrar injustamente por mirar hacia lo ateo y tenebroso, haréis, como es verosímil, obras parecidas a ello, desconociéndoos a vosotros mismos.
+[134d] Alcibíades: Tal parece.
+[134d] Sócrates: Porque. Alcibíades querido, a quien —particular o Ciudad— le esté permitido hacer lo que quiera, mas no tenga entendimiento, ¿qué es verosímil le pase? Como a enfermo, con licencia de hacer lo que quiera, sin tener entendimiento, ¿qué le pasará, —cual a tirano que en nada se reprime? ¿No es lo más verosímil el que arruine su cuerpo?
+[135a] Alcibíades: Dices verdad.
+[135a] Sócrates: Pero, ¿qué, en una nave?; si cualquiera pudiere hacer lo que quisiera, sin tener la inteligencia y virtud del piloto, ¿ves lo que le sucedería, —a él y a los pasajeros?
+[135a] Alcibíades: Yo, sí; perecerían todos.
+[135a] Sócrates: Pues bien: parecidamente, en Ciudad y en toda clase de autoridad y poder, desprovistos de virtud, ¿no se seguirá el obrar mal?
+[135b] Alcibíades: Necesariamente.
+[135b] Sócrates: Luego, óptimo de Alcibíades, no hay que procurarse —ni para sí mi para la Ciudad, si intentáis ser bienaventurados— el poder tiránico, sino la virtud.
+[135b] Alcibíades: Dices verdad.
+[135b] Sócrates: Antes, pues, de poseer la virtud, ser mandado por el más excelente es mejor que mandar, —y lo es para varón y no sólo para niño.
+[135b] Alcibíades: Evidentemente.
+[135b] Sócrates: Y lo mejor, ¿no es también lo más bello?
+[135b] Alcibíades: Sí.
+[135b] Sócrates: Pero lo más bello, ¿es lo más conveniente?
+[135b] Alcibíades: Pero, ¿cómo no?
+[135b] Sócrates: Luego al malo le conviene servir, pues le es mejor.
+[135b] Alcibíades: Sí.
+[135b] Sócrates: Así que la maldad se lleva bien con la esclavitud.
+[135b] Alcibíades: Evidentemente.
+[135b] Sócrates: Mas la virtud, con la libertad.
+[135b] Alcibíades: —Sí.
+[135b] Sócrates: ¿Habrá, pues, compañero, que huir de lo que se lleva bien con la esclavitud?
+[135b] Alcibíades: Eso sobre todo, Sócrates.
+[135b] Sócrates: Notas ahora, pues, ¿cuál es tu estado?; ¿te llevas bien con el de libre o no?
+[135b] Alcibíades: Creo que lo noto bien notado.
+[135b] Sócrates: ¿Sabes, pues, cómo huir de tu estado presente?, —no le demos nombre aplicable a varón bello.
+[135b] Alcibíades: Yo, sí.
+[135d] Sócrates: — ¿Cómo?
+[135d] Alcibíades: “Si lo quieres tú”, Sócrates.
+[135d] Sócrates: No hablas bellamente, Alcibíades.
+[135d] Alcibíades: Pero, ¿cómo he de hablar?
+[135d] Sócrates: “Si dios lo quiere”.
+[135d] Alcibíades: Pues lo digo. Y además de esto digo que correremos el riesgo de cambiar de papeles, Sócrates, el tuyo para mí, el mío para ti, porque, a partir del día de hoy no habrá manera de que deje de vigilante, y tú, de ser vigilado por mí.
+[135d] Sócrates: ¡Qué generoso! Así que mi amor en nada se diferenciará del de la cigüeña, si habiendo hecho él en ti un nido para amor alado, éste, a su turno, se cuidará de aquél.
+[135d] Alcibíades: Pues así realmente es; y desde ahora comenzaré a preocuparme de la justicia.
+[135e] Sócrates: Querría que lo llevases hasta su término; mas tengo mis temores, —no porque desconfíe de tu natural, sino porque, viendo el poderío de la Ciudad, temo nos domine a mí y a ti.
+
+## Notes
+
+[1] Pasaje adaptado. El facsímil está truncado en este punto y el texto se interrumpe a mitad de palabra; lo aquí suplido es del editor, a partir del original griego, y no procede de la traducción de J. D. García Bacca.
