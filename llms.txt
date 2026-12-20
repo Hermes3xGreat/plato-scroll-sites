@@ -1,0 +1,1175 @@
+# Plato Scroll — An Ancient Library
+
+> A free library of 546 public-domain classical texts (128 authors), from Homer to the Renaissance Platonists, in English with Greek, Latin and Spanish editions. Every edition is available as plain UTF-8 text.
+
+How the site is organised:
+
+- `https://plato-scroll.com/text/KEY.txt` — full plain text of one edition (loci in [brackets], notes at the end)
+- `https://plato-scroll.com/s/KEY/` — the page of a work: description, cast, the opening, editions, citation data
+- `https://plato-scroll.com/plato-scroll#/read/KEY` — the interactive reader (needs JavaScript; same KEY)
+- `https://plato-scroll.com/text/index.json` — catalogue of every edition with keys, languages and translators
+- `https://plato-scroll.com/texts.html` — human catalogue; `https://plato-scroll.com/authors/NAME.html` — author pages; `https://plato-scroll.com/encyclopedia/` — the Encyclopedia (645 entries)
+- Edition keys: the base key is the main English translation; suffixes such as -b, -c (other translations or originals), -e (Greek), -h (Spanish) are companions.
+
+Sources and licences: https://plato-scroll.com/attribution.html
+
+## Plato
+
+- [Alcibiades I](https://plato-scroll.com/text/alc1.txt): David Horan — page https://plato-scroll.com/s/alc1/; also [Benjamin Jowett](https://plato-scroll.com/text/alc1-b.txt); [W.R.M. Lamb (Loeb, 1927)](https://plato-scroll.com/text/alc1-c.txt); [Greek text](https://plato-scroll.com/text/alc1-e.txt); [Spanish](https://plato-scroll.com/text/alc1-h.txt); [Floyer Sydenham, ed. Thomas Taylor (1804)](https://plato-scroll.com/text/alc1-g.txt)
+- [Alcibiades II](https://plato-scroll.com/text/alc2.txt): David Horan — page https://plato-scroll.com/s/alc2/; also [Benjamin Jowett](https://plato-scroll.com/text/alc2-b.txt); [W.R.M. Lamb (Loeb, 1927)](https://plato-scroll.com/text/alc2-c.txt); [Greek text](https://plato-scroll.com/text/alc2-e.txt); [Spanish](https://plato-scroll.com/text/alc2-h.txt); [Floyer Sydenham, ed. Thomas Taylor (1804)](https://plato-scroll.com/text/alc2-g.txt)
+- [Apology](https://plato-scroll.com/text/apol.txt): David Horan — page https://plato-scroll.com/s/apol/; also [Benjamin Jowett](https://plato-scroll.com/text/apol-b.txt); [H.N. Fowler (Loeb, 1914)](https://plato-scroll.com/text/apol-c.txt); [Greek text](https://plato-scroll.com/text/apol-e.txt); [Spanish](https://plato-scroll.com/text/apol-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/apol-g.txt)
+- [Charmides](https://plato-scroll.com/text/chrm.txt): David Horan — page https://plato-scroll.com/s/chrm/; also [Benjamin Jowett](https://plato-scroll.com/text/chrm-b.txt); [W.R.M. Lamb (Loeb, 1927)](https://plato-scroll.com/text/chrm-c.txt); [Greek text](https://plato-scroll.com/text/chrm-e.txt); [Spanish](https://plato-scroll.com/text/chrm-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/chrm-g.txt)
+- [Clitophon](https://plato-scroll.com/text/clit.txt): David Horan — page https://plato-scroll.com/s/clit/; also [George Burges](https://plato-scroll.com/text/clit-b.txt); [R.G. Bury (Loeb, 1929)](https://plato-scroll.com/text/clit-c.txt); [Greek text](https://plato-scroll.com/text/clit-e.txt); [Spanish](https://plato-scroll.com/text/clit-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/clit-g.txt)
+- [Cratylus](https://plato-scroll.com/text/crat.txt): David Horan — page https://plato-scroll.com/s/crat/; also [Benjamin Jowett](https://plato-scroll.com/text/crat-b.txt); [H.N. Fowler (Loeb, 1926)](https://plato-scroll.com/text/crat-c.txt); [Greek text](https://plato-scroll.com/text/crat-e.txt); [Spanish](https://plato-scroll.com/text/crat-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/crat-g.txt)
+- [Critias](https://plato-scroll.com/text/crit.txt): David Horan — page https://plato-scroll.com/s/crit/; also [Benjamin Jowett](https://plato-scroll.com/text/crit-b.txt); [R.G. Bury (Loeb, 1929)](https://plato-scroll.com/text/crit-c.txt); [Greek text](https://plato-scroll.com/text/crit-e.txt); [Spanish](https://plato-scroll.com/text/crit-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/crit-g.txt)
+- [Crito](https://plato-scroll.com/text/crito.txt): David Horan — page https://plato-scroll.com/s/crito/; also [Benjamin Jowett](https://plato-scroll.com/text/crito-b.txt); [H.N. Fowler (Loeb, 1914)](https://plato-scroll.com/text/crito-c.txt); [Greek text](https://plato-scroll.com/text/crito-e.txt); [Spanish](https://plato-scroll.com/text/crito-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/crito-g.txt)
+- [Epistles](https://plato-scroll.com/text/epist.txt): David Horan — page https://plato-scroll.com/s/epist/; also [R. G. Bury](https://plato-scroll.com/text/epist-b.txt); [R.G. Bury (Loeb, 1929)](https://plato-scroll.com/text/epist-c.txt); [Greek text](https://plato-scroll.com/text/epist-e.txt); [Spanish](https://plato-scroll.com/text/epist-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/epist-g.txt)
+- [Epinomis](https://plato-scroll.com/text/epin.txt): David Horan — page https://plato-scroll.com/s/epin/; also [W.R.M. Lamb](https://plato-scroll.com/text/epin-b.txt); [W.R.M. Lamb (Loeb, 1927)](https://plato-scroll.com/text/epin-c.txt); [Greek text](https://plato-scroll.com/text/epin-e.txt); [Spanish](https://plato-scroll.com/text/epin-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/epin-g.txt)
+- [Euthydemus](https://plato-scroll.com/text/euthy.txt): David Horan — page https://plato-scroll.com/s/euthy/; also [Benjamin Jowett](https://plato-scroll.com/text/euthy-b.txt); [W.R.M. Lamb (Loeb, 1924)](https://plato-scroll.com/text/euthy-c.txt); [Greek text](https://plato-scroll.com/text/euthy-e.txt); [Spanish](https://plato-scroll.com/text/euthy-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/euthy-g.txt)
+- [Euthyphro](https://plato-scroll.com/text/euth.txt): David Horan — page https://plato-scroll.com/s/euth/; also [Benjamin Jowett](https://plato-scroll.com/text/euth-b.txt); [H.N. Fowler (Loeb, 1914)](https://plato-scroll.com/text/euth-c.txt); [Greek text](https://plato-scroll.com/text/euth-e.txt); [Spanish](https://plato-scroll.com/text/euth-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/euth-g.txt)
+- [Gorgias](https://plato-scroll.com/text/gorg.txt): David Horan — page https://plato-scroll.com/s/gorg/; also [Benjamin Jowett](https://plato-scroll.com/text/gorg-b.txt); [W.R.M. Lamb (Loeb, 1925)](https://plato-scroll.com/text/gorg-c.txt); [Greek text](https://plato-scroll.com/text/gorg-e.txt); [Spanish](https://plato-scroll.com/text/gorg-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/gorg-g.txt)
+- [Hippias Major](https://plato-scroll.com/text/hippmaj.txt): David Horan — page https://plato-scroll.com/s/hippmaj/; also [Benjamin Jowett](https://plato-scroll.com/text/hippmaj-b.txt); [H.N. Fowler (Loeb, 1926)](https://plato-scroll.com/text/hippmaj-c.txt); [Greek text](https://plato-scroll.com/text/hippmaj-e.txt); [Spanish](https://plato-scroll.com/text/hippmaj-h.txt); [Floyer Sydenham, ed. Thomas Taylor (1804)](https://plato-scroll.com/text/hippmaj-g.txt)
+- [Hippias Minor](https://plato-scroll.com/text/hippmin.txt): David Horan — page https://plato-scroll.com/s/hippmin/; also [Benjamin Jowett](https://plato-scroll.com/text/hippmin-b.txt); [H.N. Fowler (Loeb, 1926)](https://plato-scroll.com/text/hippmin-c.txt); [Greek text](https://plato-scroll.com/text/hippmin-e.txt); [Spanish](https://plato-scroll.com/text/hippmin-h.txt); [Floyer Sydenham, ed. Thomas Taylor (1804)](https://plato-scroll.com/text/hippmin-g.txt)
+- [Ion](https://plato-scroll.com/text/ion.txt): David Horan — page https://plato-scroll.com/s/ion/; also [Benjamin Jowett](https://plato-scroll.com/text/ion-b.txt); [W.R.M. Lamb (Loeb, 1925)](https://plato-scroll.com/text/ion-c.txt); [Greek text](https://plato-scroll.com/text/ion-e.txt); [Spanish](https://plato-scroll.com/text/ion-h.txt); [Floyer Sydenham, ed. Thomas Taylor (1804)](https://plato-scroll.com/text/ion-g.txt)
+- [Laches](https://plato-scroll.com/text/lach.txt): David Horan — page https://plato-scroll.com/s/lach/; also [Benjamin Jowett](https://plato-scroll.com/text/lach-b.txt); [W.R.M. Lamb (Loeb, 1924)](https://plato-scroll.com/text/lach-c.txt); [Greek text](https://plato-scroll.com/text/lach-e.txt); [Spanish](https://plato-scroll.com/text/lach-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/lach-g.txt)
+- [Laws](https://plato-scroll.com/text/laws.txt): David Horan — page https://plato-scroll.com/s/laws/; also [Benjamin Jowett](https://plato-scroll.com/text/laws-b.txt); [R.G. Bury (Loeb, 1926)](https://plato-scroll.com/text/laws-c.txt); [Greek text](https://plato-scroll.com/text/laws-e.txt); [Spanish](https://plato-scroll.com/text/laws-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/laws-g.txt)
+- [Lysis](https://plato-scroll.com/text/lysis.txt): David Horan — page https://plato-scroll.com/s/lysis/; also [Benjamin Jowett](https://plato-scroll.com/text/lysis-b.txt); [W.R.M. Lamb (Loeb, 1925)](https://plato-scroll.com/text/lysis-c.txt); [Greek text](https://plato-scroll.com/text/lysis-e.txt); [Spanish](https://plato-scroll.com/text/lysis-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/lysis-g.txt)
+- [Menexenus](https://plato-scroll.com/text/menex.txt): David Horan — page https://plato-scroll.com/s/menex/; also [Benjamin Jowett](https://plato-scroll.com/text/menex-b.txt); [R.G. Bury (Loeb, 1929)](https://plato-scroll.com/text/menex-c.txt); [Greek text](https://plato-scroll.com/text/menex-e.txt); [Spanish](https://plato-scroll.com/text/menex-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/menex-g.txt)
+- [Meno](https://plato-scroll.com/text/meno.txt): David Horan — page https://plato-scroll.com/s/meno/; also [Benjamin Jowett](https://plato-scroll.com/text/meno-b.txt); [W.R.M. Lamb (Loeb, 1924)](https://plato-scroll.com/text/meno-c.txt); [Greek text](https://plato-scroll.com/text/meno-e.txt); [Spanish](https://plato-scroll.com/text/meno-h.txt); [Floyer Sydenham, ed. Thomas Taylor (1804)](https://plato-scroll.com/text/meno-g.txt)
+- [Minos¹](https://plato-scroll.com/text/minos.txt): David Horan — page https://plato-scroll.com/s/minos/; also [W.R.M. Lamb](https://plato-scroll.com/text/minos-b.txt); [W.R.M. Lamb (Loeb, 1927)](https://plato-scroll.com/text/minos-c.txt); [Greek text](https://plato-scroll.com/text/minos-e.txt); [Spanish](https://plato-scroll.com/text/minos-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/minos-g.txt)
+- [Parmenides](https://plato-scroll.com/text/parm.txt): David Horan — page https://plato-scroll.com/s/parm/; also [Benjamin Jowett](https://plato-scroll.com/text/parm-b.txt); [H.N. Fowler (Loeb, 1926)](https://plato-scroll.com/text/parm-c.txt); [Greek text](https://plato-scroll.com/text/parm-e.txt); [Spanish](https://plato-scroll.com/text/parm-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/parm-g.txt)
+- [Phaedo](https://plato-scroll.com/text/phae.txt): David Horan — page https://plato-scroll.com/s/phae/; also [Benjamin Jowett](https://plato-scroll.com/text/phae-b.txt); [H.N. Fowler (Loeb, 1914)](https://plato-scroll.com/text/phae-c.txt); [Greek text](https://plato-scroll.com/text/phae-e.txt); [Spanish](https://plato-scroll.com/text/phae-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/phae-g.txt)
+- [Phaedrus](https://plato-scroll.com/text/phdr.txt): David Horan — page https://plato-scroll.com/s/phdr/; also [Benjamin Jowett](https://plato-scroll.com/text/phdr-b.txt); [H.N. Fowler (Loeb, 1914)](https://plato-scroll.com/text/phdr-c.txt); [Greek text](https://plato-scroll.com/text/phdr-e.txt); [Spanish](https://plato-scroll.com/text/phdr-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/phdr-g.txt)
+- [Philebus](https://plato-scroll.com/text/phil.txt): David Horan — page https://plato-scroll.com/s/phil/; also [Benjamin Jowett](https://plato-scroll.com/text/phil-b.txt); [H.N. Fowler (Loeb, 1925)](https://plato-scroll.com/text/phil-c.txt); [Greek text](https://plato-scroll.com/text/phil-e.txt); [Spanish](https://plato-scroll.com/text/phil-h.txt); [Floyer Sydenham, ed. Thomas Taylor (1804)](https://plato-scroll.com/text/phil-g.txt)
+- [Protagoras](https://plato-scroll.com/text/prot.txt): David Horan — page https://plato-scroll.com/s/prot/; also [Benjamin Jowett](https://plato-scroll.com/text/prot-b.txt); [W.R.M. Lamb (Loeb, 1924)](https://plato-scroll.com/text/prot-c.txt); [Greek text](https://plato-scroll.com/text/prot-e.txt); [Spanish](https://plato-scroll.com/text/prot-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/prot-g.txt)
+- [Republic](https://plato-scroll.com/text/rep.txt): David Horan — page https://plato-scroll.com/s/rep/; also [Benjamin Jowett](https://plato-scroll.com/text/rep-b.txt); [P. Shorey (Loeb, 1930/1935)](https://plato-scroll.com/text/rep-c.txt); [Greek text](https://plato-scroll.com/text/rep-e.txt); [Spanish](https://plato-scroll.com/text/rep-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/rep-g.txt)
+- [Sophist](https://plato-scroll.com/text/soph.txt): David Horan — page https://plato-scroll.com/s/soph/; also [Benjamin Jowett](https://plato-scroll.com/text/soph-b.txt); [H.N. Fowler (Loeb, 1921)](https://plato-scroll.com/text/soph-c.txt); [Greek text](https://plato-scroll.com/text/soph-e.txt); [Spanish](https://plato-scroll.com/text/soph-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/soph-g.txt)
+- [Statesman](https://plato-scroll.com/text/stm.txt): David Horan — page https://plato-scroll.com/s/stm/; also [Benjamin Jowett](https://plato-scroll.com/text/stm-b.txt); [H.N. Fowler (Loeb, 1925)](https://plato-scroll.com/text/stm-c.txt); [Greek text](https://plato-scroll.com/text/stm-e.txt); [Spanish](https://plato-scroll.com/text/stm-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/stm-g.txt)
+- [Symposium](https://plato-scroll.com/text/symp.txt): David Horan — page https://plato-scroll.com/s/symp/; also [Benjamin Jowett](https://plato-scroll.com/text/symp-b.txt); [W.R.M. Lamb (Loeb, 1925)](https://plato-scroll.com/text/symp-c.txt); [Greek text](https://plato-scroll.com/text/symp-e.txt); [Spanish](https://plato-scroll.com/text/symp-h.txt); [Floyer Sydenham, ed. Thomas Taylor (1804)](https://plato-scroll.com/text/symp-g.txt)
+- [Theaetetus](https://plato-scroll.com/text/tht.txt): David Horan — page https://plato-scroll.com/s/tht/; also [Benjamin Jowett](https://plato-scroll.com/text/tht-b.txt); [H.N. Fowler (Loeb, 1921)](https://plato-scroll.com/text/tht-c.txt); [Greek text](https://plato-scroll.com/text/tht-e.txt); [Spanish](https://plato-scroll.com/text/tht-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/tht-g.txt)
+- [Timaeus](https://plato-scroll.com/text/tim.txt): David Horan — page https://plato-scroll.com/s/tim/; also [Benjamin Jowett](https://plato-scroll.com/text/tim-b.txt); [R.G. Bury (Loeb, 1929)](https://plato-scroll.com/text/tim-c.txt); [Greek text](https://plato-scroll.com/text/tim-e.txt); [Spanish](https://plato-scroll.com/text/tim-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/tim-g.txt)
+- [Hipparchus](https://plato-scroll.com/text/hipparch.txt): W.R.M. Lamb — page https://plato-scroll.com/s/hipparch/; also [Greek text](https://plato-scroll.com/text/hipparch-e.txt); [Spanish](https://plato-scroll.com/text/hipparch-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/hipparch-g.txt)
+- [The Rival Lovers](https://plato-scroll.com/text/rivals.txt): W.R.M. Lamb — page https://plato-scroll.com/s/rivals/; also [Greek text](https://plato-scroll.com/text/rivals-e.txt); [Spanish](https://plato-scroll.com/text/rivals-h.txt); [Floyer Sydenham, ed. Thomas Taylor (1804)](https://plato-scroll.com/text/rivals-g.txt)
+- [Theages](https://plato-scroll.com/text/theages.txt): W.R.M. Lamb — page https://plato-scroll.com/s/theages/; also [Greek text](https://plato-scroll.com/text/theages-e.txt); [Spanish](https://plato-scroll.com/text/theages-h.txt); [Thomas Taylor (1804)](https://plato-scroll.com/text/theages-g.txt)
+- [Sisyphus](https://plato-scroll.com/text/sisyph.txt): George Burges — page https://plato-scroll.com/s/sisyph/; also [Spanish](https://plato-scroll.com/text/sisyph-h.txt)
+- [Axiochus](https://plato-scroll.com/text/axioch.txt): George Burges — page https://plato-scroll.com/s/axioch/; also [Spanish](https://plato-scroll.com/text/axioch-h.txt)
+- [Demodocus](https://plato-scroll.com/text/demod.txt): George Burges — page https://plato-scroll.com/s/demod/; also [Spanish](https://plato-scroll.com/text/demod-h.txt)
+- [Eryxias](https://plato-scroll.com/text/eryx.txt): Benjamin Jowett — page https://plato-scroll.com/s/eryx/; also [Spanish](https://plato-scroll.com/text/eryx-h.txt)
+- [On Justice](https://plato-scroll.com/text/onjust.txt): George Burges — page https://plato-scroll.com/s/onjust/; also [Spanish](https://plato-scroll.com/text/onjust-h.txt)
+- [On Virtue](https://plato-scroll.com/text/onvirt.txt): George Burges — page https://plato-scroll.com/s/onvirt/; also [Spanish](https://plato-scroll.com/text/virtue-h.txt)
+- [Definitions](https://plato-scroll.com/text/defns.txt): George Burges — page https://plato-scroll.com/s/defns/; also [Spanish](https://plato-scroll.com/text/definition-h.txt); [Greek text](https://plato-scroll.com/text/defns-e.txt)
+
+## Hippocrates
+
+- [Hippocratic Writings, Volume I](https://plato-scroll.com/text/hippocrates-1.txt): Francis Adams (1849) — page https://plato-scroll.com/s/hippocrates-1/; also [Greek text](https://plato-scroll.com/text/hippocrates-1-e.txt)
+- [Hippocratic Writings, Volume II](https://plato-scroll.com/text/hippocrates-2.txt): Francis Adams (1849) — page https://plato-scroll.com/s/hippocrates-2/; also [Greek text](https://plato-scroll.com/text/hippocrates-2-e.txt)
+
+## Lysias
+
+- [Speeches](https://plato-scroll.com/text/lysias-speeches.txt): W. R. M. Lamb (1930) — page https://plato-scroll.com/s/lysias-speeches/; also [Greek text](https://plato-scroll.com/text/lysias-speeches-e.txt)
+
+## Isocrates
+
+- [On the Peace](https://plato-scroll.com/text/isocrates-peace.txt): George Norlin — page https://plato-scroll.com/s/isocrates-peace/; also [Greek text](https://plato-scroll.com/text/isocrates-peace-e.txt)
+- [Orations, Volume I: To Demonicus, To Nicocles, Nicocles, Panegyricus, To Philip, Archidamus](https://plato-scroll.com/text/isocrates-orations-1.txt): George Norlin (1928) — page https://plato-scroll.com/s/isocrates-orations-1/; also [Greek text](https://plato-scroll.com/text/isocrates-orations-1-e.txt)
+- [Orations, Volume II: Areopagiticus, Against the Sophists, Antidosis, Panathenaicus](https://plato-scroll.com/text/isocrates-orations-2.txt): George Norlin (1929) — page https://plato-scroll.com/s/isocrates-orations-2/; also [Greek text](https://plato-scroll.com/text/isocrates-orations-2-e.txt)
+- [Orations, Volume III: Evagoras, Helen, Busiris, Plataicus, Concerning the Team of Horses, Trapeziticus, Against Callimachus, Aegineticus, Against Lochites, Against Euthynus, and the Letters](https://plato-scroll.com/text/isocrates-orations-3.txt): La Rue Van Hook (1945) — page https://plato-scroll.com/s/isocrates-orations-3/; also [Greek text](https://plato-scroll.com/text/isocrates-orations-3-e.txt)
+
+## Demosthenes
+
+- [Public Orations (1–17, 20): Olynthiacs, Philippics and others](https://plato-scroll.com/text/demosthenes-orations-1.txt): J. H. Vince (1930) — page https://plato-scroll.com/s/demosthenes-orations-1/; also [Greek text](https://plato-scroll.com/text/demosthenes-orations-1-e.txt)
+- [On the Crown](https://plato-scroll.com/text/demosthenes-crown.txt): C. A. Vince and J. H. Vince (1926) — page https://plato-scroll.com/s/demosthenes-crown/; also [Greek text](https://plato-scroll.com/text/demosthenes-crown-e.txt)
+- [On the False Embassy](https://plato-scroll.com/text/demosthenes-embassy.txt): C. A. Vince and J. H. Vince (1926) — page https://plato-scroll.com/s/demosthenes-embassy/; also [Greek text](https://plato-scroll.com/text/demosthenes-embassy-e.txt)
+- [Orations 21–26: Against Meidias, Androtion, Aristocrates, Timocrates, Aristogeiton](https://plato-scroll.com/text/demosthenes-orations-2.txt): J. H. Vince (1935) — page https://plato-scroll.com/s/demosthenes-orations-2/; also [Greek text](https://plato-scroll.com/text/demosthenes-orations-2-e.txt)
+- [Private Orations 27–40](https://plato-scroll.com/text/demosthenes-private-1.txt): A. T. Murray (1936) — page https://plato-scroll.com/s/demosthenes-private-1/; also [Greek text](https://plato-scroll.com/text/demosthenes-private-1-e.txt)
+- [Private Orations 41–49](https://plato-scroll.com/text/demosthenes-private-2.txt): A. T. Murray (1939) — page https://plato-scroll.com/s/demosthenes-private-2/; also [Greek text](https://plato-scroll.com/text/demosthenes-private-2-e.txt)
+- [Private Orations 50–59](https://plato-scroll.com/text/demosthenes-private-3.txt): A. T. Murray (1939) — page https://plato-scroll.com/s/demosthenes-private-3/; also [Greek text](https://plato-scroll.com/text/demosthenes-private-3-e.txt)
+- [Funeral Speech, Erotic Essay, Exordia and Letters (60–63)](https://plato-scroll.com/text/demosthenes-minor.txt): N. W. and N. J. DeWitt (1949) — page https://plato-scroll.com/s/demosthenes-minor/; also [Greek text](https://plato-scroll.com/text/demosthenes-minor-e.txt)
+
+## Aeschines
+
+- [Speeches](https://plato-scroll.com/text/aeschines-speeches.txt): Charles Darwin Adams (1919) — page https://plato-scroll.com/s/aeschines-speeches/; also [Greek text](https://plato-scroll.com/text/aeschines-speeches-e.txt)
+
+## Aristotle
+
+- [Categories](https://plato-scroll.com/text/categories.txt): E. M. Edghill — page https://plato-scroll.com/s/categories/; also [Greek text](https://plato-scroll.com/text/categories-b.txt)
+- [On Interpretation](https://plato-scroll.com/text/on-interpretation.txt): E. M. Edghill — page https://plato-scroll.com/s/on-interpretation/; also [Greek text](https://plato-scroll.com/text/on-interpretation-b.txt)
+- [Prior Analytics](https://plato-scroll.com/text/prior-analytics.txt): A. J. Jenkinson — page https://plato-scroll.com/s/prior-analytics/; also [Greek text](https://plato-scroll.com/text/prior-analytics-b.txt)
+- [Posterior Analytics](https://plato-scroll.com/text/posterior-analytics.txt): G. R. G. Mure — page https://plato-scroll.com/s/posterior-analytics/; also [Greek text](https://plato-scroll.com/text/posterior-analytics-b.txt)
+- [Topics](https://plato-scroll.com/text/topics.txt): W. A. Pickard-Cambridge — page https://plato-scroll.com/s/topics/; also [Greek text](https://plato-scroll.com/text/topics-b.txt)
+- [On Sophistical Refutations](https://plato-scroll.com/text/on-sophistical-refutations.txt): W. A. Pickard-Cambridge — page https://plato-scroll.com/s/on-sophistical-refutations/; also [Greek text](https://plato-scroll.com/text/on-sophistical-refutations-b.txt)
+- [Physics](https://plato-scroll.com/text/physics.txt): R. P. Hardie and R. K. Gaye — page https://plato-scroll.com/s/physics/; also [Greek text](https://plato-scroll.com/text/physics-b.txt)
+- [On the Heavens](https://plato-scroll.com/text/on-the-heavens.txt): J. L. Stocks — page https://plato-scroll.com/s/on-the-heavens/; also [Greek text](https://plato-scroll.com/text/on-the-heavens-b.txt)
+- [On Generation and Corruption](https://plato-scroll.com/text/on-generation-and-corruption.txt): H. H. Joachim — page https://plato-scroll.com/s/on-generation-and-corruption/; also [Greek text](https://plato-scroll.com/text/on-generation-and-corruption-b.txt)
+- [Meteorology](https://plato-scroll.com/text/meteorology.txt): E. W. Webster — page https://plato-scroll.com/s/meteorology/; also [Greek text](https://plato-scroll.com/text/meteorology-b.txt)
+- [On the Soul](https://plato-scroll.com/text/on-the-soul.txt): J. A. Smith — page https://plato-scroll.com/s/on-the-soul/; also [Greek text](https://plato-scroll.com/text/on-the-soul-b.txt)
+- [On Sense and the Sensible](https://plato-scroll.com/text/on-sense-and-the-sensible.txt): J. I. Beare — page https://plato-scroll.com/s/on-sense-and-the-sensible/; also [Greek text](https://plato-scroll.com/text/on-sense-and-the-sensible-b.txt)
+- [On Memory and Reminiscence](https://plato-scroll.com/text/on-memory-and-reminiscence.txt): J. I. Beare — page https://plato-scroll.com/s/on-memory-and-reminiscence/; also [Greek text](https://plato-scroll.com/text/on-memory-and-reminiscence-b.txt)
+- [On Sleep and Sleeplessness](https://plato-scroll.com/text/on-sleep-and-sleeplessness.txt): J. I. Beare — page https://plato-scroll.com/s/on-sleep-and-sleeplessness/; also [Greek text](https://plato-scroll.com/text/on-sleep-and-sleeplessness-b.txt)
+- [On Dreams](https://plato-scroll.com/text/on-dreams.txt): J. I. Beare — page https://plato-scroll.com/s/on-dreams/; also [Greek text](https://plato-scroll.com/text/on-dreams-b.txt)
+- [On Prophesying by Dreams](https://plato-scroll.com/text/on-prophesying-by-dreams.txt): J. I. Beare — page https://plato-scroll.com/s/on-prophesying-by-dreams/; also [Greek text](https://plato-scroll.com/text/on-prophesying-by-dreams-b.txt)
+- [On Longevity and Shortness of Life](https://plato-scroll.com/text/on-longevity-and-shortness-of-life.txt): G. R. T. Ross — page https://plato-scroll.com/s/on-longevity-and-shortness-of-life/; also [Greek text](https://plato-scroll.com/text/on-longevity-and-shortness-of-life-b.txt)
+- [On Youth and Old Age, On Life and Death, On Breathing](https://plato-scroll.com/text/on-youth-and-old-age-on-life-and-death-on-breathing.txt): G. R. T. Ross — page https://plato-scroll.com/s/on-youth-and-old-age-on-life-and-death-on-breathing/; also [Greek text](https://plato-scroll.com/text/on-youth-and-old-age-on-life-and-death-on-breathing-b.txt)
+- [The History of Animals](https://plato-scroll.com/text/the-history-of-animals.txt): D'Arcy Wentworth Thompson — page https://plato-scroll.com/s/the-history-of-animals/; also [Greek text](https://plato-scroll.com/text/the-history-of-animals-b.txt)
+- [On the Parts of Animals](https://plato-scroll.com/text/on-the-parts-of-animals.txt): William Ogle — page https://plato-scroll.com/s/on-the-parts-of-animals/; also [Greek text](https://plato-scroll.com/text/on-the-parts-of-animals-b.txt)
+- [On the Gait of Animals](https://plato-scroll.com/text/on-the-gait-of-animals.txt): A. S. L. Farquharson — page https://plato-scroll.com/s/on-the-gait-of-animals/; also [Greek text](https://plato-scroll.com/text/on-the-gait-of-animals-b.txt)
+- [Metaphysics](https://plato-scroll.com/text/metaphysics.txt): W. D. Ross — page https://plato-scroll.com/s/metaphysics/; also [Greek text](https://plato-scroll.com/text/metaphysics-b.txt)
+- [Nicomachean Ethics](https://plato-scroll.com/text/nicomachean-ethics.txt): W. D. Ross — page https://plato-scroll.com/s/nicomachean-ethics/; also [Greek text](https://plato-scroll.com/text/nicomachean-ethics-b.txt)
+- [Politics](https://plato-scroll.com/text/politics.txt): Benjamin Jowett — page https://plato-scroll.com/s/politics/; also [Greek text](https://plato-scroll.com/text/politics-b.txt)
+- [Rhetoric](https://plato-scroll.com/text/rhetoric.txt): W. Rhys Roberts — page https://plato-scroll.com/s/rhetoric/; also [Greek text](https://plato-scroll.com/text/rhetoric-b.txt)
+- [Poetics](https://plato-scroll.com/text/poetics.txt): S. H. Butcher — page https://plato-scroll.com/s/poetics/; also [Greek text](https://plato-scroll.com/text/poetics-b.txt)
+- [The Athenian Constitution](https://plato-scroll.com/text/athenian-constitution.txt): Frederic G. Kenyon (1920) — page https://plato-scroll.com/s/athenian-constitution/; also [Greek text](https://plato-scroll.com/text/athenian-constitution-e.txt)
+- [On Melissus, Xenophanes, and Gorgias](https://plato-scroll.com/text/aristotle-mxg.txt): T. Loveday and E. S. Forster (1913) — machine-read, not proofread — page https://plato-scroll.com/s/aristotle-mxg/
+
+## Thomas Taylor
+
+- [The Eleusinian and Bacchic Mysteries](https://plato-scroll.com/text/ebm.txt): Thomas Taylor · Ed. A. Wilder (1891) — page https://plato-scroll.com/s/ebm/
+- [Introduction to the Philosophy and Writings of Plato](https://plato-scroll.com/text/taylor-plato-intro.txt): Thomas Taylor (1804) — page https://plato-scroll.com/s/taylor-plato-intro/
+- [Explanation of Certain Platonic Terms](https://plato-scroll.com/text/taylor-platonic-terms.txt): Thomas Taylor (1804) — page https://plato-scroll.com/s/taylor-platonic-terms/
+- [Introductions to the Dialogues of Plato (Volumes I–II)](https://plato-scroll.com/text/taylor-plato-introductions-1.txt): Thomas Taylor (1804) — page https://plato-scroll.com/s/taylor-plato-introductions-1/
+- [Introductions to the Dialogues of Plato (Volumes III–V)](https://plato-scroll.com/text/taylor-plato-introductions-2.txt): Thomas Taylor (1804) — page https://plato-scroll.com/s/taylor-plato-introductions-2/
+- [Additional Notes on the Dialogues of Plato (Volumes I–II)](https://plato-scroll.com/text/taylor-plato-notes-1.txt): Thomas Taylor (1804) — page https://plato-scroll.com/s/taylor-plato-notes-1/
+- [Additional Notes on the Dialogues of Plato (Volumes III–V)](https://plato-scroll.com/text/taylor-plato-notes-2.txt): Thomas Taylor (1804) — page https://plato-scroll.com/s/taylor-plato-notes-2/
+
+## Iamblichus
+
+- [Theoretic Arithmetic](https://plato-scroll.com/text/theoarith.txt): Thomas Taylor (1816) — page https://plato-scroll.com/s/theoarith/
+- [Life of Pythagoras](https://plato-scroll.com/text/iamb-lifepyth.txt): Thomas Taylor — page https://plato-scroll.com/s/iamb-lifepyth/; also [Greek text](https://plato-scroll.com/text/iamb-lifepyth-e.txt)
+- [Protrepticus (Exhortation to Philosophy)](https://plato-scroll.com/text/iamb-protrepticus.txt): Thomas Taylor — page https://plato-scroll.com/s/iamb-protrepticus/; also [Greek text](https://plato-scroll.com/text/iamb-protrepticus-e.txt)
+- [On the Mysteries (De Mysteriis)](https://plato-scroll.com/text/iamb-mysteries.txt): Thomas Taylor — page https://plato-scroll.com/s/iamb-mysteries/; also [Greek text](https://plato-scroll.com/text/iamb-mysteries-e.txt)
+- [On Nicomachus’ Introduction to Arithmetic](https://plato-scroll.com/text/iamb-nicomachus.txt): Claude AI — page https://plato-scroll.com/s/iamb-nicomachus/; also [Greek text](https://plato-scroll.com/text/iamb-nicomachus-e.txt)
+- [On the General Science of Mathematics](https://plato-scroll.com/text/iamb-dcms.txt): Claude AI — page https://plato-scroll.com/s/iamb-dcms/; also [Greek text](https://plato-scroll.com/text/iamb-dcms-e.txt)
+- [Fragments & The Golden Verses](https://plato-scroll.com/text/iamb-fragments.txt): Thomas Taylor — page https://plato-scroll.com/s/iamb-fragments/
+
+## Numenius
+
+- [The Extant Fragments](https://plato-scroll.com/text/numenius-fragments.txt): Kenneth Sylvan Guthrie (1917) — page https://plato-scroll.com/s/numenius-fragments/
+
+## Olympiodorus
+
+- [Commentary on the First Alcibiades](https://plato-scroll.com/text/olymp-alc1.txt): Michael Griffin — page https://plato-scroll.com/s/olymp-alc1/
+- [Life of Plato](https://plato-scroll.com/text/olymp-life-plato.txt): Michael Griffin — page https://plato-scroll.com/s/olymp-life-plato/; also [Thomas Taylor (1804)](https://plato-scroll.com/text/olymp-life-plato-g.txt)
+
+## Damascius
+
+- [Problems & Solutions Concerning the First Principles](https://plato-scroll.com/text/dam-principles.txt): Claude AI, from the Kopp edition of 1826 — page https://plato-scroll.com/s/dam-principles/
+
+## Simplicius
+
+- [Commentary on the Enchiridion of Epictetus](https://plato-scroll.com/text/simplicius-enchiridion.txt): George Stanhope (1694) — page https://plato-scroll.com/s/simplicius-enchiridion/
+
+## Aesop
+
+- [Fables](https://plato-scroll.com/text/aesop-fables.txt): V. S. Vernon Jones (1912) — page https://plato-scroll.com/s/aesop-fables/
+
+## Callimachus
+
+- [Hymns and Epigrams](https://plato-scroll.com/text/callimachus-hymns.txt): J. Banks (1856) — page https://plato-scroll.com/s/callimachus-hymns/; also [Greek text](https://plato-scroll.com/text/callimachus-hymns-e.txt)
+
+## Theocritus
+
+- [Idylls and Epigrams](https://plato-scroll.com/text/theocritus-idylls.txt): Andrew Lang (1880) — page https://plato-scroll.com/s/theocritus-idylls/; also [Greek text](https://plato-scroll.com/text/theocritus-idylls-e.txt)
+
+## Apollonius Rhodius
+
+- [The Argonautica](https://plato-scroll.com/text/apollonius-argonautica.txt): R. C. Seaton (1912) — page https://plato-scroll.com/s/apollonius-argonautica/; also [Greek text](https://plato-scroll.com/text/apollonius-argonautica-e.txt)
+
+## Aratus
+
+- [Phaenomena](https://plato-scroll.com/text/aratus-phaenomena.txt): Claude AI — page https://plato-scroll.com/s/aratus-phaenomena/; also [Greek text](https://plato-scroll.com/text/aratus-phaenomena-e.txt)
+
+## Catullus
+
+- [Poems](https://plato-scroll.com/text/catullus-poems.txt): Leonard C. Smithers (1894) — page https://plato-scroll.com/s/catullus-poems/; also [Latin text](https://plato-scroll.com/text/catullus-poems-b.txt)
+
+## Horace
+
+- [Odes and Secular Hymn](https://plato-scroll.com/text/horace-odes.txt): John Conington (1863) — page https://plato-scroll.com/s/horace-odes/; also [Latin text](https://plato-scroll.com/text/horace-odes-b.txt)
+- [Satires](https://plato-scroll.com/text/horace-satires.txt): Christopher Smart, rev. T. A. Buckley (1863) — page https://plato-scroll.com/s/horace-satires/; also [Latin text](https://plato-scroll.com/text/horace-satires-b.txt)
+- [The Art of Poetry](https://plato-scroll.com/text/horace-ars-poetica.txt): Christopher Smart, rev. T. A. Buckley (1863) — page https://plato-scroll.com/s/horace-ars-poetica/; also [Latin text](https://plato-scroll.com/text/horace-ars-poetica-b.txt)
+- [Epodes and Secular Hymn](https://plato-scroll.com/text/horace-epodes.txt): Christopher Smart, rev. T. A. Buckley (1863) — page https://plato-scroll.com/s/horace-epodes/; also [Latin text](https://plato-scroll.com/text/horace-epodes-b.txt)
+- [Epistles](https://plato-scroll.com/text/horace-epistles.txt): Christopher Smart, rev. T. A. Buckley (1863) — page https://plato-scroll.com/s/horace-epistles/; also [Latin text](https://plato-scroll.com/text/horace-epistles-b.txt)
+
+## Nonnus
+
+- [Dionysiaca](https://plato-scroll.com/text/nonnus-dionysiaca.txt): Claude AI — page https://plato-scroll.com/s/nonnus-dionysiaca/; also [Greek text](https://plato-scroll.com/text/nonnus-dionysiaca-e.txt)
+
+## Lucretius
+
+- [On the Nature of Things](https://plato-scroll.com/text/lucretius-nature.txt): William Ellery Leonard (1916) — page https://plato-scroll.com/s/lucretius-nature/; also [Latin text](https://plato-scroll.com/text/lucretius-nature-b.txt)
+
+## Manilius
+
+- [Astronomica](https://plato-scroll.com/text/manilius-astronomica.txt): Thomas Creech (1700) — page https://plato-scroll.com/s/manilius-astronomica/; also [Latin text](https://plato-scroll.com/text/manilius-astronomica-b.txt)
+
+## Hesiod
+
+- [Works and Days](https://plato-scroll.com/text/hesiod-works-days.txt): Hugh G. Evelyn-White (1914) — page https://plato-scroll.com/s/hesiod-works-days/; also [Greek text](https://plato-scroll.com/text/hesiod-works-days-e.txt)
+- [The Theogony](https://plato-scroll.com/text/hesiod-theogony.txt): After Evelyn-White (Loeb) — page https://plato-scroll.com/s/hesiod-theogony/; also [Greek text](https://plato-scroll.com/text/hesiod-theogony-e.txt)
+
+## Herodotus
+
+- [The Histories (Books I–III)](https://plato-scroll.com/text/herodotus-1.txt): G. C. Macaulay (1890) — page https://plato-scroll.com/s/herodotus-1/; also [Greek text](https://plato-scroll.com/text/herodotus-1-e.txt)
+- [The Histories (Books IV–VI)](https://plato-scroll.com/text/herodotus-2.txt): G. C. Macaulay (1890) — page https://plato-scroll.com/s/herodotus-2/; also [Greek text](https://plato-scroll.com/text/herodotus-2-e.txt)
+- [The Histories (Books VII–IX)](https://plato-scroll.com/text/herodotus-3.txt): G. C. Macaulay (1890) — page https://plato-scroll.com/s/herodotus-3/; also [Greek text](https://plato-scroll.com/text/herodotus-3-e.txt)
+
+## Thucydides
+
+- [The Peloponnesian War (Books I–II)](https://plato-scroll.com/text/thucydides-1.txt): Richard Crawley (1874) — page https://plato-scroll.com/s/thucydides-1/; also [Greek text](https://plato-scroll.com/text/thucydides-1-e.txt)
+- [The Peloponnesian War (Books III–IV)](https://plato-scroll.com/text/thucydides-2.txt): Richard Crawley (1874) — page https://plato-scroll.com/s/thucydides-2/; also [Greek text](https://plato-scroll.com/text/thucydides-2-e.txt)
+- [The Peloponnesian War (Books V–VI)](https://plato-scroll.com/text/thucydides-3.txt): Richard Crawley (1874) — page https://plato-scroll.com/s/thucydides-3/; also [Greek text](https://plato-scroll.com/text/thucydides-3-e.txt)
+- [The Peloponnesian War (Books VII–VIII)](https://plato-scroll.com/text/thucydides-4.txt): Richard Crawley (1874) — page https://plato-scroll.com/s/thucydides-4/; also [Greek text](https://plato-scroll.com/text/thucydides-4-e.txt)
+
+## Polybius
+
+- [The Histories (Books I–II)](https://plato-scroll.com/text/polybius-1.txt): Evelyn S. Shuckburgh (1889) — page https://plato-scroll.com/s/polybius-1/; also [Greek text](https://plato-scroll.com/text/polybius-1-e.txt)
+- [The Histories (Books III–IV)](https://plato-scroll.com/text/polybius-2.txt): Evelyn S. Shuckburgh (1889) — page https://plato-scroll.com/s/polybius-2/; also [Greek text](https://plato-scroll.com/text/polybius-2-e.txt)
+- [The Histories (Books V–VIII)](https://plato-scroll.com/text/polybius-3.txt): Evelyn S. Shuckburgh (1889) — page https://plato-scroll.com/s/polybius-3/; also [Greek text](https://plato-scroll.com/text/polybius-3-e.txt)
+- [The Histories (Books IX–XV)](https://plato-scroll.com/text/polybius-4.txt): Evelyn S. Shuckburgh (1889) — page https://plato-scroll.com/s/polybius-4/; also [Greek text](https://plato-scroll.com/text/polybius-4-e.txt)
+- [The Histories (Books XVI–XXVII)](https://plato-scroll.com/text/polybius-5.txt): Evelyn S. Shuckburgh (1889) — page https://plato-scroll.com/s/polybius-5/; also [Greek text](https://plato-scroll.com/text/polybius-5-e.txt)
+- [The Histories (Books XXVIII–XXXIX)](https://plato-scroll.com/text/polybius-6.txt): Evelyn S. Shuckburgh (1889) — page https://plato-scroll.com/s/polybius-6/; also [Greek text](https://plato-scroll.com/text/polybius-6-e.txt)
+
+## Julius Caesar
+
+- [The Gallic War](https://plato-scroll.com/text/caesar-gallic-war.txt): W. A. McDevitte and W. S. Bohn (1851) — page https://plato-scroll.com/s/caesar-gallic-war/; also [Latin text](https://plato-scroll.com/text/caesar-gallic-war-b.txt)
+- [The Civil War](https://plato-scroll.com/text/caesar-civil-war.txt): A. G. Peskett (1914) — page https://plato-scroll.com/s/caesar-civil-war/; also [Latin text](https://plato-scroll.com/text/caesar-civil-war-b.txt)
+
+## Sallust
+
+- [The Conspiracy of Catiline](https://plato-scroll.com/text/sallust-catiline.txt): J. S. Watson (1852) — page https://plato-scroll.com/s/sallust-catiline/; also [Latin text](https://plato-scroll.com/text/sallust-catiline-b.txt)
+- [The Jugurthine War](https://plato-scroll.com/text/sallust-jugurtha.txt): J. S. Watson (1852) — page https://plato-scroll.com/s/sallust-jugurtha/; also [Latin text](https://plato-scroll.com/text/sallust-jugurtha-b.txt)
+
+## Diodorus Siculus
+
+- [The Historical Library (Books I–III)](https://plato-scroll.com/text/diodorus-library-1.txt): George Booth (1700) — page https://plato-scroll.com/s/diodorus-library-1/
+- [The Historical Library (Books IV–V)](https://plato-scroll.com/text/diodorus-library-2.txt): George Booth (1700) — page https://plato-scroll.com/s/diodorus-library-2/
+- [The Historical Library (Books XI–XIII)](https://plato-scroll.com/text/diodorus-library-3.txt): George Booth (1700) — page https://plato-scroll.com/s/diodorus-library-3/
+- [The Historical Library (Books XIV–XV)](https://plato-scroll.com/text/diodorus-library-4.txt): George Booth (1700) — page https://plato-scroll.com/s/diodorus-library-4/
+- [The Historical Library (Books XVI–XVIII)](https://plato-scroll.com/text/diodorus-library-5.txt): George Booth (1700) — page https://plato-scroll.com/s/diodorus-library-5/
+- [The Historical Library (Books XIX–XX)](https://plato-scroll.com/text/diodorus-library-6.txt): George Booth (1700) — page https://plato-scroll.com/s/diodorus-library-6/
+- [The Historical Library (Fragments)](https://plato-scroll.com/text/diodorus-library-7.txt): George Booth (1700) — page https://plato-scroll.com/s/diodorus-library-7/
+
+## Virgil
+
+- [The Eclogues](https://plato-scroll.com/text/virgil-eclogues.txt): J. B. Greenough (1900) — page https://plato-scroll.com/s/virgil-eclogues/; also [Latin text](https://plato-scroll.com/text/virgil-eclogues-b.txt)
+- [The Georgics](https://plato-scroll.com/text/virgil-georgics.txt): J. B. Greenough (1900) — page https://plato-scroll.com/s/virgil-georgics/; also [Latin text](https://plato-scroll.com/text/virgil-georgics-b.txt)
+- [The Aeneid](https://plato-scroll.com/text/virgil-aeneid.txt): John Dryden (1697) — page https://plato-scroll.com/s/virgil-aeneid/; also [Latin text](https://plato-scroll.com/text/virgil-aeneid-b.txt)
+
+## Ovid
+
+- [Metamorphoses](https://plato-scroll.com/text/ovid-metamorphoses.txt): Garth edition — Dryden, Pope, Addison & others (1717) — page https://plato-scroll.com/s/ovid-metamorphoses/; also [Latin text](https://plato-scroll.com/text/ovid-metamorphoses-b.txt)
+- [Heroides](https://plato-scroll.com/text/ovid-heroides.txt): from the Delphi edition — page https://plato-scroll.com/s/ovid-heroides/; also [Latin text](https://plato-scroll.com/text/ovid-heroides-b.txt)
+- [Fasti](https://plato-scroll.com/text/ovid-fasti.txt): from the Delphi edition — page https://plato-scroll.com/s/ovid-fasti/; also [Latin text](https://plato-scroll.com/text/ovid-fasti-b.txt)
+
+## Livy
+
+- [The History of Rome (Books 1–5)](https://plato-scroll.com/text/livy-1.txt): Rev. Canon Roberts (1912) — page https://plato-scroll.com/s/livy-1/; also [Latin text](https://plato-scroll.com/text/livy-1-b.txt)
+- [The History of Rome (Books 6–10)](https://plato-scroll.com/text/livy-2.txt): Rev. Canon Roberts (1912) — page https://plato-scroll.com/s/livy-2/; also [Latin text](https://plato-scroll.com/text/livy-2-b.txt)
+- [The History of Rome (Books 21–30)](https://plato-scroll.com/text/livy-3.txt): Rev. Canon Roberts (1912) — page https://plato-scroll.com/s/livy-3/; also [Latin text](https://plato-scroll.com/text/livy-3-b.txt)
+- [The History of Rome (Books 31–40)](https://plato-scroll.com/text/livy-4.txt): Rev. Canon Roberts (1912) — page https://plato-scroll.com/s/livy-4/; also [Latin text](https://plato-scroll.com/text/livy-4-b.txt)
+- [The History of Rome (Books 41–45)](https://plato-scroll.com/text/livy-5.txt): Rev. Canon Roberts (1912) — page https://plato-scroll.com/s/livy-5/; also [Latin text](https://plato-scroll.com/text/livy-5-b.txt)
+
+## Strabo
+
+- [Geography (Books I–III)](https://plato-scroll.com/text/strabo-geography-1.txt): H. C. Hamilton and W. Falconer (1854) — page https://plato-scroll.com/s/strabo-geography-1/; also [Greek text](https://plato-scroll.com/text/strabo-geography-1-e.txt)
+- [Geography (Books IV–VII)](https://plato-scroll.com/text/strabo-geography-2.txt): H. C. Hamilton and W. Falconer (1854) — page https://plato-scroll.com/s/strabo-geography-2/; also [Greek text](https://plato-scroll.com/text/strabo-geography-2-e.txt)
+- [Geography (Books VIII–X)](https://plato-scroll.com/text/strabo-geography-3.txt): H. C. Hamilton and W. Falconer (1856) — page https://plato-scroll.com/s/strabo-geography-3/; also [Greek text](https://plato-scroll.com/text/strabo-geography-3-e.txt)
+- [Geography (Books XI–XIV)](https://plato-scroll.com/text/strabo-geography-4.txt): H. C. Hamilton and W. Falconer (1856–1857) — page https://plato-scroll.com/s/strabo-geography-4/; also [Greek text](https://plato-scroll.com/text/strabo-geography-4-e.txt)
+- [Geography (Books XV–XVII)](https://plato-scroll.com/text/strabo-geography-5.txt): H. C. Hamilton and W. Falconer (1857) — page https://plato-scroll.com/s/strabo-geography-5/; also [Greek text](https://plato-scroll.com/text/strabo-geography-5-e.txt)
+
+## Tacitus
+
+- [Agricola](https://plato-scroll.com/text/tacitus-agricola.txt): A. J. Church and W. J. Brodribb (1868) — page https://plato-scroll.com/s/tacitus-agricola/; also [Latin text](https://plato-scroll.com/text/tacitus-agricola-b.txt)
+- [Germania](https://plato-scroll.com/text/tacitus-germania.txt): A. J. Church and W. J. Brodribb (1868) — page https://plato-scroll.com/s/tacitus-germania/; also [Latin text](https://plato-scroll.com/text/tacitus-germania-b.txt)
+- [A Dialogue on Oratory](https://plato-scroll.com/text/tacitus-dialogue.txt): A. J. Church and W. J. Brodribb (1877) — page https://plato-scroll.com/s/tacitus-dialogue/; also [Latin text](https://plato-scroll.com/text/tacitus-dialogue-b.txt)
+- [The Histories (Books I–II)](https://plato-scroll.com/text/tacitus-histories-1.txt): A. J. Church and W. J. Brodribb (1864) — page https://plato-scroll.com/s/tacitus-histories-1/; also [Latin text](https://plato-scroll.com/text/tacitus-histories-1-b.txt)
+- [The Histories (Books III–V)](https://plato-scroll.com/text/tacitus-histories-2.txt): A. J. Church and W. J. Brodribb (1864) — page https://plato-scroll.com/s/tacitus-histories-2/; also [Latin text](https://plato-scroll.com/text/tacitus-histories-2-b.txt)
+- [The Annals (Books I–III)](https://plato-scroll.com/text/tacitus-annals-1.txt): A. J. Church and W. J. Brodribb (1876) — page https://plato-scroll.com/s/tacitus-annals-1/; also [Latin text](https://plato-scroll.com/text/tacitus-annals-1-b.txt)
+- [The Annals (Books IV–VI, XI–XII)](https://plato-scroll.com/text/tacitus-annals-2.txt): A. J. Church and W. J. Brodribb (1876) — page https://plato-scroll.com/s/tacitus-annals-2/; also [Latin text](https://plato-scroll.com/text/tacitus-annals-2-b.txt)
+- [The Annals (Books XIII–XVI)](https://plato-scroll.com/text/tacitus-annals-3.txt): A. J. Church and W. J. Brodribb (1876) — page https://plato-scroll.com/s/tacitus-annals-3/; also [Latin text](https://plato-scroll.com/text/tacitus-annals-3-b.txt)
+
+## Josephus
+
+- [Antiquities of the Jews (Books I–IV)](https://plato-scroll.com/text/josephus-antiquities-1.txt): William Whiston (1737) — page https://plato-scroll.com/s/josephus-antiquities-1/; also [Greek text](https://plato-scroll.com/text/josephus-antiquities-1-e.txt)
+- [Antiquities of the Jews (Books V–VII)](https://plato-scroll.com/text/josephus-antiquities-2.txt): William Whiston (1737) — page https://plato-scroll.com/s/josephus-antiquities-2/; also [Greek text](https://plato-scroll.com/text/josephus-antiquities-2-e.txt)
+- [Antiquities of the Jews (Books VIII–XI)](https://plato-scroll.com/text/josephus-antiquities-3.txt): William Whiston (1737) — page https://plato-scroll.com/s/josephus-antiquities-3/; also [Greek text](https://plato-scroll.com/text/josephus-antiquities-3-e.txt)
+- [Antiquities of the Jews (Books XII–XIV)](https://plato-scroll.com/text/josephus-antiquities-4.txt): William Whiston (1737) — page https://plato-scroll.com/s/josephus-antiquities-4/; also [Greek text](https://plato-scroll.com/text/josephus-antiquities-4-e.txt)
+- [Antiquities of the Jews (Books XV–XVII)](https://plato-scroll.com/text/josephus-antiquities-5.txt): William Whiston (1737) — page https://plato-scroll.com/s/josephus-antiquities-5/; also [Greek text](https://plato-scroll.com/text/josephus-antiquities-5-e.txt)
+- [Antiquities of the Jews (Books XVIII–XX)](https://plato-scroll.com/text/josephus-antiquities-6.txt): William Whiston (1737) — page https://plato-scroll.com/s/josephus-antiquities-6/; also [Greek text](https://plato-scroll.com/text/josephus-antiquities-6-e.txt)
+- [The Wars of the Jews (Books I–II)](https://plato-scroll.com/text/josephus-war-1.txt): William Whiston (1737) — page https://plato-scroll.com/s/josephus-war-1/; also [Greek text](https://plato-scroll.com/text/josephus-war-1-e.txt)
+- [The Wars of the Jews (Books III–IV)](https://plato-scroll.com/text/josephus-war-2.txt): William Whiston (1737) — page https://plato-scroll.com/s/josephus-war-2/; also [Greek text](https://plato-scroll.com/text/josephus-war-2-e.txt)
+- [The Wars of the Jews (Books V–VII)](https://plato-scroll.com/text/josephus-war-3.txt): William Whiston (1737) — page https://plato-scroll.com/s/josephus-war-3/; also [Greek text](https://plato-scroll.com/text/josephus-war-3-e.txt)
+- [The Life of Flavius Josephus](https://plato-scroll.com/text/josephus-life.txt): William Whiston (1737) — page https://plato-scroll.com/s/josephus-life/; also [Greek text](https://plato-scroll.com/text/josephus-life-e.txt)
+- [Against Apion](https://plato-scroll.com/text/josephus-against-apion.txt): William Whiston (1737) — page https://plato-scroll.com/s/josephus-against-apion/; also [Greek text](https://plato-scroll.com/text/josephus-against-apion-e.txt)
+
+## Suetonius
+
+- [The Twelve Caesars (Julius – Tiberius)](https://plato-scroll.com/text/suetonius-caesars-1.txt): Alexander Thomson, rev. T. Forester (1855) — page https://plato-scroll.com/s/suetonius-caesars-1/; also [Latin text](https://plato-scroll.com/text/suetonius-caesars-1-b.txt)
+- [The Twelve Caesars (Caligula – Domitian)](https://plato-scroll.com/text/suetonius-caesars-2.txt): Alexander Thomson, rev. T. Forester (1855) — page https://plato-scroll.com/s/suetonius-caesars-2/; also [Latin text](https://plato-scroll.com/text/suetonius-caesars-2-b.txt)
+
+## Pliny the Younger
+
+- [Letters (Books I–V)](https://plato-scroll.com/text/pliny-letters-1.txt): John B. Firth (1900) — page https://plato-scroll.com/s/pliny-letters-1/; also [Latin text](https://plato-scroll.com/text/pliny-letters-1-b.txt)
+- [Letters (Books VI–X)](https://plato-scroll.com/text/pliny-letters-2.txt): John B. Firth (1900) — page https://plato-scroll.com/s/pliny-letters-2/; also [Latin text](https://plato-scroll.com/text/pliny-letters-2-b.txt)
+
+## Plotinus
+
+- [The First Ennead](https://plato-scroll.com/text/plot-e1.txt): Stephen MacKenna — page https://plato-scroll.com/s/plot-e1/; also [Greek text](https://plato-scroll.com/text/plot-e1-b.txt)
+- [The Second Ennead](https://plato-scroll.com/text/plot-e2.txt): Stephen MacKenna — page https://plato-scroll.com/s/plot-e2/; also [Greek text](https://plato-scroll.com/text/plot-e2-b.txt)
+- [The Third Ennead](https://plato-scroll.com/text/plot-e3.txt): Stephen MacKenna — page https://plato-scroll.com/s/plot-e3/; also [Greek text](https://plato-scroll.com/text/plot-e3-b.txt)
+- [The Fourth Ennead](https://plato-scroll.com/text/plot-e4.txt): Stephen MacKenna — page https://plato-scroll.com/s/plot-e4/; also [Greek text](https://plato-scroll.com/text/plot-e4-b.txt)
+- [The Fifth Ennead](https://plato-scroll.com/text/plot-e5.txt): Stephen MacKenna — page https://plato-scroll.com/s/plot-e5/; also [Greek text](https://plato-scroll.com/text/plot-e5-b.txt)
+- [The Sixth Ennead](https://plato-scroll.com/text/plot-e6.txt): Stephen MacKenna — page https://plato-scroll.com/s/plot-e6/; also [Greek text](https://plato-scroll.com/text/plot-e6-b.txt)
+
+## Porphyry
+
+- [Life of Plotinus](https://plato-scroll.com/text/porph-lifeplotinus.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-lifeplotinus/
+- [Life of Pythagoras](https://plato-scroll.com/text/porph-lifepyth.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-lifepyth/; also [Greek text](https://plato-scroll.com/text/porph-lifepyth-e.txt)
+- [Isagoge (Introduction)](https://plato-scroll.com/text/porph-isagoge.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-isagoge/; also [Greek text](https://plato-scroll.com/text/porph-isagoge-e.txt)
+- [On the Faculties of the Soul](https://plato-scroll.com/text/porph-faculties.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-faculties/
+- [Against the Christians](https://plato-scroll.com/text/porph-christians.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-christians/
+- [On the Cave of the Nymphs](https://plato-scroll.com/text/porph-cave.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-cave/
+- [On Abstinence from Animal Food](https://plato-scroll.com/text/porph-abstinence.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-abstinence/; also [Greek text](https://plato-scroll.com/text/porph-abstinence-e.txt)
+- [Aids to the Study of the Intelligibles](https://plato-scroll.com/text/porph-sentences.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-sentences/
+- [Letter to Marcella](https://plato-scroll.com/text/porph-marcella.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-marcella/; also [Greek text](https://plato-scroll.com/text/porph-marcella-e.txt)
+- [Letter to the Egyptian Anebo](https://plato-scroll.com/text/porph-anebo.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-anebo/
+
+## Proclus
+
+- [Commentary on the Timaeus](https://plato-scroll.com/text/proclus-timaeus.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-timaeus/
+- [Commentary on the First Alcibiades](https://plato-scroll.com/text/proclus-alcibiades.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-alcibiades/
+- [An Apology for the Fables of Homer](https://plato-scroll.com/text/proclus-homer.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-homer/
+- [Commentary on Euclid's Elements, Book I](https://plato-scroll.com/text/proclus-euclid.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-euclid/
+- [Elements of Physics](https://plato-scroll.com/text/proclus-physics.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-physics/
+- [Elements of Theology](https://plato-scroll.com/text/proclus-eltheo.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-eltheo/
+- [On the Theology of Plato](https://plato-scroll.com/text/proclus-theology.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-theology/
+- [Ten Doubts Concerning Providence](https://plato-scroll.com/text/proclus-tendoubts.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-tendoubts/
+- [On the Existence of Evils](https://plato-scroll.com/text/proclus-evils.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-evils/
+- [On Providence and Fate](https://plato-scroll.com/text/proclus-fate.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-fate/
+- [Hymns](https://plato-scroll.com/text/proclus-hymns.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-hymns/
+- [Fragments](https://plato-scroll.com/text/proclus-fragments.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-fragments/
+- [The Life of Proclus, by Marinus](https://plato-scroll.com/text/proclus-marinus.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-marinus/
+- [Commentary on the Republic (Greek text)](https://plato-scroll.com/text/proclus-republic-greek.txt): Greek text (Kroll 1899–1901) — OCR, not proofread — page https://plato-scroll.com/s/proclus-republic-greek/
+- [Commentary on the Cratylus (Greek excerpts)](https://plato-scroll.com/text/proclus-cratylus-greek.txt): Greek text (Pasquali 1908) — OCR, not proofread — page https://plato-scroll.com/s/proclus-cratylus-greek/
+
+## Hierocles
+
+- [Commentary on the Golden Verses](https://plato-scroll.com/text/hierocles-golden-verses.txt): Claude AI — page https://plato-scroll.com/s/hierocles-golden-verses/; also [Greek text](https://plato-scroll.com/text/hierocles-golden-verses-e.txt)
+
+## Homer
+
+- [The Iliad](https://plato-scroll.com/text/homer-iliad.txt): Samuel Butler — page https://plato-scroll.com/s/homer-iliad/; also [Greek text](https://plato-scroll.com/text/homer-iliad-b.txt)
+- [The Odyssey](https://plato-scroll.com/text/homer-odyssey.txt): Samuel Butler — page https://plato-scroll.com/s/homer-odyssey/; also [Greek text](https://plato-scroll.com/text/homer-odyssey-b.txt)
+- [The Homeric Hymns](https://plato-scroll.com/text/homer-hymns.txt): Hugh G. Evelyn-White — page https://plato-scroll.com/s/homer-hymns/; also [Greek text](https://plato-scroll.com/text/homer-hymns-e.txt)
+- [Fragments & Spurious Works](https://plato-scroll.com/text/homer-fragments.txt): Hugh G. Evelyn-White — page https://plato-scroll.com/s/homer-fragments/
+
+## Plutarch
+
+- [Parallel Lives, Volume I](https://plato-scroll.com/text/plut-lives-1.txt): Bernadotte Perrin — page https://plato-scroll.com/s/plut-lives-1/; also [Greek text](https://plato-scroll.com/text/plut-lives-1-e.txt)
+- [Parallel Lives, Volume II](https://plato-scroll.com/text/plut-lives-2.txt): Bernadotte Perrin — page https://plato-scroll.com/s/plut-lives-2/; also [Greek text](https://plato-scroll.com/text/plut-lives-2-e.txt)
+- [Parallel Lives, Volume III](https://plato-scroll.com/text/plut-lives-3.txt): Bernadotte Perrin — page https://plato-scroll.com/s/plut-lives-3/; also [Greek text](https://plato-scroll.com/text/plut-lives-3-e.txt)
+- [Parallel Lives, Volume IV](https://plato-scroll.com/text/plut-lives-4.txt): Bernadotte Perrin — page https://plato-scroll.com/s/plut-lives-4/; also [Greek text](https://plato-scroll.com/text/plut-lives-4-e.txt)
+- [Parallel Lives, Volume V](https://plato-scroll.com/text/plut-lives-5.txt): Bernadotte Perrin — page https://plato-scroll.com/s/plut-lives-5/; also [Greek text](https://plato-scroll.com/text/plut-lives-5-e.txt)
+- [Moralia, Part I (Books I–II)](https://plato-scroll.com/text/plut-moralia-1.txt): F. C. Babbitt; three essays from the Goodwin edition — page https://plato-scroll.com/s/plut-moralia-1/; also [Greek text](https://plato-scroll.com/text/plut-moralia-1-e.txt)
+- [Moralia, Part II (Books III–V)](https://plato-scroll.com/text/plut-moralia-2.txt): F. C. Babbitt, A. O. Prickard; one essay from the Goodwin edition — page https://plato-scroll.com/s/plut-moralia-2/; also [Greek text](https://plato-scroll.com/text/plut-moralia-2-e.txt)
+- [Moralia, Part III (Books VI–IX)](https://plato-scroll.com/text/plut-moralia-3.txt): W. C. Helmbold, P. H. De Lacy and B. Einarson; the Goodwin edition — page https://plato-scroll.com/s/plut-moralia-3/; also [Greek text](https://plato-scroll.com/text/plut-moralia-3-e.txt)
+- [Moralia, Part IV (Books X–XIV)](https://plato-scroll.com/text/plut-moralia-4.txt): H. N. Fowler, H. Cherniss and W. C. Helmbold; the Goodwin edition — page https://plato-scroll.com/s/plut-moralia-4/; also [Greek text](https://plato-scroll.com/text/plut-moralia-4-e.txt)
+
+## Arrian
+
+- [The Anabasis of Alexander](https://plato-scroll.com/text/arrian-anabasis.txt): E. J. Chinnock (1884) — page https://plato-scroll.com/s/arrian-anabasis/; also [Greek text](https://plato-scroll.com/text/arrian-anabasis-e.txt)
+
+## Appian
+
+- [The Roman History: The Foreign Wars (Preface; the Kings to the Punic Wars)](https://plato-scroll.com/text/appian-foreign-wars-1.txt): Horace White (1899) — page https://plato-scroll.com/s/appian-foreign-wars-1/; also [Greek text](https://plato-scroll.com/text/appian-foreign-wars-1-e.txt)
+- [The Roman History: The Foreign Wars (Numidia to the Mithridatic Wars)](https://plato-scroll.com/text/appian-foreign-wars-2.txt): Horace White (1899) — page https://plato-scroll.com/s/appian-foreign-wars-2/; also [Greek text](https://plato-scroll.com/text/appian-foreign-wars-2-e.txt)
+- [The Civil Wars (Books I–II)](https://plato-scroll.com/text/appian-civil-wars-1.txt): Horace White (1899) — page https://plato-scroll.com/s/appian-civil-wars-1/; also [Greek text](https://plato-scroll.com/text/appian-civil-wars-1-e.txt)
+- [The Civil Wars (Books III–V)](https://plato-scroll.com/text/appian-civil-wars-2.txt): Horace White (1899) — page https://plato-scroll.com/s/appian-civil-wars-2/; also [Greek text](https://plato-scroll.com/text/appian-civil-wars-2-e.txt)
+
+## Cassius Dio
+
+- [Roman History (Books 1–11)](https://plato-scroll.com/text/dio-roman-history-1.txt): Earnest Cary (1914) — page https://plato-scroll.com/s/dio-roman-history-1/
+- [Roman History (Books 12–35)](https://plato-scroll.com/text/dio-roman-history-2.txt): Earnest Cary (1914) — page https://plato-scroll.com/s/dio-roman-history-2/
+- [Roman History (Books 36–40)](https://plato-scroll.com/text/dio-roman-history-3.txt): Earnest Cary (1914) — page https://plato-scroll.com/s/dio-roman-history-3/; also [Greek text](https://plato-scroll.com/text/dio-roman-history-3-e.txt)
+- [Roman History (Books 41–45)](https://plato-scroll.com/text/dio-roman-history-4.txt): Earnest Cary (1916) — page https://plato-scroll.com/s/dio-roman-history-4/; also [Greek text](https://plato-scroll.com/text/dio-roman-history-4-e.txt)
+- [Roman History (Books 46–50)](https://plato-scroll.com/text/dio-roman-history-5.txt): Earnest Cary (1917) — page https://plato-scroll.com/s/dio-roman-history-5/; also [Greek text](https://plato-scroll.com/text/dio-roman-history-5-e.txt)
+- [Roman History (Books 51–55)](https://plato-scroll.com/text/dio-roman-history-6.txt): Earnest Cary (1917) — page https://plato-scroll.com/s/dio-roman-history-6/; also [Greek text](https://plato-scroll.com/text/dio-roman-history-6-e.txt)
+- [Roman History (Books 56–60)](https://plato-scroll.com/text/dio-roman-history-7.txt): Earnest Cary (1924) — page https://plato-scroll.com/s/dio-roman-history-7/
+- [Roman History (Books 61–70)](https://plato-scroll.com/text/dio-roman-history-8.txt): Earnest Cary (1925) — page https://plato-scroll.com/s/dio-roman-history-8/
+- [Roman History (Books 71–80)](https://plato-scroll.com/text/dio-roman-history-9.txt): Earnest Cary (1927) — page https://plato-scroll.com/s/dio-roman-history-9/
+
+## Apollodorus
+
+- [The Library](https://plato-scroll.com/text/apollodorus-library.txt): J. G. Frazer (1921) — page https://plato-scroll.com/s/apollodorus-library/; also [Greek text](https://plato-scroll.com/text/apollodorus-library-e.txt)
+
+## Pausanias
+
+- [Description of Greece (Books I–II: Attica, Corinth)](https://plato-scroll.com/text/pausanias-1.txt): A. R. Shilleto (1886) — page https://plato-scroll.com/s/pausanias-1/; also [Greek text](https://plato-scroll.com/text/pausanias-1-e.txt)
+- [Description of Greece (Books III–IV: Laconia, Messenia)](https://plato-scroll.com/text/pausanias-2.txt): A. R. Shilleto (1886) — page https://plato-scroll.com/s/pausanias-2/; also [Greek text](https://plato-scroll.com/text/pausanias-2-e.txt)
+- [Description of Greece (Books V–VI: Elis I, Elis II)](https://plato-scroll.com/text/pausanias-3.txt): A. R. Shilleto (1886) — page https://plato-scroll.com/s/pausanias-3/; also [Greek text](https://plato-scroll.com/text/pausanias-3-e.txt)
+- [Description of Greece (Books VII–VIII: Achaia, Arcadia)](https://plato-scroll.com/text/pausanias-4.txt): A. R. Shilleto (1886) — page https://plato-scroll.com/s/pausanias-4/; also [Greek text](https://plato-scroll.com/text/pausanias-4-e.txt)
+- [Description of Greece (Books IX–X: Boeotia, Phocis)](https://plato-scroll.com/text/pausanias-5.txt): A. R. Shilleto (1886) — page https://plato-scroll.com/s/pausanias-5/; also [Greek text](https://plato-scroll.com/text/pausanias-5-e.txt)
+
+## Solon
+
+- [Fragments](https://plato-scroll.com/text/solon-fragments.txt): F. C. Conybeare — page https://plato-scroll.com/s/solon-fragments/
+
+## Sappho
+
+- [The Poems and Fragments](https://plato-scroll.com/text/sappho-fragments.txt): Henry Thornton Wharton (1885) — page https://plato-scroll.com/s/sappho-fragments/; also [Greek text](https://plato-scroll.com/text/sappho-fragments-e.txt)
+
+## Philostratus
+
+- [Life of Apollonius of Tyana](https://plato-scroll.com/text/phil-apollonius.txt): F. C. Conybeare — page https://plato-scroll.com/s/phil-apollonius/; also [Greek text](https://plato-scroll.com/text/phil-apollonius-b.txt)
+- [Lives of the Sophists](https://plato-scroll.com/text/phil-sophists.txt): Wilmer C. Wright — page https://plato-scroll.com/s/phil-sophists/; also [Greek text](https://plato-scroll.com/text/phil-sophists-b.txt)
+- [Letters](https://plato-scroll.com/text/phil-letters.txt): A. R. Benner & F. H. Fobes — page https://plato-scroll.com/s/phil-letters/; also [Greek text](https://plato-scroll.com/text/phil-letters-b.txt)
+- [Imagines](https://plato-scroll.com/text/phil-imagines-1.txt): Arthur Fairbanks — page https://plato-scroll.com/s/phil-imagines-1/; also [Greek text](https://plato-scroll.com/text/phil-imagines-1-b.txt)
+- [Imagines](https://plato-scroll.com/text/phil-imagines-2.txt): Arthur Fairbanks — page https://plato-scroll.com/s/phil-imagines-2/; also [Greek text](https://plato-scroll.com/text/phil-imagines-2-b.txt)
+
+## Julian
+
+- [Orations](https://plato-scroll.com/text/julian-orations.txt): Wilmer Cave Wright — page https://plato-scroll.com/s/julian-orations/; also [Greek text](https://plato-scroll.com/text/julian-orations-b.txt)
+- [The Caesars](https://plato-scroll.com/text/julian-caesars.txt): Wilmer Cave Wright — page https://plato-scroll.com/s/julian-caesars/; also [Greek text](https://plato-scroll.com/text/julian-caesars-b.txt)
+- [Misopogon](https://plato-scroll.com/text/julian-misopogon.txt): Wilmer Cave Wright — page https://plato-scroll.com/s/julian-misopogon/; also [Greek text](https://plato-scroll.com/text/julian-misopogon-b.txt)
+- [Against the Galilaeans](https://plato-scroll.com/text/julian-galilaeans.txt): Wilmer Cave Wright — page https://plato-scroll.com/s/julian-galilaeans/; also [Greek text](https://plato-scroll.com/text/julian-galilaeans-b.txt)
+- [Letters](https://plato-scroll.com/text/julian-letters.txt): Wilmer Cave Wright — page https://plato-scroll.com/s/julian-letters/; also [Greek text](https://plato-scroll.com/text/julian-letters-b.txt)
+- [Essays & Fragments](https://plato-scroll.com/text/julian-essays.txt): Wilmer Cave Wright — page https://plato-scroll.com/s/julian-essays/; also [Greek text](https://plato-scroll.com/text/julian-essays-b.txt)
+
+## Parmenides
+
+- [On Nature](https://plato-scroll.com/text/parmenides-on-nature.txt): John Burnet — page https://plato-scroll.com/s/parmenides-on-nature/; also [Greek text](https://plato-scroll.com/text/parmenides-on-nature-b.txt)
+
+## Zeno of Elea
+
+- [Fragments](https://plato-scroll.com/text/zeno-elea-fragments.txt): John Burnet (1908) — page https://plato-scroll.com/s/zeno-elea-fragments/; also [Arthur Fairbanks (1898)](https://plato-scroll.com/text/zeno-elea-fragments-b.txt); [Greek text](https://plato-scroll.com/text/zeno-elea-fragments-e.txt)
+
+## Melissus
+
+- [Fragments](https://plato-scroll.com/text/melissus-fragments.txt): John Burnet (1908) — page https://plato-scroll.com/s/melissus-fragments/; also [Arthur Fairbanks (1898)](https://plato-scroll.com/text/melissus-fragments-b.txt); [Greek text](https://plato-scroll.com/text/melissus-fragments-e.txt)
+
+## Heraclitus
+
+- [Fragments](https://plato-scroll.com/text/heraclitus-fragments.txt): John Burnet — page https://plato-scroll.com/s/heraclitus-fragments/; also [W. H. S. Jones](https://plato-scroll.com/text/heraclitus-fragments-b.txt)
+
+## Ocellus Lucanus
+
+- [On the Nature of the Universe](https://plato-scroll.com/text/ocellus-universe.txt): Thomas Taylor — page https://plato-scroll.com/s/ocellus-universe/
+
+## Empedocles
+
+- [Fragments](https://plato-scroll.com/text/empedocles-fragments.txt): William Ellery Leonard — page https://plato-scroll.com/s/empedocles-fragments/
+
+## Hermes Trismegistus
+
+- [The Emerald Tablet](https://plato-scroll.com/text/hermes-emerald-tablet.txt): Newton, Taylor, Blavatsky, Holmyard and others — page https://plato-scroll.com/s/hermes-emerald-tablet/
+- [The Corpus Hermeticum (I–VII)](https://plato-scroll.com/text/hermes-corpus-1.txt): G. R. S. Mead — page https://plato-scroll.com/s/hermes-corpus-1/; also [Greek text](https://plato-scroll.com/text/hermes-corpus-1-e.txt)
+- [The Corpus Hermeticum (VIII–XIII)](https://plato-scroll.com/text/hermes-corpus-2.txt): G. R. S. Mead — page https://plato-scroll.com/s/hermes-corpus-2/; also [Greek text](https://plato-scroll.com/text/hermes-corpus-2-e.txt)
+- [Asclepius](https://plato-scroll.com/text/hermes-asclepius.txt): Claude AI — page https://plato-scroll.com/s/hermes-asclepius/; also [Latin text](https://plato-scroll.com/text/hermes-asclepius-b.txt)
+- [The Hermetic Excerpts of Stobaeus](https://plato-scroll.com/text/hermes-stobaeus.txt): Claude AI — page https://plato-scroll.com/s/hermes-stobaeus/; also [Greek text](https://plato-scroll.com/text/hermes-stobaeus-e.txt)
+
+## Orpheus
+
+- [The Orphic Theogony](https://plato-scroll.com/text/orphic-theogony.txt): Thomas Taylor (1792) — page https://plato-scroll.com/s/orphic-theogony/
+- [The Orphic Hymns](https://plato-scroll.com/text/orphic-hymns.txt): Thomas Taylor (1792) — page https://plato-scroll.com/s/orphic-hymns/
+
+## Apollo
+
+- [The Delphic Maxims](https://plato-scroll.com/text/delphic-maxims.txt): as preserved by Stobaeus — page https://plato-scroll.com/s/delphic-maxims/
+
+## Anaxagoras
+
+- [Fragments](https://plato-scroll.com/text/anaxagoras-fragments.txt): Arthur Fairbanks (1898) — page https://plato-scroll.com/s/anaxagoras-fragments/
+
+## Democritus
+
+- [The Atomists: Leucippus and Democritus](https://plato-scroll.com/text/atomists-burnet.txt): John Burnet (1908) — page https://plato-scroll.com/s/atomists-burnet/
+
+## Diogenes of Apollonia
+
+- [Hippon, Diogenes of Apollonia and Archelaos](https://plato-scroll.com/text/diogenes-apollonia-burnet.txt): John Burnet (1908) — page https://plato-scroll.com/s/diogenes-apollonia-burnet/
+
+## Philolaus
+
+- [The Fragments of Philolaus](https://plato-scroll.com/text/philolaus-fragments.txt): Claude AI — page https://plato-scroll.com/s/philolaus-fragments/; also [Greek text](https://plato-scroll.com/text/philolaus-fragments-e.txt)
+
+## Archytas
+
+- [The Fragments of Archytas](https://plato-scroll.com/text/archytas-fragments.txt): Claude AI — page https://plato-scroll.com/s/archytas-fragments/; also [Greek text](https://plato-scroll.com/text/archytas-fragments-e.txt)
+
+## Pythagoreans
+
+- [Fragments of the Ethical Writings of Certain Pythagoreans](https://plato-scroll.com/text/pythagorean-ethical-fragments.txt): Thomas Taylor (1818) — page https://plato-scroll.com/s/pythagorean-ethical-fragments/
+- [Pythagoric Sentences](https://plato-scroll.com/text/pythagoric-sentences.txt): Thomas Taylor (1818) — page https://plato-scroll.com/s/pythagoric-sentences/
+
+## Thales
+
+- [The Ancient Reports](https://plato-scroll.com/text/thales-reports.txt): Arthur Fairbanks (1898) — page https://plato-scroll.com/s/thales-reports/
+
+## Anaximander
+
+- [Fragments and Ancient Reports](https://plato-scroll.com/text/anaximander-fragments.txt): Arthur Fairbanks (1898) — page https://plato-scroll.com/s/anaximander-fragments/
+
+## Anaximenes
+
+- [Fragment and Ancient Reports](https://plato-scroll.com/text/anaximenes-fragments.txt): Arthur Fairbanks (1898) — page https://plato-scroll.com/s/anaximenes-fragments/
+
+## Pythagoras
+
+- [Pythagoras and the Pythagoreans](https://plato-scroll.com/text/pythagoras-reports.txt): Arthur Fairbanks (1898) — page https://plato-scroll.com/s/pythagoras-reports/
+
+## Xenophanes
+
+- [Xenophanes of Colophon](https://plato-scroll.com/text/xenophanes-fragments.txt): Arthur Fairbanks (1898) — page https://plato-scroll.com/s/xenophanes-fragments/
+
+## Apuleius
+
+- [The Golden Ass](https://plato-scroll.com/text/apuleius-golden-ass.txt): Stephen Gaselee (1915) — page https://plato-scroll.com/s/apuleius-golden-ass/
+- [Apologia](https://plato-scroll.com/text/apuleius-apologia.txt): Bohn's Classical Library (1853) — page https://plato-scroll.com/s/apuleius-apologia/
+- [Florida](https://plato-scroll.com/text/apuleius-florida.txt): Bohn's Classical Library (1853) — page https://plato-scroll.com/s/apuleius-florida/
+- [On Plato and His Doctrine](https://plato-scroll.com/text/apuleius-on-plato.txt): Thomas Taylor — page https://plato-scroll.com/s/apuleius-on-plato/
+- [On the God of Socrates](https://plato-scroll.com/text/apuleius-god-of-socrates.txt): Thomas Taylor — page https://plato-scroll.com/s/apuleius-god-of-socrates/
+
+## Donatus
+
+- [The Ars Minor](https://plato-scroll.com/text/donatus-ars-minor.txt): Wayland Johnson Chase (1926) — page https://plato-scroll.com/s/donatus-ars-minor/; also [Latin text](https://plato-scroll.com/text/donatus-ars-minor-b.txt)
+
+## Zoroaster
+
+- [The Chaldaean Oracles](https://plato-scroll.com/text/chaldaean-oracles.txt): G. R. S. Mead — page https://plato-scroll.com/s/chaldaean-oracles/
+- [Yasna](https://plato-scroll.com/text/yasna.txt): L. H. Mills, 1898 — page https://plato-scroll.com/s/yasna/
+- [Vendidad](https://plato-scroll.com/text/vendidad.txt): James Darmesteter, 1898 — page https://plato-scroll.com/s/vendidad/
+- [Visperad](https://plato-scroll.com/text/visperad.txt): L. H. Mills, 1898 — page https://plato-scroll.com/s/visperad/
+- [Khordeh Avesta](https://plato-scroll.com/text/khordeh-avesta.txt): James Darmesteter, 1898 — page https://plato-scroll.com/s/khordeh-avesta/
+
+## Cicero
+
+- [The Dream of Scipio](https://plato-scroll.com/text/cicero-dream-of-scipio.txt): W. D. Pearman — page https://plato-scroll.com/s/cicero-dream-of-scipio/
+- [On the Republic](https://plato-scroll.com/text/cic-republic.txt): C. D. Yonge — page https://plato-scroll.com/s/cic-republic/
+- [On the Laws](https://plato-scroll.com/text/cic-legibus.txt): Francis Barham — page https://plato-scroll.com/s/cic-legibus/
+- [Stoic Paradoxes](https://plato-scroll.com/text/cic-paradoxa.txt): C. R. Edmonds — page https://plato-scroll.com/s/cic-paradoxa/
+- [The Academics](https://plato-scroll.com/text/cic-academica.txt): C. D. Yonge — page https://plato-scroll.com/s/cic-academica/
+- [On the Ends of Goods and Evils](https://plato-scroll.com/text/cic-finibus.txt): H. Rackham — page https://plato-scroll.com/s/cic-finibus/
+- [Tusculan Disputations](https://plato-scroll.com/text/cic-tusculan.txt): C. D. Yonge — page https://plato-scroll.com/s/cic-tusculan/
+- [On the Nature of the Gods](https://plato-scroll.com/text/cic-natdeorum.txt): C. D. Yonge — page https://plato-scroll.com/s/cic-natdeorum/
+- [On Divination](https://plato-scroll.com/text/cic-divinatione.txt): W. A. Falconer — page https://plato-scroll.com/s/cic-divinatione/
+- [On Old Age](https://plato-scroll.com/text/cic-senectute.txt): E. S. Shuckburgh — page https://plato-scroll.com/s/cic-senectute/
+- [On Friendship](https://plato-scroll.com/text/cic-amicitia.txt): E. S. Shuckburgh — page https://plato-scroll.com/s/cic-amicitia/
+- [On Duties](https://plato-scroll.com/text/cic-officiis.txt): Walter Miller — page https://plato-scroll.com/s/cic-officiis/
+
+## Ptolemy
+
+- [Tetrabiblos](https://plato-scroll.com/text/ptolemy-tetrabiblos.txt): J. M. Ashmand — page https://plato-scroll.com/s/ptolemy-tetrabiblos/
+- [The Geography](https://plato-scroll.com/text/ptolemy-geography.txt): E. L. Stevenson — page https://plato-scroll.com/s/ptolemy-geography/
+- [The Centiloquy](https://plato-scroll.com/text/ptolemy-centiloquy.txt): J. M. Ashmand — page https://plato-scroll.com/s/ptolemy-centiloquy/
+
+## Vitruvius
+
+- [The Ten Books on Architecture](https://plato-scroll.com/text/vitruvius-architecture.txt): Morris Hicky Morgan (1914) — page https://plato-scroll.com/s/vitruvius-architecture/; also [Latin text](https://plato-scroll.com/text/vitruvius-architecture-b.txt)
+
+## Pliny the Elder
+
+- [Natural History (Books I–VI)](https://plato-scroll.com/text/pliny-natural-history-1.txt): John Bostock and H. T. Riley (1855–57) — page https://plato-scroll.com/s/pliny-natural-history-1/; also [Latin text](https://plato-scroll.com/text/pliny-natural-history-1-b.txt)
+- [Natural History (Books VII–IX)](https://plato-scroll.com/text/pliny-natural-history-2.txt): John Bostock and H. T. Riley (1855–57) — page https://plato-scroll.com/s/pliny-natural-history-2/; also [Latin text](https://plato-scroll.com/text/pliny-natural-history-2-b.txt)
+- [Natural History (Books X–XI)](https://plato-scroll.com/text/pliny-natural-history-3.txt): John Bostock and H. T. Riley (1855–57) — page https://plato-scroll.com/s/pliny-natural-history-3/; also [Latin text](https://plato-scroll.com/text/pliny-natural-history-3-b.txt)
+- [Natural History (Books XII–XV)](https://plato-scroll.com/text/pliny-natural-history-4.txt): John Bostock and H. T. Riley (1855–57) — page https://plato-scroll.com/s/pliny-natural-history-4/; also [Latin text](https://plato-scroll.com/text/pliny-natural-history-4-b.txt)
+- [Natural History (Books XVI–XVII)](https://plato-scroll.com/text/pliny-natural-history-5.txt): John Bostock and H. T. Riley (1855–57) — page https://plato-scroll.com/s/pliny-natural-history-5/; also [Latin text](https://plato-scroll.com/text/pliny-natural-history-5-b.txt)
+- [Natural History (Books XVIII–XIX)](https://plato-scroll.com/text/pliny-natural-history-6.txt): John Bostock and H. T. Riley (1855–57) — page https://plato-scroll.com/s/pliny-natural-history-6/; also [Latin text](https://plato-scroll.com/text/pliny-natural-history-6-b.txt)
+- [Natural History (Books XX–XXII)](https://plato-scroll.com/text/pliny-natural-history-7.txt): John Bostock and H. T. Riley (1855–57) — page https://plato-scroll.com/s/pliny-natural-history-7/; also [Latin text](https://plato-scroll.com/text/pliny-natural-history-7-b.txt)
+- [Natural History (Books XXIII–XXV)](https://plato-scroll.com/text/pliny-natural-history-8.txt): John Bostock and H. T. Riley (1855–57) — page https://plato-scroll.com/s/pliny-natural-history-8/; also [Latin text](https://plato-scroll.com/text/pliny-natural-history-8-b.txt)
+- [Natural History (Books XXVI–XXVIII)](https://plato-scroll.com/text/pliny-natural-history-9.txt): John Bostock and H. T. Riley (1855–57) — page https://plato-scroll.com/s/pliny-natural-history-9/; also [Latin text](https://plato-scroll.com/text/pliny-natural-history-9-b.txt)
+- [Natural History (Books XXIX–XXXII)](https://plato-scroll.com/text/pliny-natural-history-10.txt): John Bostock and H. T. Riley (1855–57) — page https://plato-scroll.com/s/pliny-natural-history-10/; also [Latin text](https://plato-scroll.com/text/pliny-natural-history-10-b.txt)
+- [Natural History (Books XXXIII–XXXV)](https://plato-scroll.com/text/pliny-natural-history-11.txt): John Bostock and H. T. Riley (1855–57) — page https://plato-scroll.com/s/pliny-natural-history-11/; also [Latin text](https://plato-scroll.com/text/pliny-natural-history-11-b.txt)
+- [Natural History (Books XXXVI–XXXVII)](https://plato-scroll.com/text/pliny-natural-history-12.txt): John Bostock and H. T. Riley (1855–57) — page https://plato-scroll.com/s/pliny-natural-history-12/; also [Latin text](https://plato-scroll.com/text/pliny-natural-history-12-b.txt)
+
+## Quintilian
+
+- [Institutes of Oratory (Books I–III)](https://plato-scroll.com/text/quintilian-institutes-1.txt): H. E. Butler (1920) — page https://plato-scroll.com/s/quintilian-institutes-1/; also [Latin text](https://plato-scroll.com/text/quintilian-institutes-1-b.txt)
+- [Institutes of Oratory (Books IV–VI)](https://plato-scroll.com/text/quintilian-institutes-2.txt): H. E. Butler (1921) — page https://plato-scroll.com/s/quintilian-institutes-2/; also [Latin text](https://plato-scroll.com/text/quintilian-institutes-2-b.txt)
+- [Institutes of Oratory (Books VII–IX)](https://plato-scroll.com/text/quintilian-institutes-3.txt): H. E. Butler (1921) — page https://plato-scroll.com/s/quintilian-institutes-3/; also [Latin text](https://plato-scroll.com/text/quintilian-institutes-3-b.txt)
+- [Institutes of Oratory (Books X–XII)](https://plato-scroll.com/text/quintilian-institutes-4.txt): H. E. Butler (1922) — page https://plato-scroll.com/s/quintilian-institutes-4/; also [Latin text](https://plato-scroll.com/text/quintilian-institutes-4-b.txt)
+
+## Galen
+
+- [On the Natural Faculties](https://plato-scroll.com/text/galen-natural-faculties.txt): A. J. Brock (1916) — page https://plato-scroll.com/s/galen-natural-faculties/; also [Greek text](https://plato-scroll.com/text/galen-natural-faculties-e.txt)
+
+## Maximus of Tyre
+
+- [The Dissertations](https://plato-scroll.com/text/maximus-dissertations.txt): Thomas Taylor — page https://plato-scroll.com/s/maximus-dissertations/; also [Greek text](https://plato-scroll.com/text/maximus-dissertations-e.txt)
+
+## Lucian
+
+- [Works, Volume I](https://plato-scroll.com/text/lucian-1.txt): H. W. Fowler and F. G. Fowler (1905) — page https://plato-scroll.com/s/lucian-1/; also [Greek text](https://plato-scroll.com/text/lucian-1-e.txt)
+- [Works, Volume II](https://plato-scroll.com/text/lucian-2.txt): H. W. Fowler and F. G. Fowler (1905) — page https://plato-scroll.com/s/lucian-2/; also [Greek text](https://plato-scroll.com/text/lucian-2-e.txt)
+- [Works, Volume III](https://plato-scroll.com/text/lucian-3.txt): H. W. Fowler and F. G. Fowler (1905) — page https://plato-scroll.com/s/lucian-3/; also [Greek text](https://plato-scroll.com/text/lucian-3-e.txt)
+- [Works, Volume IV](https://plato-scroll.com/text/lucian-4.txt): H. W. Fowler and F. G. Fowler (1905) — page https://plato-scroll.com/s/lucian-4/; also [Greek text](https://plato-scroll.com/text/lucian-4-e.txt)
+
+## Alcinous
+
+- [The Handbook of Platonism](https://plato-scroll.com/text/alcinous-handbook.txt): George Burges — page https://plato-scroll.com/s/alcinous-handbook/; also [Greek text](https://plato-scroll.com/text/alcinous-handbook-e.txt)
+
+## Sextus Empiricus
+
+- [Outlines of Pyrrhonism](https://plato-scroll.com/text/sextus-outlines.txt): R. G. Bury — page https://plato-scroll.com/s/sextus-outlines/; also [Greek text](https://plato-scroll.com/text/sextus-outlines-e.txt)
+
+## Dio Chrysostom
+
+- [The Discourses](https://plato-scroll.com/text/dio-discourses.txt): J. W. Cohoon — page https://plato-scroll.com/s/dio-discourses/; also [Greek text](https://plato-scroll.com/text/dio-discourses-e.txt)
+
+## Seneca
+
+- [The Tragedies](https://plato-scroll.com/text/seneca-tragedies.txt): Frank Justus Miller — page https://plato-scroll.com/s/seneca-tragedies/
+- [Letters & Consolations](https://plato-scroll.com/text/seneca-epistles.txt): R. M. Gummere — page https://plato-scroll.com/s/seneca-epistles/
+- [The Essays & Dialogues](https://plato-scroll.com/text/seneca-essays.txt): Aubrey Stewart — page https://plato-scroll.com/s/seneca-essays/
+
+## Epicurus
+
+- [Letters and Principal Doctrines](https://plato-scroll.com/text/epicurus-letters.txt): C. D. Yonge (1853) — page https://plato-scroll.com/s/epicurus-letters/; also [Greek text](https://plato-scroll.com/text/epicurus-letters-e.txt)
+
+## Sallustius
+
+- [On the Gods and the World](https://plato-scroll.com/text/sallustius-on-the-gods.txt): Thomas Taylor — page https://plato-scroll.com/s/sallustius-on-the-gods/; also [Greek text](https://plato-scroll.com/text/sallustius-on-the-gods-e.txt)
+
+## Plethon
+
+- [Exposition of the Chaldean Oracles](https://plato-scroll.com/text/plethon-chaldean-oracles.txt): Thomas Stanley — page https://plato-scroll.com/s/plethon-chaldean-oracles/
+- [Hymns](https://plato-scroll.com/text/plethon-hymns.txt): Claude AI, from the Greek of the Alexandre edition of 1858 — page https://plato-scroll.com/s/plethon-hymns/
+
+## Marsilio Ficino
+
+- [On Love](https://plato-scroll.com/text/ficino-de-amore.txt): Claude AI — page https://plato-scroll.com/s/ficino-de-amore/; also [Latin text](https://plato-scroll.com/text/ficino-de-amore-b.txt)
+
+## Giordano Bruno
+
+- [On the Infinite Universe and Worlds](https://plato-scroll.com/text/bruno-infinite-universe.txt): Claude AI — page https://plato-scroll.com/s/bruno-infinite-universe/
+
+## Cornelius Agrippa
+
+- [Occult Philosophy — Book One](https://plato-scroll.com/text/agrippa-occult-1.txt): Willis F. Whitehead (1898) — page https://plato-scroll.com/s/agrippa-occult-1/
+- [Occult Philosophy — Book Two](https://plato-scroll.com/text/agrippa-occult-2.txt): J.F. (1651) — page https://plato-scroll.com/s/agrippa-occult-2/
+- [Occult Philosophy — Book Three](https://plato-scroll.com/text/agrippa-occult-3.txt): J.F. (1651) — page https://plato-scroll.com/s/agrippa-occult-3/
+
+## Pseudo-Dionysius
+
+- [On the Heavenly Hierarchy](https://plato-scroll.com/text/dionysius-celestial-hierarchy.txt): John Parker (1897) — page https://plato-scroll.com/s/dionysius-celestial-hierarchy/
+- [On the Ecclesiastical Hierarchy](https://plato-scroll.com/text/dionysius-ecclesiastical-hierarchy.txt): John Parker (1897) — page https://plato-scroll.com/s/dionysius-ecclesiastical-hierarchy/
+- [On Divine Names](https://plato-scroll.com/text/dionysius-divine-names.txt): John Parker (1897) — page https://plato-scroll.com/s/dionysius-divine-names/
+- [On Mystic Theology](https://plato-scroll.com/text/dionysius-mystic-theology.txt): John Parker (1897) — page https://plato-scroll.com/s/dionysius-mystic-theology/
+- [The Letters](https://plato-scroll.com/text/dionysius-letters.txt): John Parker (1897) — page https://plato-scroll.com/s/dionysius-letters/
+
+## Euclid
+
+- [The Elements](https://plato-scroll.com/text/euclid-elements.txt): Thomas L. Heath — page https://plato-scroll.com/s/euclid-elements/; also [Greek text](https://plato-scroll.com/text/euclid-elements-gr.txt)
+- [Data](https://plato-scroll.com/text/euclid-data.txt): Thomas L. Heath — page https://plato-scroll.com/s/euclid-data/
+- [Optics](https://plato-scroll.com/text/euclid-optics.txt): R. C. Taliaferro — page https://plato-scroll.com/s/euclid-optics/
+
+## Archimedes
+
+- [The Method](https://plato-scroll.com/text/archimedes-method.txt): Lydia G. Robinson, from J. L. Heiberg's German (1909) — page https://plato-scroll.com/s/archimedes-method/
+- [The Sand-Reckoner and Shorter Works](https://plato-scroll.com/text/archimedes-sand-reckoner.txt): Claude AI — page https://plato-scroll.com/s/archimedes-sand-reckoner/
+
+## Dionysius Thrax
+
+- [The Art of Grammar](https://plato-scroll.com/text/dionysius-thrax-grammar.txt): Thomas Davidson (1874) — page https://plato-scroll.com/s/dionysius-thrax-grammar/
+
+## Nicomachus
+
+- [Introduction to Arithmetic](https://plato-scroll.com/text/nicomachus-arithmetic.txt): Claude AI — page https://plato-scroll.com/s/nicomachus-arithmetic/; also [Greek text](https://plato-scroll.com/text/nicomachus-arithmetic-e.txt)
+
+## Origen
+
+- [On the First Principles](https://plato-scroll.com/text/origen-first-principles.txt): Frederick Crombie — page https://plato-scroll.com/s/origen-first-principles/; also [Greek text](https://plato-scroll.com/text/origen-first-principles-gr.txt)
+- [On Prayer](https://plato-scroll.com/text/origen-on-prayer.txt): William A. Curtis — page https://plato-scroll.com/s/origen-on-prayer/; also [Greek text](https://plato-scroll.com/text/origen-on-prayer-e.txt)
+- [Against Celsus](https://plato-scroll.com/text/origen-against-celsus.txt): Frederick Crombie — page https://plato-scroll.com/s/origen-against-celsus/; also [Greek text](https://plato-scroll.com/text/origen-against-celsus-e.txt)
+- [Letters](https://plato-scroll.com/text/origen-letters.txt): Frederick Crombie (1885) — page https://plato-scroll.com/s/origen-letters/
+
+## Diogenes Laertius
+
+- [Lives of the Eminent Philosophers (Books 1–2)](https://plato-scroll.com/text/diogenes-lives-1.txt): C. D. Yonge — page https://plato-scroll.com/s/diogenes-lives-1/; also [Greek text](https://plato-scroll.com/text/diogenes-lives-1-e.txt)
+- [Lives of the Eminent Philosophers (Books 3–5)](https://plato-scroll.com/text/diogenes-lives-2.txt): C. D. Yonge — page https://plato-scroll.com/s/diogenes-lives-2/; also [Greek text](https://plato-scroll.com/text/diogenes-lives-2-e.txt)
+- [Lives of the Eminent Philosophers (Books 6–7)](https://plato-scroll.com/text/diogenes-lives-3.txt): C. D. Yonge — page https://plato-scroll.com/s/diogenes-lives-3/; also [Greek text](https://plato-scroll.com/text/diogenes-lives-3-e.txt)
+- [Lives of the Eminent Philosophers (Books 8–10)](https://plato-scroll.com/text/diogenes-lives-4.txt): C. D. Yonge — page https://plato-scroll.com/s/diogenes-lives-4/; also [Greek text](https://plato-scroll.com/text/diogenes-lives-4-e.txt)
+
+## Ammianus Marcellinus
+
+- [The Roman History (Books XIV–XIX)](https://plato-scroll.com/text/ammianus-1.txt): C. D. Yonge (1862) — page https://plato-scroll.com/s/ammianus-1/; also [Latin text](https://plato-scroll.com/text/ammianus-1-b.txt)
+- [The Roman History (Books XX–XXV)](https://plato-scroll.com/text/ammianus-2.txt): C. D. Yonge (1862) — page https://plato-scroll.com/s/ammianus-2/; also [Latin text](https://plato-scroll.com/text/ammianus-2-b.txt)
+- [The Roman History (Books XXVI–XXXI)](https://plato-scroll.com/text/ammianus-3.txt): C. D. Yonge (1862) — page https://plato-scroll.com/s/ammianus-3/; also [Latin text](https://plato-scroll.com/text/ammianus-3-b.txt)
+
+## Marcus Aurelius
+
+- [Meditations](https://plato-scroll.com/text/meditations.txt): C. R. Haines — page https://plato-scroll.com/s/meditations/; also [Greek text](https://plato-scroll.com/text/meditations-b.txt)
+
+## Epictetus
+
+- [The Discourses](https://plato-scroll.com/text/epictetus-discourses.txt): George Long — page https://plato-scroll.com/s/epictetus-discourses/; also [Greek text](https://plato-scroll.com/text/epictetus-discourses-b.txt)
+- [The Enchiridion](https://plato-scroll.com/text/epictetus-enchiridion.txt): George Long — page https://plato-scroll.com/s/epictetus-enchiridion/; also [Greek text](https://plato-scroll.com/text/epictetus-enchiridion-b.txt)
+
+## Philo of Alexandria
+
+- [On the Creation](https://plato-scroll.com/text/philo-on-the-creation.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-creation/; also [Greek text](https://plato-scroll.com/text/philo-on-the-creation-b.txt)
+- [Allegorical Interpretation, I](https://plato-scroll.com/text/philo-allegorical-interpretation-i.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-allegorical-interpretation-i/; also [Greek text](https://plato-scroll.com/text/philo-allegorical-interpretation-i-e.txt)
+- [Allegorical Interpretation, II](https://plato-scroll.com/text/philo-allegorical-interpretation-ii.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-allegorical-interpretation-ii/; also [Greek text](https://plato-scroll.com/text/philo-allegorical-interpretation-ii-e.txt)
+- [Allegorical Interpretation, III](https://plato-scroll.com/text/philo-allegorical-interpretation-iii.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-allegorical-interpretation-iii/; also [Greek text](https://plato-scroll.com/text/philo-allegorical-interpretation-iii-e.txt)
+- [On the Cherubim](https://plato-scroll.com/text/philo-on-the-cherubim.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-cherubim/; also [Greek text](https://plato-scroll.com/text/philo-on-the-cherubim-b.txt)
+- [On the Birth of Abel](https://plato-scroll.com/text/philo-on-the-birth-of-abel.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-birth-of-abel/; also [Greek text](https://plato-scroll.com/text/philo-on-the-birth-of-abel-b.txt)
+- [On the Posterity of Cain and His Exile](https://plato-scroll.com/text/philo-on-the-posterity-of-cain-and-his-exile.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-posterity-of-cain-and-his-exile/; also [Greek text](https://plato-scroll.com/text/philo-on-the-posterity-of-cain-and-his-exile-b.txt)
+- [On the Giants](https://plato-scroll.com/text/philo-on-the-giants.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-giants/; also [Greek text](https://plato-scroll.com/text/philo-on-the-giants-b.txt)
+- [On the Unchangableness of God](https://plato-scroll.com/text/philo-on-the-unchangableness-of-god.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-unchangableness-of-god/; also [Greek text](https://plato-scroll.com/text/philo-on-the-unchangableness-of-god-b.txt)
+- [On Husbandry](https://plato-scroll.com/text/philo-on-husbandry.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-husbandry/; also [Greek text](https://plato-scroll.com/text/philo-on-husbandry-b.txt)
+- [On Drunkenness](https://plato-scroll.com/text/philo-on-drunkenness.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-drunkenness/; also [Greek text](https://plato-scroll.com/text/philo-on-drunkenness-e.txt)
+- [On Sobriety](https://plato-scroll.com/text/philo-on-sobriety.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-sobriety/; also [Greek text](https://plato-scroll.com/text/philo-on-sobriety-b.txt)
+- [On the Confusion of Tongues](https://plato-scroll.com/text/philo-on-the-confusion-of-tongues.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-confusion-of-tongues/; also [Greek text](https://plato-scroll.com/text/philo-on-the-confusion-of-tongues-b.txt)
+- [On the Migration of Abraham](https://plato-scroll.com/text/philo-on-the-migration-of-abraham.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-migration-of-abraham/; also [Greek text](https://plato-scroll.com/text/philo-on-the-migration-of-abraham-e.txt)
+- [On Mating](https://plato-scroll.com/text/philo-on-mating.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-mating/; also [Greek text](https://plato-scroll.com/text/philo-on-mating-e.txt)
+- [On Flight and Finding](https://plato-scroll.com/text/philo-on-flight-and-finding.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-flight-and-finding/; also [Greek text](https://plato-scroll.com/text/philo-on-flight-and-finding-b.txt)
+- [On the Change of Names](https://plato-scroll.com/text/philo-on-the-change-of-names.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-change-of-names/; also [Greek text](https://plato-scroll.com/text/philo-on-the-change-of-names-b.txt)
+- [On Dreams](https://plato-scroll.com/text/philo-on-dreams.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-dreams/; also [Greek text](https://plato-scroll.com/text/philo-on-dreams-e.txt)
+- [On Abraham](https://plato-scroll.com/text/philo-on-abraham.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-abraham/; also [Greek text](https://plato-scroll.com/text/philo-on-abraham-e.txt)
+- [On Joseph](https://plato-scroll.com/text/philo-on-joseph.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-joseph/; also [Greek text](https://plato-scroll.com/text/philo-on-joseph-e.txt)
+- [On the Life of Moses, I](https://plato-scroll.com/text/philo-on-the-life-of-moses-i.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-life-of-moses-i/; also [Greek text](https://plato-scroll.com/text/philo-on-the-life-of-moses-i-e.txt)
+- [On the Life of Moses, II](https://plato-scroll.com/text/philo-on-the-life-of-moses-ii.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-life-of-moses-ii/; also [Greek text](https://plato-scroll.com/text/philo-on-the-life-of-moses-ii-e.txt)
+- [The Decalogue](https://plato-scroll.com/text/philo-the-decalogue.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-the-decalogue/; also [Greek text](https://plato-scroll.com/text/philo-the-decalogue-e.txt)
+- [The Special Laws, I](https://plato-scroll.com/text/philo-the-special-laws-i.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-the-special-laws-i/; also [Greek text](https://plato-scroll.com/text/philo-the-special-laws-i-e.txt)
+- [The Special Laws, II](https://plato-scroll.com/text/philo-the-special-laws-ii.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-the-special-laws-ii/; also [Greek text](https://plato-scroll.com/text/philo-the-special-laws-ii-e.txt)
+- [The Special Laws, III](https://plato-scroll.com/text/philo-the-special-laws-iii.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-the-special-laws-iii/; also [Greek text](https://plato-scroll.com/text/philo-the-special-laws-iii-e.txt)
+- [The Special Laws, IV](https://plato-scroll.com/text/philo-the-special-laws-iv.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-the-special-laws-iv/; also [Greek text](https://plato-scroll.com/text/philo-the-special-laws-iv-e.txt)
+- [On the Virtues](https://plato-scroll.com/text/philo-on-the-virtues.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-virtues/; also [Greek text](https://plato-scroll.com/text/philo-on-the-virtues-e.txt)
+- [On Rewards and Punishments](https://plato-scroll.com/text/philo-on-rewards-and-punishments.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-rewards-and-punishments/; also [Greek text](https://plato-scroll.com/text/philo-on-rewards-and-punishments-e.txt)
+- [Every Good Man Is Free](https://plato-scroll.com/text/philo-every-good-man-is-free.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-every-good-man-is-free/; also [Greek text](https://plato-scroll.com/text/philo-every-good-man-is-free-b.txt)
+- [On the Contemplative Life](https://plato-scroll.com/text/philo-on-the-contemplative-life.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-contemplative-life/; also [Greek text](https://plato-scroll.com/text/philo-on-the-contemplative-life-b.txt)
+- [On the Eternity of the World](https://plato-scroll.com/text/philo-on-the-eternity-of-the-world.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-eternity-of-the-world/; also [Greek text](https://plato-scroll.com/text/philo-on-the-eternity-of-the-world-e.txt)
+- [Flaccus](https://plato-scroll.com/text/philo-flaccus.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-flaccus/; also [Greek text](https://plato-scroll.com/text/philo-flaccus-b.txt)
+- [Hypothetica: Apology for the Jews](https://plato-scroll.com/text/philo-hypothetica-apology-for-the-jews.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-hypothetica-apology-for-the-jews/
+- [On Providence: Fragment I](https://plato-scroll.com/text/philo-on-providence-fragment-i.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-providence-fragment-i/
+- [On Providence: Fragment II](https://plato-scroll.com/text/philo-on-providence-fragment-ii.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-providence-fragment-ii/; also [Greek text](https://plato-scroll.com/text/philo-on-providence-fragment-ii-b.txt)
+- [On the Embassy to Gaius](https://plato-scroll.com/text/philo-on-the-embassy-to-gaius.txt): C. D. Yonge translation — page https://plato-scroll.com/s/philo-on-the-embassy-to-gaius/; also [Greek text](https://plato-scroll.com/text/philo-on-the-embassy-to-gaius-e.txt)
+
+## Boethius
+
+- [The Consolation of Philosophy](https://plato-scroll.com/text/boethius-consolation.txt): H. F. Stewart, 1918 — page https://plato-scroll.com/s/boethius-consolation/; also [Latin text](https://plato-scroll.com/text/boethius-consolation-b.txt)
+- [The Theological Tractates](https://plato-scroll.com/text/boethius-tractates.txt): H. F. Stewart, 1918 — page https://plato-scroll.com/s/boethius-tractates/; also [Latin text](https://plato-scroll.com/text/boethius-tractates-b.txt)
+
+## Xenophon
+
+- [Anabasis](https://plato-scroll.com/text/anabasis.txt): H. G. Dakyns — page https://plato-scroll.com/s/anabasis/; also [Greek text](https://plato-scroll.com/text/anabasis-b.txt)
+- [Cyropaedia](https://plato-scroll.com/text/cyropaedia.txt): H. G. Dakyns — page https://plato-scroll.com/s/cyropaedia/; also [Greek text](https://plato-scroll.com/text/cyropaedia-b.txt)
+- [Hellenica](https://plato-scroll.com/text/hellenica.txt): H. G. Dakyns — page https://plato-scroll.com/s/hellenica/; also [Greek text](https://plato-scroll.com/text/hellenica-b.txt)
+- [Agesilaus](https://plato-scroll.com/text/agesilaus.txt): H. G. Dakyns — page https://plato-scroll.com/s/agesilaus/; also [Greek text](https://plato-scroll.com/text/agesilaus-b.txt)
+- [Memorabilia](https://plato-scroll.com/text/memorabilia.txt): H. G. Dakyns — page https://plato-scroll.com/s/memorabilia/; also [Greek text](https://plato-scroll.com/text/memorabilia-b.txt)
+- [Oeconomicus](https://plato-scroll.com/text/oeconomicus.txt): H. G. Dakyns — page https://plato-scroll.com/s/oeconomicus/; also [Greek text](https://plato-scroll.com/text/oeconomicus-b.txt)
+- [Symposium](https://plato-scroll.com/text/xeno-symposium.txt): H. G. Dakyns — page https://plato-scroll.com/s/xeno-symposium/; also [Greek text](https://plato-scroll.com/text/xeno-symposium-b.txt)
+- [Apology](https://plato-scroll.com/text/xeno-apology.txt): H. G. Dakyns — page https://plato-scroll.com/s/xeno-apology/; also [Greek text](https://plato-scroll.com/text/xeno-apology-b.txt)
+- [On Horsemanship](https://plato-scroll.com/text/on-horsemanship.txt): H. G. Dakyns — page https://plato-scroll.com/s/on-horsemanship/; also [Greek text](https://plato-scroll.com/text/on-horsemanship-b.txt)
+- [The Cavalry General](https://plato-scroll.com/text/cavalry-general.txt): H. G. Dakyns — page https://plato-scroll.com/s/cavalry-general/; also [Greek text](https://plato-scroll.com/text/cavalry-general-b.txt)
+- [On Hunting](https://plato-scroll.com/text/on-hunting.txt): H. G. Dakyns — page https://plato-scroll.com/s/on-hunting/; also [Greek text](https://plato-scroll.com/text/on-hunting-b.txt)
+- [Hiero](https://plato-scroll.com/text/hiero.txt): H. G. Dakyns — page https://plato-scroll.com/s/hiero/; also [Greek text](https://plato-scroll.com/text/hiero-b.txt)
+- [Ways and Means](https://plato-scroll.com/text/ways-and-means.txt): H. G. Dakyns — page https://plato-scroll.com/s/ways-and-means/; also [Greek text](https://plato-scroll.com/text/ways-and-means-b.txt)
+- [Constitution of Sparta](https://plato-scroll.com/text/constitution-of-sparta.txt): H. G. Dakyns — page https://plato-scroll.com/s/constitution-of-sparta/; also [Greek text](https://plato-scroll.com/text/constitution-of-sparta-b.txt)
+- [Constitution of Athens](https://plato-scroll.com/text/constitution-of-athens.txt): H. G. Dakyns — page https://plato-scroll.com/s/constitution-of-athens/; also [Greek text](https://plato-scroll.com/text/constitution-of-athens-b.txt)
+
+## Theophrastus
+
+- [Enquiry into Plants](https://plato-scroll.com/text/enquiry-into-plants.txt): Arthur F. Hort — page https://plato-scroll.com/s/enquiry-into-plants/; also [Greek text](https://plato-scroll.com/text/enquiry-into-plants-b.txt)
+- [Characters](https://plato-scroll.com/text/characters.txt): R. C. Jebb — page https://plato-scroll.com/s/characters/; also [Greek text](https://plato-scroll.com/text/characters-b.txt)
+- [On Stones](https://plato-scroll.com/text/on-stones.txt): Anonymous (1774) — page https://plato-scroll.com/s/on-stones/; also [Greek text](https://plato-scroll.com/text/on-stones-b.txt)
+- [Treatise on Odours](https://plato-scroll.com/text/treatise-on-odours.txt): Arthur F. Hort — page https://plato-scroll.com/s/treatise-on-odours/
+- [Concerning Weather Signs](https://plato-scroll.com/text/weather-signs.txt): Arthur F. Hort — page https://plato-scroll.com/s/weather-signs/
+- [On Winds](https://plato-scroll.com/text/on-winds.txt): James G. Wood — page https://plato-scroll.com/s/on-winds/
+
+## Aristoxenus
+
+- [The Elements of Harmony](https://plato-scroll.com/text/aristoxenus-harmonics.txt): H. S. Macran (1902) — page https://plato-scroll.com/s/aristoxenus-harmonics/
+
+## Aeschylus
+
+- [The Persians](https://plato-scroll.com/text/aesch-persians.txt): E. D. A. Morshead (1908) — page https://plato-scroll.com/s/aesch-persians/; also [Greek text](https://plato-scroll.com/text/aesch-persians-e.txt)
+- [Seven Against Thebes](https://plato-scroll.com/text/aesch-seven.txt): Herbert Weir Smyth (Loeb Classical Library, 1926) — page https://plato-scroll.com/s/aesch-seven/; also [Greek text](https://plato-scroll.com/text/aesch-seven-e.txt)
+- [The Suppliants](https://plato-scroll.com/text/aesch-suppliants.txt): Herbert Weir Smyth (Loeb Classical Library, 1926) — page https://plato-scroll.com/s/aesch-suppliants/; also [Greek text](https://plato-scroll.com/text/aesch-suppliants-e.txt)
+- [Agamemnon](https://plato-scroll.com/text/aesch-agamemnon.txt): Herbert Weir Smyth (Loeb Classical Library, 1926) — page https://plato-scroll.com/s/aesch-agamemnon/; also [Greek text](https://plato-scroll.com/text/aesch-agamemnon-e.txt)
+- [The Libation Bearers](https://plato-scroll.com/text/aesch-libation.txt): Herbert Weir Smyth (Loeb Classical Library, 1926) — page https://plato-scroll.com/s/aesch-libation/; also [Greek text](https://plato-scroll.com/text/aesch-libation-e.txt)
+- [The Eumenides](https://plato-scroll.com/text/aesch-eumenides.txt): Herbert Weir Smyth (Loeb Classical Library, 1926) — page https://plato-scroll.com/s/aesch-eumenides/; also [Greek text](https://plato-scroll.com/text/aesch-eumenides-e.txt)
+- [Prometheus Bound](https://plato-scroll.com/text/aesch-prometheus.txt): Herbert Weir Smyth (Loeb Classical Library, 1926) — page https://plato-scroll.com/s/aesch-prometheus/; also [Greek text](https://plato-scroll.com/text/aesch-prometheus-e.txt)
+- [Fragments](https://plato-scroll.com/text/aesch-fragments.txt): Herbert Weir Smyth (Loeb Classical Library, 1926) — page https://plato-scroll.com/s/aesch-fragments/; also [Greek text](https://plato-scroll.com/text/aesch-fragments-e.txt)
+
+## Sophocles
+
+- [Ajax](https://plato-scroll.com/text/soph-ajax.txt): Lewis Campbell (1883) — page https://plato-scroll.com/s/soph-ajax/; also [Greek text](https://plato-scroll.com/text/soph-ajax-e.txt)
+- [Antigone](https://plato-scroll.com/text/soph-antigone.txt): F. Storr (Loeb Classical Library, 1912) — page https://plato-scroll.com/s/soph-antigone/; also [Greek text](https://plato-scroll.com/text/soph-antigone-e.txt)
+- [The Women of Trachis](https://plato-scroll.com/text/soph-trachis.txt): Lewis Campbell (1883) — page https://plato-scroll.com/s/soph-trachis/; also [Greek text](https://plato-scroll.com/text/soph-trachis-e.txt)
+- [Oedipus the King](https://plato-scroll.com/text/soph-oedipus-king.txt): F. Storr (Loeb Classical Library, 1912) — page https://plato-scroll.com/s/soph-oedipus-king/; also [Greek text](https://plato-scroll.com/text/soph-oedipus-king-e.txt)
+- [Philoctetes](https://plato-scroll.com/text/soph-philoctetes.txt): Lewis Campbell (1883) — page https://plato-scroll.com/s/soph-philoctetes/; also [Greek text](https://plato-scroll.com/text/soph-philoctetes-e.txt)
+- [Electra](https://plato-scroll.com/text/soph-electra.txt): Lewis Campbell (1883) — page https://plato-scroll.com/s/soph-electra/; also [Greek text](https://plato-scroll.com/text/soph-electra-e.txt)
+- [Oedipus at Colonus](https://plato-scroll.com/text/soph-oedipus-colonus.txt): F. Storr (Loeb Classical Library, 1912) — page https://plato-scroll.com/s/soph-oedipus-colonus/; also [Greek text](https://plato-scroll.com/text/soph-oedipus-colonus-e.txt)
+- [Fragments](https://plato-scroll.com/text/soph-fragments.txt): Arthur S. Hunt and others (1912) — page https://plato-scroll.com/s/soph-fragments/; also [Greek text](https://plato-scroll.com/text/soph-fragments-e.txt)
+
+## Euripides
+
+- [Cyclops](https://plato-scroll.com/text/eur-cyclops.txt): E. P. Coleridge (1891) — page https://plato-scroll.com/s/eur-cyclops/; also [Greek text](https://plato-scroll.com/text/eur-cyclops-e.txt)
+- [Alcestis](https://plato-scroll.com/text/eur-alcestis.txt): E. P. Coleridge (1891) — page https://plato-scroll.com/s/eur-alcestis/; also [Greek text](https://plato-scroll.com/text/eur-alcestis-e.txt)
+- [Medea](https://plato-scroll.com/text/eur-medea.txt): E. P. Coleridge (1891) — page https://plato-scroll.com/s/eur-medea/; also [Greek text](https://plato-scroll.com/text/eur-medea-e.txt)
+- [Heracleidae](https://plato-scroll.com/text/eur-heracleidae.txt): E. P. Coleridge (1891) — page https://plato-scroll.com/s/eur-heracleidae/; also [Greek text](https://plato-scroll.com/text/eur-heracleidae-e.txt)
+- [Hippolytus](https://plato-scroll.com/text/eur-hippolytus.txt): E. P. Coleridge (1891) — page https://plato-scroll.com/s/eur-hippolytus/; also [Greek text](https://plato-scroll.com/text/eur-hippolytus-e.txt)
+- [Andromache](https://plato-scroll.com/text/eur-andromache.txt): E. P. Coleridge (1891) — page https://plato-scroll.com/s/eur-andromache/; also [Greek text](https://plato-scroll.com/text/eur-andromache-e.txt)
+- [Hecuba](https://plato-scroll.com/text/eur-hecuba.txt): E. P. Coleridge (1891), modernised by Perseus — page https://plato-scroll.com/s/eur-hecuba/; also [Greek text](https://plato-scroll.com/text/eur-hecuba-e.txt)
+- [The Suppliants](https://plato-scroll.com/text/eur-suppliants.txt): E. P. Coleridge (1891) — page https://plato-scroll.com/s/eur-suppliants/; also [Greek text](https://plato-scroll.com/text/eur-suppliants-e.txt)
+- [Heracles](https://plato-scroll.com/text/eur-heracles.txt): E. P. Coleridge (1891), modernised by Perseus — page https://plato-scroll.com/s/eur-heracles/; also [Greek text](https://plato-scroll.com/text/eur-heracles-e.txt)
+- [Ion](https://plato-scroll.com/text/eur-ion.txt): E. P. Coleridge (1891) — page https://plato-scroll.com/s/eur-ion/; also [Greek text](https://plato-scroll.com/text/eur-ion-e.txt)
+- [The Trojan Women](https://plato-scroll.com/text/eur-trojan-women.txt): E. P. Coleridge (1891), modernised by Perseus — page https://plato-scroll.com/s/eur-trojan-women/; also [Greek text](https://plato-scroll.com/text/eur-trojan-women-e.txt)
+- [Electra](https://plato-scroll.com/text/eur-electra.txt): E. P. Coleridge (1891), modernised by Perseus — page https://plato-scroll.com/s/eur-electra/; also [Greek text](https://plato-scroll.com/text/eur-electra-e.txt)
+- [Iphigenia among the Tauri](https://plato-scroll.com/text/eur-iphigenia-tauris.txt): E. P. Coleridge (1891), modernised by Perseus — page https://plato-scroll.com/s/eur-iphigenia-tauris/; also [Greek text](https://plato-scroll.com/text/eur-iphigenia-tauris-e.txt)
+- [Helen](https://plato-scroll.com/text/eur-helen.txt): E. P. Coleridge (1891), modernised by Perseus — page https://plato-scroll.com/s/eur-helen/; also [Greek text](https://plato-scroll.com/text/eur-helen-e.txt)
+- [The Phoenician Women](https://plato-scroll.com/text/eur-phoenician-women.txt): E. P. Coleridge (1891), modernised by Perseus — page https://plato-scroll.com/s/eur-phoenician-women/; also [Greek text](https://plato-scroll.com/text/eur-phoenician-women-e.txt)
+- [Orestes](https://plato-scroll.com/text/eur-orestes.txt): E. P. Coleridge (1891), modernised by Perseus — page https://plato-scroll.com/s/eur-orestes/; also [Greek text](https://plato-scroll.com/text/eur-orestes-e.txt)
+- [Bacchae](https://plato-scroll.com/text/eur-bacchae.txt): T. A. Buckley (1850), revised by Perseus — page https://plato-scroll.com/s/eur-bacchae/; also [Greek text](https://plato-scroll.com/text/eur-bacchae-e.txt)
+- [Iphigenia in Aulis](https://plato-scroll.com/text/eur-iphigenia-aulis.txt): E. P. Coleridge (1891), modernised by Perseus — page https://plato-scroll.com/s/eur-iphigenia-aulis/; also [Greek text](https://plato-scroll.com/text/eur-iphigenia-aulis-e.txt)
+- [Rhesus](https://plato-scroll.com/text/eur-rhesus.txt): E. P. Coleridge (1891), modernised by Perseus — page https://plato-scroll.com/s/eur-rhesus/; also [Greek text](https://plato-scroll.com/text/eur-rhesus-e.txt)
+
+## Aristophanes
+
+- [The Acharnians](https://plato-scroll.com/text/arist-acharnians.txt): Anonymous (Athenian Society, 1912) — page https://plato-scroll.com/s/arist-acharnians/; also [Greek text](https://plato-scroll.com/text/arist-acharnians-e.txt)
+- [The Knights](https://plato-scroll.com/text/arist-knights.txt): Anonymous (Athenian Society, 1912) — page https://plato-scroll.com/s/arist-knights/; also [Greek text](https://plato-scroll.com/text/arist-knights-e.txt)
+- [The Clouds](https://plato-scroll.com/text/arist-clouds.txt): Anonymous (Athenian Society, 1912) — page https://plato-scroll.com/s/arist-clouds/; also [Greek text](https://plato-scroll.com/text/arist-clouds-e.txt)
+- [The Wasps](https://plato-scroll.com/text/arist-wasps.txt): Anonymous (Athenian Society, 1912) — page https://plato-scroll.com/s/arist-wasps/; also [Greek text](https://plato-scroll.com/text/arist-wasps-e.txt)
+- [Peace](https://plato-scroll.com/text/arist-peace.txt): Anonymous (Athenian Society, 1912) — page https://plato-scroll.com/s/arist-peace/; also [Greek text](https://plato-scroll.com/text/arist-peace-e.txt)
+- [The Birds](https://plato-scroll.com/text/arist-birds.txt): Anonymous (Athenian Society, 1912) — page https://plato-scroll.com/s/arist-birds/; also [Greek text](https://plato-scroll.com/text/arist-birds-e.txt)
+- [Lysistrata](https://plato-scroll.com/text/arist-lysistrata.txt): Anonymous (Athenian Society, 1912) — page https://plato-scroll.com/s/arist-lysistrata/; also [Greek text](https://plato-scroll.com/text/arist-lysistrata-e.txt)
+- [The Thesmophoriazusae](https://plato-scroll.com/text/arist-thesmophoriazusae.txt): Anonymous (Athenian Society, 1912) — page https://plato-scroll.com/s/arist-thesmophoriazusae/; also [Greek text](https://plato-scroll.com/text/arist-thesmophoriazusae-e.txt)
+- [The Frogs](https://plato-scroll.com/text/arist-frogs.txt): Anonymous (Athenian Society, 1912) — page https://plato-scroll.com/s/arist-frogs/; also [Greek text](https://plato-scroll.com/text/arist-frogs-e.txt)
+- [The Ecclesiazusae](https://plato-scroll.com/text/arist-ecclesiazusae.txt): Anonymous (Athenian Society, 1912) — page https://plato-scroll.com/s/arist-ecclesiazusae/; also [Greek text](https://plato-scroll.com/text/arist-ecclesiazusae-e.txt)
+- [Plutus](https://plato-scroll.com/text/arist-plutus.txt): Anonymous (Athenian Society, 1912) — page https://plato-scroll.com/s/arist-plutus/; also [Greek text](https://plato-scroll.com/text/arist-plutus-e.txt)
+
+## Ibycus
+
+- [The Fragments of Ibycus](https://plato-scroll.com/text/ibycus-fragments.txt): J. M. Edmonds (Loeb Classical Library, 1922) — page https://plato-scroll.com/s/ibycus-fragments/; also [Greek text](https://plato-scroll.com/text/ibycus-fragments-e.txt)
+
+## Anacreon
+
+- [The Fragments of Anacreon](https://plato-scroll.com/text/anacreon-fragments.txt): J. M. Edmonds (Loeb Classical Library, 1924) — page https://plato-scroll.com/s/anacreon-fragments/; also [Greek text](https://plato-scroll.com/text/anacreon-fragments-e.txt)
+- [The Anacreontea](https://plato-scroll.com/text/anacreontea.txt): J. M. Edmonds (Loeb Classical Library, 1931) — page https://plato-scroll.com/s/anacreontea/; also [Thomas Moore (1800)](https://plato-scroll.com/text/anacreontea-b.txt); [Thomas Bourne (1844)](https://plato-scroll.com/text/anacreontea-c.txt)
+
+## Archilochus
+
+- [The Fragments of Archilochus](https://plato-scroll.com/text/archilochus-fragments.txt): J. M. Edmonds (Loeb Classical Library, 1931) — page https://plato-scroll.com/s/archilochus-fragments/; also [Greek text](https://plato-scroll.com/text/archilochus-fragments-e.txt)
+
+## Simonides
+
+- [The Fragments of Simonides](https://plato-scroll.com/text/simonides-fragments.txt): J. M. Edmonds (Loeb Classical Library, 1924) — page https://plato-scroll.com/s/simonides-fragments/; also [Greek text](https://plato-scroll.com/text/simonides-fragments-e.txt)
+
+## Pindar
+
+- [The Extant Odes](https://plato-scroll.com/text/pindar-odes.txt): Ernest Myers (1874) — page https://plato-scroll.com/s/pindar-odes/; also [Greek text](https://plato-scroll.com/text/pindar-odes-e.txt)
+
+## Ancient Egypt
+
+- [The Book of the Dead](https://plato-scroll.com/text/book-of-the-dead.txt): P. Le Page Renouf and Édouard Naville (1904) — page https://plato-scroll.com/s/book-of-the-dead/
+
+## The Vedas
+
+
+## Norse Sagas
+
+
+## Snorri Sturluson
+
+
+## The Upanishads
+
+
+## Al-Farabi
+
+- [The Virtuous City](https://plato-scroll.com/text/farabi-virtuous-city.txt): Claude AI — page https://plato-scroll.com/s/farabi-virtuous-city/; also [Arabic text](https://plato-scroll.com/text/farabi-virtuous-city-b.txt)
+
+## Pico della Mirandola
+
+- [A Platonick Discourse upon Love](https://plato-scroll.com/text/pico-platonick-discourse.txt): Thomas Stanley — page https://plato-scroll.com/s/pico-platonick-discourse/
+
+## Synesius
+
+- [Essays and Hymns](https://plato-scroll.com/text/synesius-essays-hymns.txt): Augustine FitzGerald — page https://plato-scroll.com/s/synesius-essays-hymns/
+
+## Zeno of Citium
+
+- [Fragments and Sayings](https://plato-scroll.com/text/zeno-fragments.txt): Claude AI — page https://plato-scroll.com/s/zeno-fragments/; also [Greek text](https://plato-scroll.com/text/zeno-fragments-e.txt)
+
+## Cleanthes
+
+- [Fragments, Hymn to Zeus and Sayings](https://plato-scroll.com/text/cleanthes-fragments.txt): Claude AI — page https://plato-scroll.com/s/cleanthes-fragments/; also [Greek text](https://plato-scroll.com/text/cleanthes-fragments-e.txt)
+
+## The Scrolls (sister libraries)
+Four sister libraries built on the same reader. Each work has a plain page with its description and opening text:
+
+### Eastern Scroll — https://plato-scroll.com/scrolls/eastern/
+- [Rigveda](https://plato-scroll.com/scrolls/eastern/s/rigveda/) — The Vedas
+- [Atharvaveda](https://plato-scroll.com/scrolls/eastern/s/atharvaveda/) — The Vedas
+- [Samaveda](https://plato-scroll.com/scrolls/eastern/s/samaveda/) — The Vedas
+- [Yajurveda (Black)](https://plato-scroll.com/scrolls/eastern/s/yajurveda-black/) — The Vedas
+- [Yajurveda (White)](https://plato-scroll.com/scrolls/eastern/s/yajurveda-white/) — The Vedas
+- [Khāndogya Upanishad](https://plato-scroll.com/scrolls/eastern/s/upan-khandogya/) — The Upanishads
+- [Kena Upanishad](https://plato-scroll.com/scrolls/eastern/s/upan-kena/) — The Upanishads
+- [Aitareya Āranyaka](https://plato-scroll.com/scrolls/eastern/s/upan-aitareya/) — The Upanishads
+- [Kaushītaki Upanishad](https://plato-scroll.com/scrolls/eastern/s/upan-kaushitaki/) — The Upanishads
+- [Īśā Upanishad](https://plato-scroll.com/scrolls/eastern/s/upan-isa/) — The Upanishads
+- [Katha Upanishad](https://plato-scroll.com/scrolls/eastern/s/upan-katha/) — The Upanishads
+- [Mundaka Upanishad](https://plato-scroll.com/scrolls/eastern/s/upan-mundaka/) — The Upanishads
+- [Taittirīya Upanishad](https://plato-scroll.com/scrolls/eastern/s/upan-taittiriya/) — The Upanishads
+- [Brihadāranyaka Upanishad](https://plato-scroll.com/scrolls/eastern/s/upan-brihadaranyaka/) — The Upanishads
+- [Śvetāśvatara Upanishad](https://plato-scroll.com/scrolls/eastern/s/upan-svetasvatara/) — The Upanishads
+- [Praśna Upanishad](https://plato-scroll.com/scrolls/eastern/s/upan-prasna/) — The Upanishads
+- [Maitrāyana Upanishad](https://plato-scroll.com/scrolls/eastern/s/upan-maitrayana/) — The Upanishads
+- [Ramayana](https://plato-scroll.com/scrolls/eastern/s/ramayana/) — Valmiki
+- [Mahabharata 1 · Adi Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-01/) — Vyasa
+- [Mahabharata 2 · Sabha Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-02/) — Vyasa
+- [Mahabharata 3 · Vana Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-03/) — Vyasa
+- [Mahabharata 4 · Virata Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-04/) — Vyasa
+- [Mahabharata 5 · Udyoga Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-05/) — Vyasa
+- [Mahabharata 6 · Bhishma Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-06/) — Vyasa
+- [Mahabharata 7 · Drona Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-07/) — Vyasa
+- [Mahabharata 8 · Karna Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-08/) — Vyasa
+- [Mahabharata 9 · Shalya Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-09/) — Vyasa
+- [Mahabharata 10 · Sauptika Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-10/) — Vyasa
+- [Mahabharata 11 · Stri Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-11/) — Vyasa
+- [Mahabharata 12 · Santi Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-12/) — Vyasa
+- [Mahabharata 13 · Anusasana Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-13/) — Vyasa
+- [Mahabharata 14 · Aswamedha Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-14/) — Vyasa
+- [Mahabharata 15 · Asramavasika Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-15/) — Vyasa
+- [Mahabharata 16 · Mausala Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-16/) — Vyasa
+- [Mahabharata 17 · Mahaprasthanika Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-17/) — Vyasa
+- [Mahabharata 18 · Svargarohanika Parva](https://plato-scroll.com/scrolls/eastern/s/mbh-18/) — Vyasa
+- [Buddhacharita](https://plato-scroll.com/scrolls/eastern/s/buddhacharita/) — Asvaghosa
+- [Kiratarjuniya](https://plato-scroll.com/scrolls/eastern/s/kiratarjuniya/) — Bharavi
+- [Bhattikavya, Canto I](https://plato-scroll.com/scrolls/eastern/s/bhattikavya/) — Bhatti
+- [The Dhammapada](https://plato-scroll.com/scrolls/eastern/s/dhammapada/) — The Buddha
+- [Vinaya Texts](https://plato-scroll.com/scrolls/eastern/s/vinaya-texts/) — The Buddha
+- [The Sutta Nipata](https://plato-scroll.com/scrolls/eastern/s/sutta-nipata/) — The Buddha
+- [Buddhist Suttas](https://plato-scroll.com/scrolls/eastern/s/buddhist-suttas/) — The Buddha
+- [The Questions of King Milinda](https://plato-scroll.com/scrolls/eastern/s/milindapanha/) — The Buddha
+- [Dialogues of the Buddha (Dīgha Nikāya)](https://plato-scroll.com/scrolls/eastern/s/digha-nikaya/) — The Buddha
+- [The Udāna](https://plato-scroll.com/scrolls/eastern/s/udana/) — The Buddha
+- [Dhammasangani](https://plato-scroll.com/scrolls/eastern/s/dhammasangani/) — The Buddha
+- [Tao Te Ching](https://plato-scroll.com/scrolls/eastern/s/tao-te-ching/) — Laozi
+- [Tao Te Ching (Chalmers)](https://plato-scroll.com/scrolls/eastern/s/tao-te-ching-chalmers/) — Laozi
+- [The Art of War](https://plato-scroll.com/scrolls/eastern/s/art-of-war/) — Sun Tzu
+- [The Book of War (Calthrop)](https://plato-scroll.com/scrolls/eastern/s/art-of-war-calthrop/) — Sun Tzu
+- [The Sayings of Wutzu](https://plato-scroll.com/scrolls/eastern/s/wutzu-sayings/) — Wu Tzu
+- [The Bijak](https://plato-scroll.com/scrolls/eastern/s/kabir-bijak/) — Kabir
+- [Songs of Kabir](https://plato-scroll.com/scrolls/eastern/s/kabir-songs/) — Kabir
+- [The Analects](https://plato-scroll.com/scrolls/eastern/s/analects/) — Confucius
+- [The Great Learning](https://plato-scroll.com/scrolls/eastern/s/great-learning/) — Confucius
+- [The Doctrine of the Mean](https://plato-scroll.com/scrolls/eastern/s/doctrine-of-the-mean/) — Confucius
+- [The Classic of Filial Piety](https://plato-scroll.com/scrolls/eastern/s/hsiao-king/) — Confucius
+- [The Book of Odes](https://plato-scroll.com/scrolls/eastern/s/shi-king/) — Confucius
+- [The Book of Changes](https://plato-scroll.com/scrolls/eastern/s/yi-king/) — Confucius
+- [The Sayings of Mencius](https://plato-scroll.com/scrolls/eastern/s/mencius/) — Mencius
+- [Kojiki](https://plato-scroll.com/scrolls/eastern/s/kojiki/) — Ō no Yasumaro
+- [The Tale of Genji, Part I](https://plato-scroll.com/scrolls/eastern/s/genji-1/) — Murasaki Shikibu
+- [The Tale of Genji, Part II: The Sacred Tree](https://plato-scroll.com/scrolls/eastern/s/genji-2/) — Murasaki Shikibu
+- [The Tale of Genji, Part III: A Wreath of Cloud](https://plato-scroll.com/scrolls/eastern/s/genji-3/) — Murasaki Shikibu
+- [The Tale of Genji, Part IV: Blue Trousers](https://plato-scroll.com/scrolls/eastern/s/genji-4/) — Murasaki Shikibu
+- [A Hundred Verses from Old Japan](https://plato-scroll.com/scrolls/eastern/s/hyakunin-isshu/) — Fujiwara no Teika
+- [The Nō Plays of Japan](https://plato-scroll.com/scrolls/eastern/s/noh-plays/) — Nō Theatre
+- [The Book of Tea](https://plato-scroll.com/scrolls/eastern/s/book-of-tea/) — Okakura Kakuzō
+- [Bushido: The Soul of Japan](https://plato-scroll.com/scrolls/eastern/s/bushido/) — Nitobe Inazō
+- [The Cloud Dream of the Nine](https://plato-scroll.com/scrolls/eastern/s/cloud-dream/) — Kim Man-jung
+- [Korean Folk Tales: Imps, Ghosts and Fairies](https://plato-scroll.com/scrolls/eastern/s/korean-folk-tales/) — Im Bang & Yi Ryuk
+- [Korean Tales](https://plato-scroll.com/scrolls/eastern/s/korean-tales/) — Korean Tales
+
+### Northern Scroll — https://plato-scroll.com/scrolls/northern/
+- [Heimskringla](https://plato-scroll.com/scrolls/northern/s/norse-heimskringla/) — Snorri Sturluson
+- [Egil’s saga](https://plato-scroll.com/scrolls/northern/s/norse-egils-saga/) — Snorri Sturluson
+- [Sverris saga](https://plato-scroll.com/scrolls/northern/s/norse-sverris-saga/) — Norse Sagas
+- [The Saga of Haakon Haakonarson](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-haakon-haakonarson/) — Norse Sagas
+- [Orkneyinga saga](https://plato-scroll.com/scrolls/northern/s/norse-orkneyinga-saga/) — Norse Sagas
+- [The Story of the Banded Men](https://plato-scroll.com/scrolls/northern/s/norse-the-story-of-the-banded-men/) — Norse Sagas
+- [The Saga of Erik the Red](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-erik-the-red/) — Norse Sagas
+- [The Saga of the Ere-Dwellers](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-the-ere-dwellers/) — Norse Sagas
+- [Færeyinga saga](https://plato-scroll.com/scrolls/northern/s/norse-faereyinga-saga/) — Norse Sagas
+- [Gísla saga](https://plato-scroll.com/scrolls/northern/s/norse-gisla-saga/) — Norse Sagas
+- [Grettis saga](https://plato-scroll.com/scrolls/northern/s/norse-grettis-saga/) — Norse Sagas
+- [The Saga of Gunnlaug the Worm-Tongue and Rafn the Skald](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-gunnlaug-the-worm-tongue-and-rafn-th/) — Norse Sagas
+- [The Saga of Howard the Halt](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-howard-the-halt/) — Norse Sagas
+- [The Saga of the Heath Slayings](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-the-heath-slayings/) — Norse Sagas
+- [The Saga of Hrafnkell, Frey’s Priest](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-hrafnkell-freys-priest/) — Norse Sagas
+- [The Saga of Hen-Thorir](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-hen-thorir/) — Norse Sagas
+- [The Saga of Cormac the Skald](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-cormac-the-skald/) — Norse Sagas
+- [Laurentius saga](https://plato-scroll.com/scrolls/northern/s/norse-laurentius-saga/) — Norse Sagas
+- [Laxdæla saga](https://plato-scroll.com/scrolls/northern/s/norse-laxdaela-saga/) — Norse Sagas
+- [Njáls saga](https://plato-scroll.com/scrolls/northern/s/norse-njals-saga/) — Norse Sagas
+- [The Saga of Viga-Glum](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-viga-glum/) — Norse Sagas
+- [The Saga of Viglund the Fair](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-viglund-the-fair/) — Norse Sagas
+- [Fridthjof’s saga](https://plato-scroll.com/scrolls/northern/s/norse-fridthjofs-saga/) — Norse Sagas
+- [The Saga of Hervör and Heidrek](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-hervor-and-heidrek/) — Norse Sagas
+- [Volsunga saga](https://plato-scroll.com/scrolls/northern/s/norse-volsunga-saga/) — Norse Sagas
+- [The Saga of Dietrich of Bern](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-dietrich-of-bern/) — Norse Sagas
+- [The Saga of Thorstein, Viking’s Son](https://plato-scroll.com/scrolls/northern/s/norse-the-saga-of-thorstein-vikings-son/) — Norse Sagas
+- [The Story of Norna-Gest](https://plato-scroll.com/scrolls/northern/s/norse-the-story-of-norna-gest/) — Norse Sagas
+- [The Tháttur of Sörli](https://plato-scroll.com/scrolls/northern/s/norse-the-thattur-of-sorli/) — Norse Sagas
+- [Hunger-waker](https://plato-scroll.com/scrolls/northern/s/norse-hunger-waker/) — Norse Sagas
+- [Saga of Saint Thorlak](https://plato-scroll.com/scrolls/northern/s/norse-saga-of-saint-thorlak/) — Norse Sagas
+- [Saga of Bishop Paul](https://plato-scroll.com/scrolls/northern/s/norse-saga-of-bishop-paul/) — Norse Sagas
+- [Saga of John of Holar](https://plato-scroll.com/scrolls/northern/s/norse-saga-of-john-of-holar/) — Norse Sagas
+- [The Consolation of Philosophy](https://plato-scroll.com/scrolls/northern/s/boethius-consolation/) — Boethius
+- [The Theological Tractates](https://plato-scroll.com/scrolls/northern/s/boethius-tractates/) — Boethius
+- [On the Heavenly Hierarchy](https://plato-scroll.com/scrolls/northern/s/dionysius-celestial-hierarchy/) — Pseudo-Dionysius
+- [On the Ecclesiastical Hierarchy](https://plato-scroll.com/scrolls/northern/s/dionysius-ecclesiastical-hierarchy/) — Pseudo-Dionysius
+- [On Divine Names](https://plato-scroll.com/scrolls/northern/s/dionysius-divine-names/) — Pseudo-Dionysius
+- [On Mystic Theology](https://plato-scroll.com/scrolls/northern/s/dionysius-mystic-theology/) — Pseudo-Dionysius
+- [The Letters](https://plato-scroll.com/scrolls/northern/s/dionysius-letters/) — Pseudo-Dionysius
+- [Exposition of the Chaldean Oracles](https://plato-scroll.com/scrolls/northern/s/plethon-chaldean-oracles/) — Plethon
+- [Hymns](https://plato-scroll.com/scrolls/northern/s/plethon-hymns/) — Plethon
+- [On Love](https://plato-scroll.com/scrolls/northern/s/ficino-de-amore/) — Marsilio Ficino
+- [A Platonick Discourse upon Love](https://plato-scroll.com/scrolls/northern/s/pico-platonick-discourse/) — Pico della Mirandola
+- [Occult Philosophy — Book One](https://plato-scroll.com/scrolls/northern/s/agrippa-occult-1/) — Cornelius Agrippa
+- [Occult Philosophy — Book Two](https://plato-scroll.com/scrolls/northern/s/agrippa-occult-2/) — Cornelius Agrippa
+- [Occult Philosophy — Book Three](https://plato-scroll.com/scrolls/northern/s/agrippa-occult-3/) — Cornelius Agrippa
+- [On the Infinite Universe and Worlds](https://plato-scroll.com/scrolls/northern/s/bruno-infinite-universe/) — Giordano Bruno
+- [The Poetic Edda](https://plato-scroll.com/scrolls/northern/s/poetic-edda/) — The Elder Edda
+- [The Prose Edda](https://plato-scroll.com/scrolls/northern/s/prose-edda/) — Snorri Sturluson
+- [Beowulf](https://plato-scroll.com/scrolls/northern/s/beowulf/) — The Beowulf Poet
+- [The Kalevala](https://plato-scroll.com/scrolls/northern/s/kalevala/) — Elias Lönnrot
+- [The Nibelungenlied](https://plato-scroll.com/scrolls/northern/s/nibelungenlied/) — The Nibelungenlied Poet
+- [The Mabinogion](https://plato-scroll.com/scrolls/northern/s/mabinogion/) — The Welsh Bards
+- [Gods and Fighting Men](https://plato-scroll.com/scrolls/northern/s/gods-and-fighting-men/) — Lady Gregory
+- [The Song of Roland](https://plato-scroll.com/scrolls/northern/s/song-of-roland/) — Turold
+- [Sir Gawain and the Green Knight](https://plato-scroll.com/scrolls/northern/s/sir-gawain/) — The Gawain Poet
+- [Le Morte d’Arthur, Volume I](https://plato-scroll.com/scrolls/northern/s/morte-darthur-1/) — Sir Thomas Malory
+- [Le Morte d’Arthur, Volume II](https://plato-scroll.com/scrolls/northern/s/morte-darthur-2/) — Sir Thomas Malory
+- [The Divine Comedy](https://plato-scroll.com/scrolls/northern/s/divine-comedy/) — Dante Alighieri
+- [Four Arthurian Romances](https://plato-scroll.com/scrolls/northern/s/chretien-arthurian-romances/) — Chrétien de Troyes
+- [The Romance of Tristan and Iseult](https://plato-scroll.com/scrolls/northern/s/tristan-and-iseult/) — Joseph Bédier
+- [The Lays of Marie de France](https://plato-scroll.com/scrolls/northern/s/marie-de-france-lays/) — Marie de France
+- [Parzival, Volume I](https://plato-scroll.com/scrolls/northern/s/parzival-1/) — Wolfram von Eschenbach
+- [Parzival, Volume II](https://plato-scroll.com/scrolls/northern/s/parzival-2/) — Wolfram von Eschenbach
+- [The Anglo-Saxon Chronicle](https://plato-scroll.com/scrolls/northern/s/anglo-saxon-chronicle/) — The English Chroniclers
+- [The Ecclesiastical History of the English People](https://plato-scroll.com/scrolls/northern/s/bede-ecclesiastical-history/) — The Venerable Bede
+- [The Imitation of Christ](https://plato-scroll.com/scrolls/northern/s/imitation-of-christ/) — Thomas à Kempis
+- [Revelations of Divine Love](https://plato-scroll.com/scrolls/northern/s/julian-revelations/) — Julian of Norwich
+- [The Cathedral Builders](https://plato-scroll.com/scrolls/northern/s/scott-cathedral-builders/) — Leader Scott
+- [The History of the Knights Templars](https://plato-scroll.com/scrolls/northern/s/addison-knights-templars/) — Charles G. Addison
+- [Mysteries of the Rosie Cross](https://plato-scroll.com/scrolls/northern/s/mysteries-of-the-rosie-cross/) — The Rosicrucians
+- [A New Light of Alchymie](https://plato-scroll.com/scrolls/northern/s/sendivogius-new-light-of-alchymie/) — Michael Sendivogius
+- [Of the Nature of Things](https://plato-scroll.com/scrolls/northern/s/paracelsus-nature-of-things/) — Paracelsus
+- [Alchemy: Ancient and Modern](https://plato-scroll.com/scrolls/northern/s/redgrove-alchemy-ancient-and-modern/) — H. Stanley Redgrove
+- [The Story of Alchemy and the Beginnings of Chemistry](https://plato-scroll.com/scrolls/northern/s/muir-story-of-alchemy/) — M. M. Pattison Muir
+- [Hidden Symbolism of Alchemy and the Occult Arts](https://plato-scroll.com/scrolls/northern/s/silberer-hidden-symbolism/) — Herbert Silberer
+- [The History of Magic](https://plato-scroll.com/scrolls/northern/s/levi-history-of-magic/) — Éliphas Lévi
+- [The Lesser Key of Solomon: Goetia](https://plato-scroll.com/scrolls/northern/s/goetia-lesser-key-of-solomon/) — The Lesser Key of Solomon
+- [The Kabbalah: Its Doctrines, Development and Literature](https://plato-scroll.com/scrolls/northern/s/ginsburg-kabbalah/) — Christian D. Ginsburg
+- [The Illustrated Key to the Tarot](https://plato-scroll.com/scrolls/northern/s/waite-key-to-the-tarot/) — A. E. Waite
+- [Lives of Alchemystical Philosophers](https://plato-scroll.com/scrolls/northern/s/waite-lives-of-alchemystical-philosophers/) — A. E. Waite
+- [Lives of the Necromancers](https://plato-scroll.com/scrolls/northern/s/godwin-lives-of-the-necromancers/) — William Godwin
+- [The Place of Magic in the Intellectual History of Europe](https://plato-scroll.com/scrolls/northern/s/thorndike-place-of-magic/) — Lynn Thorndike
+- [The Private Diary of Dr. John Dee](https://plato-scroll.com/scrolls/northern/s/dee-private-diary/) — John Dee
+- [History of His Life and Times](https://plato-scroll.com/scrolls/northern/s/lilly-life-and-times/) — William Lilly
+- [Astrology: How to Make and Read Your Own Horoscope](https://plato-scroll.com/scrolls/northern/s/sepharial-astrology/) — Sepharial
+- [The Complete Herbal](https://plato-scroll.com/scrolls/northern/s/culpeper-complete-herbal/) — Nicholas Culpeper
+- [The Discoverie of Witchcraft](https://plato-scroll.com/scrolls/northern/s/scot-discoverie-of-witchcraft/) — Reginald Scot
+- [Letters on Demonology and Witchcraft](https://plato-scroll.com/scrolls/northern/s/scott-demonology-and-witchcraft/) — Sir Walter Scott
+- [The History of Witchcraft and Demonology](https://plato-scroll.com/scrolls/northern/s/summers-history-of-witchcraft/) — Montague Summers
+- [Isis Unveiled, Volume I: Science](https://plato-scroll.com/scrolls/northern/s/blavatsky-isis-unveiled-1/) — H. P. Blavatsky
+- [Isis Unveiled, Volume II: Theology](https://plato-scroll.com/scrolls/northern/s/blavatsky-isis-unveiled-2/) — H. P. Blavatsky
+- [The Secret Doctrine, Volume I: Cosmogenesis](https://plato-scroll.com/scrolls/northern/s/blavatsky-secret-doctrine-1/) — H. P. Blavatsky
+- [The Secret Doctrine, Volume II: Anthropogenesis](https://plato-scroll.com/scrolls/northern/s/blavatsky-secret-doctrine-2/) — H. P. Blavatsky
+- [The Secret Doctrine, Volume III](https://plato-scroll.com/scrolls/northern/s/blavatsky-secret-doctrine-3/) — H. P. Blavatsky
+- [The Key to Theosophy](https://plato-scroll.com/scrolls/northern/s/blavatsky-key-to-theosophy/) — H. P. Blavatsky
+- [An Outline of Occult Science](https://plato-scroll.com/scrolls/northern/s/steiner-outline-of-occult-science/) — Rudolf Steiner
+- [Mystics of the Renaissance](https://plato-scroll.com/scrolls/northern/s/steiner-mystics-of-the-renaissance/) — Rudolf Steiner
+
+### Crescent Scroll — https://plato-scroll.com/scrolls/crescent/
+- [Yasna](https://plato-scroll.com/scrolls/crescent/s/yasna/) — Zoroaster
+- [Vendidad](https://plato-scroll.com/scrolls/crescent/s/vendidad/) — Zoroaster
+- [Visperad](https://plato-scroll.com/scrolls/crescent/s/visperad/) — Zoroaster
+- [Khordeh Avesta](https://plato-scroll.com/scrolls/crescent/s/khordeh-avesta/) — Zoroaster
+- [Antiquities of the Jews (Books I–IV)](https://plato-scroll.com/scrolls/crescent/s/josephus-antiquities-1/) — Josephus
+- [Antiquities of the Jews (Books V–VII)](https://plato-scroll.com/scrolls/crescent/s/josephus-antiquities-2/) — Josephus
+- [Antiquities of the Jews (Books VIII–XI)](https://plato-scroll.com/scrolls/crescent/s/josephus-antiquities-3/) — Josephus
+- [Antiquities of the Jews (Books XII–XIV)](https://plato-scroll.com/scrolls/crescent/s/josephus-antiquities-4/) — Josephus
+- [Antiquities of the Jews (Books XV–XVII)](https://plato-scroll.com/scrolls/crescent/s/josephus-antiquities-5/) — Josephus
+- [Antiquities of the Jews (Books XVIII–XX)](https://plato-scroll.com/scrolls/crescent/s/josephus-antiquities-6/) — Josephus
+- [The Wars of the Jews (Books I–II)](https://plato-scroll.com/scrolls/crescent/s/josephus-war-1/) — Josephus
+- [The Wars of the Jews (Books III–IV)](https://plato-scroll.com/scrolls/crescent/s/josephus-war-2/) — Josephus
+- [The Wars of the Jews (Books V–VII)](https://plato-scroll.com/scrolls/crescent/s/josephus-war-3/) — Josephus
+- [The Life of Flavius Josephus](https://plato-scroll.com/scrolls/crescent/s/josephus-life/) — Josephus
+- [Against Apion](https://plato-scroll.com/scrolls/crescent/s/josephus-against-apion/) — Josephus
+- [The Book of Sindibad (Persian version)](https://plato-scroll.com/scrolls/crescent/s/sindibad-persian/) — The Book of Sindibad
+- [The Book of Sindibad (Arabic version)](https://plato-scroll.com/scrolls/crescent/s/sindibad-arabic/) — The Book of Sindibad
+- [The Epic of Izdubar (Gilgamesh)](https://plato-scroll.com/scrolls/crescent/s/izdubar-epic/) — Ancient Babylon
+- [Tablets and Cuneiform Inscriptions](https://plato-scroll.com/scrolls/crescent/s/babylonian-tablets/) — Ancient Babylon
+- [The Seven Tablets of Creation](https://plato-scroll.com/scrolls/crescent/s/budge-creation-tablets/) — Ancient Babylon
+- [The Babylonian Story of the Deluge](https://plato-scroll.com/scrolls/crescent/s/budge-deluge/) — Ancient Babylon
+- [The Code of Hammurabi](https://plato-scroll.com/scrolls/crescent/s/code-of-hammurabi/) — Hammurabi
+- [The Tell el-Amarna Letters](https://plato-scroll.com/scrolls/crescent/s/amarna-letters/) — The Amarna Archive
+- [The Shahnameh (The Book of Kings)](https://plato-scroll.com/scrolls/crescent/s/shahnameh/) — Ferdowsi
+- [The Rubaiyat of Omar Khayyam](https://plato-scroll.com/scrolls/crescent/s/rubaiyat-fitzgerald/) — Omar Khayyam
+- [Poems from the Divan of Hafiz](https://plato-scroll.com/scrolls/crescent/s/hafiz-divan/) — Hafiz
+- [The Mesnevi (Book I)](https://plato-scroll.com/scrolls/crescent/s/rumi-mesnevi/) — Rumi
+- [The Gulistan (The Rose Garden)](https://plato-scroll.com/scrolls/crescent/s/saadi-gulistan/) — Saadi
+- [The Qur’an](https://plato-scroll.com/scrolls/crescent/s/quran-rodwell/) — The Qur’an
+- [The Arabian Nights Entertainments](https://plato-scroll.com/scrolls/crescent/s/arabian-nights/) — The Thousand and One Nights
+- [The Old Testament](https://plato-scroll.com/scrolls/crescent/s/bible-kjv-ot/) — The Bible
+- [The New Testament](https://plato-scroll.com/scrolls/crescent/s/bible-kjv-nt/) — The Bible
+- [The Apocrypha](https://plato-scroll.com/scrolls/crescent/s/apocrypha-kjv/) — The Apocrypha
+- [The Book of Enoch](https://plato-scroll.com/scrolls/crescent/s/book-of-enoch/) — Enoch
+- [Pistis Sophia](https://plato-scroll.com/scrolls/crescent/s/pistis-sophia/) — The Gnostics
+- [Hebraic Literature: Talmud, Midrash and Kabbala](https://plato-scroll.com/scrolls/crescent/s/hebraic-literature/) — The Rabbis
+- [The Apocryphal New Testament](https://plato-scroll.com/scrolls/crescent/s/apocryphal-new-testament/) — The Apocryphal New Testament
+- [The First Book of Adam and Eve](https://plato-scroll.com/scrolls/crescent/s/adam-and-eve-1/) — Adam and Eve
+- [The Gnostic Crucifixion](https://plato-scroll.com/scrolls/crescent/s/mead-gnostic-crucifixion/) — The Gnostics
+- [The Legends of the Jews, Volume I](https://plato-scroll.com/scrolls/crescent/s/ginzberg-legends-1/) — Louis Ginzberg
+- [The Legends of the Jews, Volume II](https://plato-scroll.com/scrolls/crescent/s/ginzberg-legends-2/) — Louis Ginzberg
+- [The Legends of the Jews, Volume III](https://plato-scroll.com/scrolls/crescent/s/ginzberg-legends-3/) — Louis Ginzberg
+- [The Legends of the Jews, Volume IV](https://plato-scroll.com/scrolls/crescent/s/ginzberg-legends-4/) — Louis Ginzberg
+
+### Liberty Scroll — https://plato-scroll.com/scrolls/liberty/
+- [The Charters of Freedom](https://plato-scroll.com/scrolls/liberty/s/charters-of-freedom/) — The Founding Documents
+- [Of Plymouth Plantation](https://plato-scroll.com/scrolls/liberty/s/bradford-plymouth/) — William Bradford
+- [The Generall Historie of Virginia (Books I–IV)](https://plato-scroll.com/scrolls/liberty/s/john-smith-generall-historie/) — John Smith
+- [The Captivity and Restoration of Mary Rowlandson](https://plato-scroll.com/scrolls/liberty/s/rowlandson-captivity/) — Mary Rowlandson
+- [Letters from an American Farmer](https://plato-scroll.com/scrolls/liberty/s/crevecoeur-american-farmer/) — J. Hector St. John de Crèvecoeur
+- [Poems on Various Subjects](https://plato-scroll.com/scrolls/liberty/s/wheatley-poems/) — Phillis Wheatley
+- [The Autobiography of Benjamin Franklin](https://plato-scroll.com/scrolls/liberty/s/franklin-autobiography/) — Benjamin Franklin
+- [Common Sense](https://plato-scroll.com/scrolls/liberty/s/paine-common-sense/) — Thomas Paine
+- [The American Crisis](https://plato-scroll.com/scrolls/liberty/s/paine-american-crisis/) — Thomas Paine
+- [Letters of John and Abigail Adams](https://plato-scroll.com/scrolls/liberty/s/adams-familiar-letters/) — John and Abigail Adams
+- [The Federalist Papers](https://plato-scroll.com/scrolls/liberty/s/federalist-papers/) — Hamilton, Madison and Jay
+- [The Autobiography of Thomas Jefferson](https://plato-scroll.com/scrolls/liberty/s/jefferson-autobiography/) — Thomas Jefferson
+- [The Inaugural Addresses of the Presidents](https://plato-scroll.com/scrolls/liberty/s/inaugural-addresses/) — The Presidents
+- [Speeches and Letters of Abraham Lincoln](https://plato-scroll.com/scrolls/liberty/s/lincoln-speeches-letters/) — Abraham Lincoln
+- [The Journals of Lewis and Clark](https://plato-scroll.com/scrolls/liberty/s/lewis-clark-journals/) — Lewis and Clark
+- [Democracy in America, Volume I](https://plato-scroll.com/scrolls/liberty/s/tocqueville-democracy-1/) — Alexis de Tocqueville
+- [Democracy in America, Volume II](https://plato-scroll.com/scrolls/liberty/s/tocqueville-democracy-2/) — Alexis de Tocqueville
+- [The Oregon Trail](https://plato-scroll.com/scrolls/liberty/s/parkman-oregon-trail/) — Francis Parkman
+- [The Frontier in American History](https://plato-scroll.com/scrolls/liberty/s/turner-frontier/) — Frederick Jackson Turner
+- [Narrative of the Life of Frederick Douglass](https://plato-scroll.com/scrolls/liberty/s/douglass-narrative/) — Frederick Douglass
+- [Incidents in the Life of a Slave Girl](https://plato-scroll.com/scrolls/liberty/s/jacobs-incidents/) — Harriet Jacobs
+- [Twelve Years a Slave](https://plato-scroll.com/scrolls/liberty/s/northup-twelve-years/) — Solomon Northup
+- [Narrative of Sojourner Truth](https://plato-scroll.com/scrolls/liberty/s/sojourner-truth/) — Sojourner Truth
+- [Personal Memoirs of U. S. Grant](https://plato-scroll.com/scrolls/liberty/s/grant-memoirs/) — Ulysses S. Grant
+- [On the Duty of Civil Disobedience](https://plato-scroll.com/scrolls/liberty/s/thoreau-civil-disobedience/) — Henry David Thoreau
+- [History of Woman Suffrage, Volume I](https://plato-scroll.com/scrolls/liberty/s/history-woman-suffrage-1/) — Stanton, Anthony and Gage
+- [Up from Slavery](https://plato-scroll.com/scrolls/liberty/s/washington-up-from-slavery/) — Booker T. Washington
+- [The Souls of Black Folk](https://plato-scroll.com/scrolls/liberty/s/du-bois-souls/) — W. E. B. Du Bois
+- [How the Other Half Lives](https://plato-scroll.com/scrolls/liberty/s/riis-other-half/) — Jacob A. Riis
+- [Twenty Years at Hull-House](https://plato-scroll.com/scrolls/liberty/s/addams-hull-house/) — Jane Addams
+- [Theodore Roosevelt: An Autobiography](https://plato-scroll.com/scrolls/liberty/s/roosevelt-autobiography/) — Theodore Roosevelt
+- [Farewell Address](https://plato-scroll.com/scrolls/liberty/s/washington-farewell-address/) — George Washington
+- [Morals and Dogma](https://plato-scroll.com/scrolls/liberty/s/pike-morals-and-dogma/) — Albert Pike
+- [The Symbolism of Freemasonry](https://plato-scroll.com/scrolls/liberty/s/mackey-symbolism-of-freemasonry/) — Albert G. Mackey
+- [The Principles of Masonic Law](https://plato-scroll.com/scrolls/liberty/s/mackey-principles-of-masonic-law/) — Albert G. Mackey
+- [The Builders: A Story and Study of Masonry](https://plato-scroll.com/scrolls/liberty/s/newton-the-builders/) — Joseph Fort Newton
+- [Masonic Monitor](https://plato-scroll.com/scrolls/liberty/s/thornburgh-masonic-monitor/) — George Thornburgh
+- [Washington’s Masonic Correspondence](https://plato-scroll.com/scrolls/liberty/s/washington-masonic-correspondence/) — George Washington
+- [Salem Witchcraft](https://plato-scroll.com/scrolls/liberty/s/upham-salem-witchcraft/) — Charles W. Upham
+- [The Iroquois Book of Rites](https://plato-scroll.com/scrolls/liberty/s/iroquois-book-of-rites/) — The Iroquois League
+- [Myths of the Cherokee](https://plato-scroll.com/scrolls/liberty/s/cherokee-myths/) — The Cherokee
+- [The Sacred Formulas of the Cherokees](https://plato-scroll.com/scrolls/liberty/s/cherokee-sacred-formulas/) — The Cherokee
+- [Algonquin Legends of New England](https://plato-scroll.com/scrolls/liberty/s/algonquin-legends/) — The Algonquin
+- [The Midē’wiwin](https://plato-scroll.com/scrolls/liberty/s/midewiwin/) — The Ojibwa
+- [The Myth of Hiawatha](https://plato-scroll.com/scrolls/liberty/s/schoolcraft-hiawatha/) — The Ojibwa
+- [The Walam Olum and the Lenape Legends](https://plato-scroll.com/scrolls/liberty/s/lenape-walam-olum/) — The Lenape
+- [Myths and Legends of the Sioux](https://plato-scroll.com/scrolls/liberty/s/sioux-myths/) — The Sioux
+- [Old Indian Legends](https://plato-scroll.com/scrolls/liberty/s/old-indian-legends/) — Zitkala-Ša
+- [Navaho Legends](https://plato-scroll.com/scrolls/liberty/s/navaho-legends/) — The Navaho
+- [The Unwritten Literature of the Hopi](https://plato-scroll.com/scrolls/liberty/s/hopi-unwritten-literature/) — The Hopi
+- [Outlines of Zuñi Creation Myths](https://plato-scroll.com/scrolls/liberty/s/zuni-creation-myths/) — The Zuñi
+- [Zuñi Folk Tales](https://plato-scroll.com/scrolls/liberty/s/zuni-folk-tales/) — The Zuñi
+- [Tlingit Myths and Texts](https://plato-scroll.com/scrolls/liberty/s/tlingit-myths/) — The Tlingit

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download — Plato Scroll</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;min-height:100vh;background:#1a1222;color:#f0e7d6;font-family:'EB Garamond',Georgia,serif;display:flex;align-items:center;justify-content:center}
+main{max-width:30rem;padding:2rem 1.4rem;text-align:center}
+img.logo{width:72px;height:72px;border-radius:16px;box-shadow:0 0 0 2px #c9a84c}
+h1{font-family:Cinzel,serif;font-weight:600;letter-spacing:.08em;font-size:1.5rem;margin:1rem 0 .3rem}
+p{font-size:1.08rem;line-height:1.45;margin:.5rem 0}
+.sub{color:#c9bfa8;font-style:italic}
+a.btn{display:inline-block;margin:1.2rem 0 .4rem;background:#9b761e;color:#fff;text-decoration:none;font-size:1.15rem;padding:.8rem 1.6rem;border-radius:10px;border:1px solid #c9a84c}
+ol{text-align:left;margin:1.2rem auto 0;padding-left:1.3rem;color:#e6dcc8;line-height:1.5}
+.back{display:inline-block;margin-top:1.6rem;color:#c9a84c}
+.err{color:#e8a0a0}
+</style><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3ad4766ab37745179124befd44dd26d6"}'></script><!-- End Cloudflare Web Analytics --></head>
+<body><main>
+<img class="logo" src="/img/icon-192.png" alt="">
+<h1 id="t">Plato Scroll</h1>
+<p class="sub" id="s">Your download is starting…</p>
+<a class="btn" id="b" href="/">Download</a>
+<p class="sub" id="z"></p>
+<ol id="steps" hidden></ol>
+<a class="back" href="/plato-scroll">← Back to the library</a>
+</main>
+<script>
+(function(){
+  /* Files live on Cloudflare R2. Links go straight to the host: no service worker, no download attribute, no redirect. */
+  var HOST='https://pub-43bb77ac7d57446ab3138be6001e687b.r2.dev/latest/';
+  var F={
+    'plato-scroll.apk':['for Android','148 MB',['When the download finishes, tap the notification or open Chrome ⋮ → Downloads → plato-scroll.apk.','If Android asks, allow Chrome to install unknown apps, then tap Install.','Already have Plato Scroll? This installs over it and keeps your bookmarks.']],
+    'PlatoScroll-Setup.exe':['for Windows','153 MB',['Open PlatoScroll-Setup.exe from your Downloads.','If Windows SmartScreen appears, choose More info → Run anyway.','Start Plato Scroll from the Start menu or the desktop shortcut.']],
+    'PlatoScroll.deb':['for Linux (.deb)','151 MB',['Install with: sudo apt install ./PlatoScroll.deb','Start it from your applications menu, or run platoscroll.']],
+    'PlatoScroll.tar.gz':['for Linux (portable)','151 MB',['Extract: tar xzf PlatoScroll.tar.gz','Run ./plato-scroll/PlatoScroll']],
+    'plato-scroll-library.zip':['— every text as PDF and EPUB','668 MB',['Unzip it to find a pdfs and an epubs folder, one subfolder per author.']]
+  };
+  var f=(new URLSearchParams(location.search)).get('f')||'', d=F[f];
+  var t=document.getElementById('t'),s=document.getElementById('s'),b=document.getElementById('b'),z=document.getElementById('z'),ol=document.getElementById('steps');
+  if(!d){s.className='err';s.textContent='That download was not found.';b.href='/plato-scroll';b.textContent='Open the library';return;}
+  var url=HOST+f;
+  t.textContent='Plato Scroll '+d[0];
+  b.href=url;b.textContent='Download again';
+  z.textContent=f+' · '+d[1]+'. If nothing happens within a few seconds, tap the button.';
+  d[2].forEach(function(x){var li=document.createElement('li');li.textContent=x;ol.appendChild(li)});ol.hidden=false;
+  setTimeout(function(){location.href=url;},500);
+})();
+</script>
+</body></html>

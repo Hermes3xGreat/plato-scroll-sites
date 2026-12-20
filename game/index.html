@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Super Philosophy Smack Down — play free in your browser or install</title>
+<meta name="description" content="A 3D fighting game of the ancient philosophers: twelve fighters from Thales to Marcus Aurelius, story mode, versus, online play and training. Play free in the browser, install on Windows, or add it to your phone.">
+<link rel="canonical" href="https://plato-scroll.com/game/">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0a111b">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Plato Scroll">
+<meta property="og:title" content="Super Philosophy Smack Down">
+<meta property="og:description" content="Twelve philosophers. No consensus. A free 3D fighting game — play in the browser or install on PC.">
+<meta property="og:url" content="https://plato-scroll.com/game/">
+<meta property="og:image" content="https://plato-scroll.com/og/smackdown.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Hermes_3xGreat">
+<meta name="twitter:creator" content="@Hermes_3xGreat">
+<meta property="og:image:alt" content="Super Philosophy Smack Down: the logo and five of the philosopher fighters">
+<meta name="twitter:title" content="Super Philosophy Smack Down">
+<meta name="twitter:description" content="Twelve philosophers. No consensus. A free 3D fighting game — play in the browser or install on PC.">
+<meta name="twitter:image" content="https://plato-scroll.com/og/smackdown.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a111b;--panel:#0f1824;--gold:#d6b777;--gold2:#a37d42;--pale:#f2e7ce;--muted:#b0ad9e;--line:rgba(214,183,119,.3)}
+*{box-sizing:border-box}
+html{background:var(--ink)}
+body{margin:0;background:radial-gradient(1200px 600px at 70% 10%,rgba(40,120,130,.25),transparent 60%),var(--ink);color:var(--pale);font-family:'EB Garamond',Georgia,serif;font-size:18px;line-height:1.55}
+a{color:var(--gold)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.top a{font-family:'Cinzel',serif;font-size:.8rem;letter-spacing:.12em;text-decoration:none;color:var(--muted)}
+.top a:hover{color:var(--gold)}
+.top a.back{display:inline-flex;align-items:center;gap:8px;color:var(--pale);border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:rgba(15,24,36,.9)}
+.top a.back:hover{border-color:var(--gold)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:center;padding:10px 0 34px}
+.hero img.logo{width:100%;height:auto;display:block;filter:drop-shadow(0 12px 30px rgba(0,0,0,.6))}
+.eyebrow{font-family:'Cinzel',serif;letter-spacing:.2em;font-size:.72rem;color:var(--gold)}
+h1{font-family:'Cinzel',serif;font-weight:600;font-size:1.9rem;line-height:1.2;margin:.3em 0 .4em;letter-spacing:.03em}
+.lead{color:#e4dac4;margin:0 0 20px}
+.actions{display:flex;flex-direction:column;gap:10px}
+.btn{display:flex;align-items:center;gap:12px;padding:13px 18px;border-radius:12px;border:1px solid var(--line);background:rgba(15,24,36,.9);color:var(--pale);text-decoration:none;font-family:'Cinzel',serif;font-size:.95rem;letter-spacing:.05em;cursor:pointer}
+.btn small{display:block;font-family:'EB Garamond',serif;font-size:.8rem;letter-spacing:0;color:var(--muted);text-transform:none}
+.btn:hover{border-color:var(--gold)}
+.btn.primary{background:linear-gradient(125deg,#d1b175,#a37d42);color:#151d24;border-color:#e8cca0}
+.btn.primary small{color:#2c2418}
+.btn .ic{font-size:1.25rem;width:26px;text-align:center}
+.btn[hidden]{display:none}
+.note{font-size:.85rem;color:var(--muted);margin-top:6px}
+.shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.5);margin:6px 0 34px}
+.shot img{width:100%;display:block}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:34px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 18px 14px}
+.card h2{font-family:'Cinzel',serif;font-size:.95rem;letter-spacing:.1em;color:var(--gold);margin:0 0 8px;font-weight:600}
+.card p,.card li{font-size:.95rem;color:#e4dac4}
+.card ul{margin:0;padding-left:1.1em}
+.roster{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.roster span{font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.06em;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--pale)}
+kbd{font-family:inherit;font-size:.82rem;border:1px solid var(--line);border-radius:5px;padding:0 5px;background:#162232}
+#ios-help{display:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:.92rem}
+footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:.85rem;color:var(--muted);display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+@media (max-width:820px){.hero{grid-template-columns:1fr;gap:18px}.grid{grid-template-columns:1fr}h1{font-size:1.5rem}}
+</style>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3ad4766ab37745179124befd44dd26d6"}'></script><!-- End Cloudflare Web Analytics --></head>
+<body>
+<div class="wrap">
+  <div class="top"><a class='back' href='/plato-scroll'>‹ Back to Plato Scroll</a><a href="https://x.com/Hermes_3xGreat" target="_blank" rel="noopener">@Hermes_3xGreat</a></div>
+  <section class="hero">
+    <img class="logo" src="cover.jpg" alt="Super Philosophy Smack Down" width="880" height="586">
+    <div>
+      <div class="eyebrow">An argument worth fighting for · v0.30</div>
+      <h1>Super Philosophy Smack Down</h1>
+      <p class="lead">Twelve philosophers. No consensus. A free 3D fighting game of the ancient thinkers — story mode through the Golden Chain, versus the computer, two players on one screen, online matches and a training room.</p>
+      <div class="actions">
+        <a class='btn primary' href='/game/play'><span class="ic">▶</span><span>Play now<small>Free in your browser — nothing to install (about 30 MB to load)</small></span></a>
+        <a class="btn" id="pc-btn" href="SuperPhilosophySmackDown-Setup.exe" download><span class="ic">⬇</span><span>Install for Windows<small>Setup · 25 MB · opens in its own window, plays offline</small></span></a>
+        <button class="btn" id="app-btn" type="button" hidden><span class="ic">📲</span><span>Install as an app<small>Adds the game to this device, full screen and offline</small></span></button>
+        <button class="btn" id="ios-btn" type="button" hidden><span class="ic">📱</span><span>Add to your iPhone or iPad<small>Play full screen from the home screen</small></span></button>
+      </div>
+      <div id="ios-help">In <b>Safari</b>, open <a href='/game/play'>the game</a>, tap the <b>Share</b> button, then <b>Add to Home Screen</b>.</div>
+      <p class="note">Windows may show “Windows protected your PC” for a new download: choose <b>More info → Run anyway</b>.</p>
+    </div>
+  </section>
+
+  <div class="shot"><img src="screen.jpg" alt="The title screen: menu and the roster" width="1280" height="720" loading="lazy"></div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>The roster</h2>
+      <p>From Miletus to Rome, each with a fighting style drawn from their thought.</p>
+      <div class="roster"><span>Thales</span><span>Parmenides</span><span>Pythagoras</span><span>Heraclitus</span><span>Socrates</span><span>Plato</span><span>Aristotle</span><span>Epicurus</span><span>Plotinus</span><span>Julian</span><span>Marcus Aurelius</span><span>Thoth</span></div>
+    </div>
+    <div class="card">
+      <h2>Controllers</h2>
+      <ul>
+        <li>Xbox, PlayStation (DualShock&nbsp;4, DualSense, PS3), Switch Pro and Joy-Con, 8BitDo</li>
+        <li>GameCube pads through a Mayflash-style USB adapter</li>
+        <li>PS1/PS2 and SNES-style USB adapters and pads</li>
+        <li>Anything else: <b>Settings → Controller Setup → Set up controller layout</b>, or hold <b>Select + Start</b></li>
+      </ul>
+      <p class="note">Two controllers for local versus. Button prompts follow your pad.</p>
+    </div>
+    <div class="card">
+      <h2>Also plays with</h2>
+      <ul>
+        <li>Keyboard: move with <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>, attack with <kbd>J</kbd> <kbd>K</kbd> <kbd>U</kbd> <kbd>I</kbd></li>
+        <li>Touch controls on phones and tablets</li>
+        <li>Any current browser with WebGL 2: Chrome, Edge, Firefox, Safari</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer><span>Super Philosophy Smack Down · by Mitchell J. Cizek</span><span><a href='/plato-scroll'>Read the philosophers themselves in Plato Scroll ›</a></span></footer>
+</div>
+<script>
+(function () {
+  var deferred = null, app = document.getElementById("app-btn"), ios = document.getElementById("ios-btn");
+  addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; app.hidden = false; });
+  addEventListener("appinstalled", function () { app.hidden = true; });
+  app.onclick = function () { if (!deferred) return; deferred.prompt(); deferred.userChoice.then(function () { deferred = null; app.hidden = true; }); };
+  var ua = navigator.userAgent || "", isIOS = /iphone|ipad|ipod/i.test(ua) || (/mac/i.test(navigator.platform) && navigator.maxTouchPoints > 1);
+  if (isIOS && !navigator.standalone) { ios.hidden = false; ios.onclick = function () { var h = document.getElementById("ios-help"); h.style.display = h.style.display === "block" ? "none" : "block"; }; }
+  /* the Windows setup is for Windows; elsewhere it stays but goes below the app install */
+  var win = /windows/i.test(ua);
+  if (!win) { var pc = document.getElementById("pc-btn"); pc.parentNode.appendChild(pc); }
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js", { scope: "./" }).catch(function () {});
+})();
+</script>
+</body>
+</html>
