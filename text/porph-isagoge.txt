@@ -1,6 +1,6 @@
 Isagoge (Introduction) — Porphyry
 =================================
-Translation/edition: Thomas Taylor
+Translation/edition: Octavius Freire Owen (1853)
 Language: English
 Read in Plato Scroll: https://plato-scroll.com/s/porph-isagoge/
 This file: https://plato-scroll.com/text/porph-isagoge.txt

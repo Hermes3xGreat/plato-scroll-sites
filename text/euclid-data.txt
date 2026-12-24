@@ -1,14 +1,14 @@
 Data — Euclid
 =============
 ΔΕΔΟΜΕΝΑ
-Translation/edition: Thomas L. Heath
+Translation/edition: Robert Simson (1830)
 Language: English
 Read in Plato Scroll: https://plato-scroll.com/s/euclid-data/
 This file: https://plato-scroll.com/text/euclid-data.txt
 Sources and licences: https://plato-scroll.com/attribution.html
 Numbers in [brackets] are the edition's reference loci (Stephanus, Bekker, book.line, page...). Superscript numerals refer to the Notes at the end.
 
-The Data (Δεδομένα) — Euclid’s companion to the Elements, treating what is “given” in a geometrical problem and what may therefore be determined from it. Translation by Thomas L. Heath.
+The Data (Δεδομένα) — Euclid’s companion to the Elements, treating what is “given” in a geometrical problem and what may therefore be determined from it. Translation by Robert Simson.
 
 ## Data
 

@@ -5,7 +5,7 @@ Language: Ancient Greek
 Read in Plato Scroll: https://plato-scroll.com/s/constitution-of-sparta/
 This file: https://plato-scroll.com/text/constitution-of-sparta-b.txt
 Other editions of this work:
-  - H. G. Dakyns: https://plato-scroll.com/text/constitution-of-sparta.txt
+  - E. C. Marchant: https://plato-scroll.com/text/constitution-of-sparta.txt
 Sources and licences: https://plato-scroll.com/attribution.html
 Numbers in [brackets] are the edition's reference loci (Stephanus, Bekker, book.line, page...). Superscript numerals refer to the Notes at the end.
 

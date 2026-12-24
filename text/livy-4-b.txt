@@ -6,7 +6,7 @@ Language: Latin
 Read in Plato Scroll: https://plato-scroll.com/s/livy-4/
 This file: https://plato-scroll.com/text/livy-4-b.txt
 Other editions of this work:
-  - Rev. Canon Roberts (1912): https://plato-scroll.com/text/livy-4.txt
+  - Cyrus Edmonds and William A. McDevitte (1850): https://plato-scroll.com/text/livy-4.txt
 Sources and licences: https://plato-scroll.com/attribution.html
 Numbers in [brackets] are the edition's reference loci (Stephanus, Bekker, book.line, page...). Superscript numerals refer to the Notes at the end.
 

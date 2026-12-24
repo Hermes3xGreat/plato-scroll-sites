@@ -1,0 +1,1514 @@
+# Redirects: installers and per-work PDFs/EPUBs live on Cloudflare R2.
+# To move hosts later, edit only these three rules (and get.html).
+# corrected copies of PDFs and EPUBs (translator credits, 2026-12-23); remove once R2 has them
+[[redirects]]
+  from = "/files/pdfs/Livy/The-History-of-Rome-Books-1-5.pdf"
+  to = "/fixed/Livy/The-History-of-Rome-Books-1-5.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Livy/The-History-of-Rome-Books-1-5.epub"
+  to = "/fixed/Livy/The-History-of-Rome-Books-1-5.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Livy/The-History-of-Rome-Books-6-10.pdf"
+  to = "/fixed/Livy/The-History-of-Rome-Books-6-10.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Livy/The-History-of-Rome-Books-6-10.epub"
+  to = "/fixed/Livy/The-History-of-Rome-Books-6-10.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Livy/The-History-of-Rome-Books-21-30.pdf"
+  to = "/fixed/Livy/The-History-of-Rome-Books-21-30.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Livy/The-History-of-Rome-Books-21-30.epub"
+  to = "/fixed/Livy/The-History-of-Rome-Books-21-30.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Livy/The-History-of-Rome-Books-31-40.pdf"
+  to = "/fixed/Livy/The-History-of-Rome-Books-31-40.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Livy/The-History-of-Rome-Books-31-40.epub"
+  to = "/fixed/Livy/The-History-of-Rome-Books-31-40.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Livy/The-History-of-Rome-Books-41-45.pdf"
+  to = "/fixed/Livy/The-History-of-Rome-Books-41-45.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Livy/The-History-of-Rome-Books-41-45.epub"
+  to = "/fixed/Livy/The-History-of-Rome-Books-41-45.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Porphyry/Life-of-Plotinus.pdf"
+  to = "/fixed/Porphyry/Life-of-Plotinus.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Porphyry/Life-of-Plotinus.epub"
+  to = "/fixed/Porphyry/Life-of-Plotinus.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Porphyry/Life-of-Pythagoras.pdf"
+  to = "/fixed/Porphyry/Life-of-Pythagoras.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Porphyry/Life-of-Pythagoras.epub"
+  to = "/fixed/Porphyry/Life-of-Pythagoras.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Porphyry/Isagoge-Introduction.pdf"
+  to = "/fixed/Porphyry/Isagoge-Introduction.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Porphyry/Isagoge-Introduction.epub"
+  to = "/fixed/Porphyry/Isagoge-Introduction.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Porphyry/On-the-Faculties-of-the-Soul.pdf"
+  to = "/fixed/Porphyry/On-the-Faculties-of-the-Soul.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Porphyry/On-the-Faculties-of-the-Soul.epub"
+  to = "/fixed/Porphyry/On-the-Faculties-of-the-Soul.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Porphyry/Letter-to-Marcella.pdf"
+  to = "/fixed/Porphyry/Letter-to-Marcella.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Porphyry/Letter-to-Marcella.epub"
+  to = "/fixed/Porphyry/Letter-to-Marcella.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Iamblichus/Protrepticus-Exhortation-to-Philosophy.pdf"
+  to = "/fixed/Iamblichus/Protrepticus-Exhortation-to-Philosophy.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Iamblichus/Protrepticus-Exhortation-to-Philosophy.epub"
+  to = "/fixed/Iamblichus/Protrepticus-Exhortation-to-Philosophy.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Iamblichus/Fragments-The-Golden-Verses.pdf"
+  to = "/fixed/Iamblichus/Fragments-The-Golden-Verses.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Iamblichus/Fragments-The-Golden-Verses.epub"
+  to = "/fixed/Iamblichus/Fragments-The-Golden-Verses.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Proclus/Elements-of-Physics.pdf"
+  to = "/fixed/Proclus/Elements-of-Physics.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Proclus/Elements-of-Physics.epub"
+  to = "/fixed/Proclus/Elements-of-Physics.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Euclid/Data.pdf"
+  to = "/fixed/Euclid/Data.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Euclid/Data.epub"
+  to = "/fixed/Euclid/Data.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Euclid/Optics.pdf"
+  to = "/fixed/Euclid/Optics.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Euclid/Optics.epub"
+  to = "/fixed/Euclid/Optics.epub"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/Xenophon/Constitution-of-Sparta.pdf"
+  to = "/fixed/Xenophon/Constitution-of-Sparta.pdf"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/Xenophon/Constitution-of-Sparta.epub"
+  to = "/fixed/Xenophon/Constitution-of-Sparta.epub"
+  status = 200
+  force = true
+
+# end corrected
+
+[[redirects]]
+  from = "/encyclopedia/the-academy"
+  to = "/encyclopedia/academy"
+  status = 301
+
+[[redirects]]
+  from = "/encyclopedia/the-academy.html"
+  to = "/encyclopedia/academy"
+  status = 301
+
+[[redirects]]
+  from = "/encyclopedia/on-first-principles"
+  to = "/encyclopedia/de-principiis"
+  status = 301
+
+[[redirects]]
+  from = "/encyclopedia/on-first-principles.html"
+  to = "/encyclopedia/de-principiis"
+  status = 301
+
+[[redirects]]
+  from = "/download/*"
+  to = "https://pub-43bb77ac7d57446ab3138be6001e687b.r2.dev/latest/:splat"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/files/pdfs/*"
+  to = "https://pub-43bb77ac7d57446ab3138be6001e687b.r2.dev/pdfs/:splat"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/files/epubs/*"
+  to = "https://pub-43bb77ac7d57446ab3138be6001e687b.r2.dev/epubs/:splat"
+  status = 302
+  force = true
+
+# One page per author: /authors/<name> now lives in the Encyclopedia.
+[[redirects]]
+  from = "/authors"
+  to = "/encyclopedia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aeschines"
+  to = "/encyclopedia/aeschines"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aeschines.html"
+  to = "/encyclopedia/aeschines"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aeschylus"
+  to = "/encyclopedia/aeschylus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aeschylus.html"
+  to = "/encyclopedia/aeschylus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aesop"
+  to = "/encyclopedia/aesop"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aesop.html"
+  to = "/encyclopedia/aesop"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/al-farabi"
+  to = "/encyclopedia/al-farabi"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/al-farabi.html"
+  to = "/encyclopedia/al-farabi"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/alcinous"
+  to = "/encyclopedia/alcinous"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/alcinous.html"
+  to = "/encyclopedia/alcinous"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/ammianus-marcellinus"
+  to = "/encyclopedia/ammianus-marcellinus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/ammianus-marcellinus.html"
+  to = "/encyclopedia/ammianus-marcellinus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/anacreon"
+  to = "/encyclopedia/anacreon"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/anacreon.html"
+  to = "/encyclopedia/anacreon"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/anaxagoras"
+  to = "/encyclopedia/anaxagoras"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/anaxagoras.html"
+  to = "/encyclopedia/anaxagoras"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/anaximander"
+  to = "/encyclopedia/anaximander"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/anaximander.html"
+  to = "/encyclopedia/anaximander"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/anaximenes"
+  to = "/encyclopedia/anaximenes"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/anaximenes.html"
+  to = "/encyclopedia/anaximenes"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/ancient-egypt"
+  to = "/encyclopedia/ancient-egypt"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/ancient-egypt.html"
+  to = "/encyclopedia/ancient-egypt"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/apollo"
+  to = "/encyclopedia/apollo"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/apollo.html"
+  to = "/encyclopedia/apollo"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/apollodorus"
+  to = "/encyclopedia/apollodorus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/apollodorus.html"
+  to = "/encyclopedia/apollodorus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/apollonius-rhodius"
+  to = "/encyclopedia/apollonius-rhodius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/apollonius-rhodius.html"
+  to = "/encyclopedia/apollonius-rhodius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/appian"
+  to = "/encyclopedia/appian"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/appian.html"
+  to = "/encyclopedia/appian"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/apuleius"
+  to = "/encyclopedia/apuleius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/apuleius.html"
+  to = "/encyclopedia/apuleius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aratus"
+  to = "/encyclopedia/aratus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aratus.html"
+  to = "/encyclopedia/aratus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/archilochus"
+  to = "/encyclopedia/archilochus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/archilochus.html"
+  to = "/encyclopedia/archilochus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/archimedes"
+  to = "/encyclopedia/archimedes"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/archimedes.html"
+  to = "/encyclopedia/archimedes"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/archytas"
+  to = "/encyclopedia/archytas"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/archytas.html"
+  to = "/encyclopedia/archytas"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aristophanes"
+  to = "/encyclopedia/aristophanes"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aristophanes.html"
+  to = "/encyclopedia/aristophanes"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aristotle"
+  to = "/encyclopedia/aristotle"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aristotle.html"
+  to = "/encyclopedia/aristotle"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aristoxenus"
+  to = "/encyclopedia/aristoxenus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/aristoxenus.html"
+  to = "/encyclopedia/aristoxenus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/arrian"
+  to = "/encyclopedia/arrian"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/arrian.html"
+  to = "/encyclopedia/arrian"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/boethius"
+  to = "/encyclopedia/boethius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/boethius.html"
+  to = "/encyclopedia/boethius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/callimachus"
+  to = "/encyclopedia/callimachus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/callimachus.html"
+  to = "/encyclopedia/callimachus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/cassius-dio"
+  to = "/encyclopedia/cassius-dio"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/cassius-dio.html"
+  to = "/encyclopedia/cassius-dio"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/catullus"
+  to = "/encyclopedia/catullus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/catullus.html"
+  to = "/encyclopedia/catullus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/cicero"
+  to = "/encyclopedia/cicero"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/cicero.html"
+  to = "/encyclopedia/cicero"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/cleanthes"
+  to = "/encyclopedia/cleanthes"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/cleanthes.html"
+  to = "/encyclopedia/cleanthes"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/cornelius-agrippa"
+  to = "/encyclopedia/agrippa"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/cornelius-agrippa.html"
+  to = "/encyclopedia/agrippa"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/damascius"
+  to = "/encyclopedia/damascius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/damascius.html"
+  to = "/encyclopedia/damascius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/democritus"
+  to = "/encyclopedia/democritus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/democritus.html"
+  to = "/encyclopedia/democritus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/demosthenes"
+  to = "/encyclopedia/demosthenes"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/demosthenes.html"
+  to = "/encyclopedia/demosthenes"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/dio-chrysostom"
+  to = "/encyclopedia/dio-chrysostom"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/dio-chrysostom.html"
+  to = "/encyclopedia/dio-chrysostom"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/diodorus-siculus"
+  to = "/encyclopedia/diodorus-siculus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/diodorus-siculus.html"
+  to = "/encyclopedia/diodorus-siculus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/diogenes-laertius"
+  to = "/encyclopedia/diogenes-laertius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/diogenes-laertius.html"
+  to = "/encyclopedia/diogenes-laertius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/diogenes-of-apollonia"
+  to = "/encyclopedia/diogenes-of-apollonia"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/diogenes-of-apollonia.html"
+  to = "/encyclopedia/diogenes-of-apollonia"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/dionysius-thrax"
+  to = "/encyclopedia/dionysius-thrax"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/dionysius-thrax.html"
+  to = "/encyclopedia/dionysius-thrax"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/donatus"
+  to = "/encyclopedia/donatus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/donatus.html"
+  to = "/encyclopedia/donatus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/empedocles"
+  to = "/encyclopedia/empedocles"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/empedocles.html"
+  to = "/encyclopedia/empedocles"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/epictetus"
+  to = "/encyclopedia/epictetus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/epictetus.html"
+  to = "/encyclopedia/epictetus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/epicurus"
+  to = "/encyclopedia/epicurus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/epicurus.html"
+  to = "/encyclopedia/epicurus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/euclid"
+  to = "/encyclopedia/euclid"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/euclid.html"
+  to = "/encyclopedia/euclid"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/euripides"
+  to = "/encyclopedia/euripides"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/euripides.html"
+  to = "/encyclopedia/euripides"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/galen"
+  to = "/encyclopedia/galen"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/galen.html"
+  to = "/encyclopedia/galen"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/giordano-bruno"
+  to = "/encyclopedia/bruno"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/giordano-bruno.html"
+  to = "/encyclopedia/bruno"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/heraclitus"
+  to = "/encyclopedia/heraclitus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/heraclitus.html"
+  to = "/encyclopedia/heraclitus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/hermes-trismegistus"
+  to = "/encyclopedia/hermes-trismegistus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/hermes-trismegistus.html"
+  to = "/encyclopedia/hermes-trismegistus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/herodotus"
+  to = "/encyclopedia/herodotus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/herodotus.html"
+  to = "/encyclopedia/herodotus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/hesiod"
+  to = "/encyclopedia/hesiod"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/hesiod.html"
+  to = "/encyclopedia/hesiod"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/hierocles"
+  to = "/encyclopedia/hierocles"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/hierocles.html"
+  to = "/encyclopedia/hierocles"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/hippocrates"
+  to = "/encyclopedia/hippocrates"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/hippocrates.html"
+  to = "/encyclopedia/hippocrates"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/homer"
+  to = "/encyclopedia/homer"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/homer.html"
+  to = "/encyclopedia/homer"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/horace"
+  to = "/encyclopedia/horace"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/horace.html"
+  to = "/encyclopedia/horace"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/iamblichus"
+  to = "/encyclopedia/iamblichus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/iamblichus.html"
+  to = "/encyclopedia/iamblichus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/ibycus"
+  to = "/encyclopedia/ibycus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/ibycus.html"
+  to = "/encyclopedia/ibycus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/isocrates"
+  to = "/encyclopedia/isocrates"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/isocrates.html"
+  to = "/encyclopedia/isocrates"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/josephus"
+  to = "/encyclopedia/josephus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/josephus.html"
+  to = "/encyclopedia/josephus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/julian"
+  to = "/encyclopedia/julian"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/julian.html"
+  to = "/encyclopedia/julian"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/julius-caesar"
+  to = "/encyclopedia/julius-caesar"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/julius-caesar.html"
+  to = "/encyclopedia/julius-caesar"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/livy"
+  to = "/encyclopedia/livy"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/livy.html"
+  to = "/encyclopedia/livy"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/lucian"
+  to = "/encyclopedia/lucian"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/lucian.html"
+  to = "/encyclopedia/lucian"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/lucretius"
+  to = "/encyclopedia/lucretius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/lucretius.html"
+  to = "/encyclopedia/lucretius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/lysias"
+  to = "/encyclopedia/lysias"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/lysias.html"
+  to = "/encyclopedia/lysias"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/manilius"
+  to = "/encyclopedia/manilius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/manilius.html"
+  to = "/encyclopedia/manilius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/marcus-aurelius"
+  to = "/encyclopedia/marcus-aurelius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/marcus-aurelius.html"
+  to = "/encyclopedia/marcus-aurelius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/marsilio-ficino"
+  to = "/encyclopedia/ficino"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/marsilio-ficino.html"
+  to = "/encyclopedia/ficino"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/maximus-of-tyre"
+  to = "/encyclopedia/maximus-tyre"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/maximus-of-tyre.html"
+  to = "/encyclopedia/maximus-tyre"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/melissus"
+  to = "/encyclopedia/melissus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/melissus.html"
+  to = "/encyclopedia/melissus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/nicomachus"
+  to = "/encyclopedia/nicomachus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/nicomachus.html"
+  to = "/encyclopedia/nicomachus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/nonnus"
+  to = "/encyclopedia/nonnus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/nonnus.html"
+  to = "/encyclopedia/nonnus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/numenius"
+  to = "/encyclopedia/numenius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/numenius.html"
+  to = "/encyclopedia/numenius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/ocellus-lucanus"
+  to = "/encyclopedia/ocellus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/ocellus-lucanus.html"
+  to = "/encyclopedia/ocellus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/olympiodorus"
+  to = "/encyclopedia/olympiodorus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/olympiodorus.html"
+  to = "/encyclopedia/olympiodorus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/origen"
+  to = "/encyclopedia/origen"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/origen.html"
+  to = "/encyclopedia/origen"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/orpheus"
+  to = "/encyclopedia/orpheus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/orpheus.html"
+  to = "/encyclopedia/orpheus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/ovid"
+  to = "/encyclopedia/ovid"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/ovid.html"
+  to = "/encyclopedia/ovid"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/parmenides"
+  to = "/encyclopedia/parmenides"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/parmenides.html"
+  to = "/encyclopedia/parmenides"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pausanias"
+  to = "/encyclopedia/pausanias"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pausanias.html"
+  to = "/encyclopedia/pausanias"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/philo-of-alexandria"
+  to = "/encyclopedia/philo"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/philo-of-alexandria.html"
+  to = "/encyclopedia/philo"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/philolaus"
+  to = "/encyclopedia/philolaus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/philolaus.html"
+  to = "/encyclopedia/philolaus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/philostratus"
+  to = "/encyclopedia/philostratus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/philostratus.html"
+  to = "/encyclopedia/philostratus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pico-della-mirandola"
+  to = "/encyclopedia/pico"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pico-della-mirandola.html"
+  to = "/encyclopedia/pico"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pindar"
+  to = "/encyclopedia/pindar"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pindar.html"
+  to = "/encyclopedia/pindar"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/plato"
+  to = "/encyclopedia/plato"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/plato.html"
+  to = "/encyclopedia/plato"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/plethon"
+  to = "/encyclopedia/plethon"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/plethon.html"
+  to = "/encyclopedia/plethon"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pliny-the-elder"
+  to = "/encyclopedia/pliny-the-elder"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pliny-the-elder.html"
+  to = "/encyclopedia/pliny-the-elder"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pliny-the-younger"
+  to = "/encyclopedia/pliny-the-younger"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pliny-the-younger.html"
+  to = "/encyclopedia/pliny-the-younger"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/plotinus"
+  to = "/encyclopedia/plotinus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/plotinus.html"
+  to = "/encyclopedia/plotinus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/plutarch"
+  to = "/encyclopedia/plutarch"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/plutarch.html"
+  to = "/encyclopedia/plutarch"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/polybius"
+  to = "/encyclopedia/polybius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/polybius.html"
+  to = "/encyclopedia/polybius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/porphyry"
+  to = "/encyclopedia/porphyry"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/porphyry.html"
+  to = "/encyclopedia/porphyry"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/proclus"
+  to = "/encyclopedia/proclus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/proclus.html"
+  to = "/encyclopedia/proclus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pseudo-dionysius"
+  to = "/encyclopedia/pseudo-dionysius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pseudo-dionysius.html"
+  to = "/encyclopedia/pseudo-dionysius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/ptolemy"
+  to = "/encyclopedia/ptolemy"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/ptolemy.html"
+  to = "/encyclopedia/ptolemy"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pythagoras"
+  to = "/encyclopedia/pythagoras"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pythagoras.html"
+  to = "/encyclopedia/pythagoras"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pythagoreans"
+  to = "/encyclopedia/pythagoreans"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/pythagoreans.html"
+  to = "/encyclopedia/pythagoreans"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/quintilian"
+  to = "/encyclopedia/quintilian"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/quintilian.html"
+  to = "/encyclopedia/quintilian"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/sallust"
+  to = "/encyclopedia/sallust"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/sallust.html"
+  to = "/encyclopedia/sallust"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/sallustius"
+  to = "/encyclopedia/sallustius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/sallustius.html"
+  to = "/encyclopedia/sallustius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/sappho"
+  to = "/encyclopedia/sappho"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/sappho.html"
+  to = "/encyclopedia/sappho"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/seneca"
+  to = "/encyclopedia/seneca"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/seneca.html"
+  to = "/encyclopedia/seneca"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/sextus-empiricus"
+  to = "/encyclopedia/sextus-empiricus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/sextus-empiricus.html"
+  to = "/encyclopedia/sextus-empiricus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/simonides"
+  to = "/encyclopedia/simonides"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/simonides.html"
+  to = "/encyclopedia/simonides"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/simplicius"
+  to = "/encyclopedia/simplicius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/simplicius.html"
+  to = "/encyclopedia/simplicius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/solon"
+  to = "/encyclopedia/solon"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/solon.html"
+  to = "/encyclopedia/solon"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/sophocles"
+  to = "/encyclopedia/sophocles"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/sophocles.html"
+  to = "/encyclopedia/sophocles"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/strabo"
+  to = "/encyclopedia/strabo"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/strabo.html"
+  to = "/encyclopedia/strabo"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/suetonius"
+  to = "/encyclopedia/suetonius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/suetonius.html"
+  to = "/encyclopedia/suetonius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/synesius"
+  to = "/encyclopedia/synesius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/synesius.html"
+  to = "/encyclopedia/synesius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/tacitus"
+  to = "/encyclopedia/tacitus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/tacitus.html"
+  to = "/encyclopedia/tacitus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/thales"
+  to = "/encyclopedia/thales"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/thales.html"
+  to = "/encyclopedia/thales"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/theocritus"
+  to = "/encyclopedia/theocritus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/theocritus.html"
+  to = "/encyclopedia/theocritus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/theophrastus"
+  to = "/encyclopedia/theophrastus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/theophrastus.html"
+  to = "/encyclopedia/theophrastus"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/thomas-taylor"
+  to = "/encyclopedia/taylor"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/thomas-taylor.html"
+  to = "/encyclopedia/taylor"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/thucydides"
+  to = "/encyclopedia/thucydides"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/thucydides.html"
+  to = "/encyclopedia/thucydides"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/virgil"
+  to = "/encyclopedia/virgil"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/virgil.html"
+  to = "/encyclopedia/virgil"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/vitruvius"
+  to = "/encyclopedia/vitruvius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/vitruvius.html"
+  to = "/encyclopedia/vitruvius"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/xenophanes"
+  to = "/encyclopedia/xenophanes"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/xenophanes.html"
+  to = "/encyclopedia/xenophanes"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/xenophon"
+  to = "/encyclopedia/xenophon"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/xenophon.html"
+  to = "/encyclopedia/xenophon"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/zeno-of-citium"
+  to = "/encyclopedia/zeno-citium"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/zeno-of-citium.html"
+  to = "/encyclopedia/zeno-citium"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/zeno-of-elea"
+  to = "/encyclopedia/zeno-elea"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/zeno-of-elea.html"
+  to = "/encyclopedia/zeno-elea"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/zoroaster"
+  to = "/encyclopedia/zoroaster"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/authors/zoroaster.html"
+  to = "/encyclopedia/zoroaster"
+  status = 301
+  force = true
+
+# Security headers on every response.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Caching for files that were revalidated on every visit.
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
+
+[[headers]]
+  for = "/books/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/scrolls/*/read/books/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/text/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"

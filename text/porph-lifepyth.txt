@@ -1,6 +1,6 @@
 Life of Pythagoras — Porphyry
 =============================
-Translation/edition: Thomas Taylor
+Translation/edition: Kenneth Sylvan Guthrie (1920)
 Language: English
 Read in Plato Scroll: https://plato-scroll.com/s/porph-lifepyth/
 This file: https://plato-scroll.com/text/porph-lifepyth.txt

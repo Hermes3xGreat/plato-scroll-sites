@@ -6,7 +6,7 @@ Language: Ancient Greek
 Read in Plato Scroll: https://plato-scroll.com/s/porph-marcella/
 This file: https://plato-scroll.com/text/porph-marcella-e.txt
 Other editions of this work:
-  - Thomas Taylor: https://plato-scroll.com/text/porph-marcella.txt
+  - Alice Zimmern (1896): https://plato-scroll.com/text/porph-marcella.txt
 Sources and licences: https://plato-scroll.com/attribution.html
 Numbers in [brackets] are the edition's reference loci (Stephanus, Bekker, book.line, page...). Superscript numerals refer to the Notes at the end.
 

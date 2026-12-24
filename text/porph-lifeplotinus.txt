@@ -1,6 +1,6 @@
 Life of Plotinus — Porphyry
 ===========================
-Translation/edition: Thomas Taylor
+Translation/edition: Stephen MacKenna (1917)
 Language: English
 Read in Plato Scroll: https://plato-scroll.com/s/porph-lifeplotinus/
 This file: https://plato-scroll.com/text/porph-lifeplotinus.txt

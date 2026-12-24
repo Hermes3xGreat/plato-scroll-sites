@@ -1,5 +1,5 @@
 /* Plato Scroll - offline service worker (web build only) */
-var CACHE='plato-scroll-v5.26za';
+var CACHE='plato-scroll-v5.26zb';
 var PRECACHE=['./','plato-scroll.html','library.html','texts.html','attribution.html','support.html','404.html','manifest.json'];
 self.addEventListener('install',function(e){ self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(PRECACHE).catch(function(){});})); });

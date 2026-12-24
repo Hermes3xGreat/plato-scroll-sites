@@ -1,6 +1,6 @@
 Elements of Physics — Proclus
 =============================
-Translation/edition: Thomas Taylor
+Translation/edition: Kenneth Sylvan Guthrie (1925)
 Language: English
 Read in Plato Scroll: https://plato-scroll.com/s/proclus-physics/
 This file: https://plato-scroll.com/text/proclus-physics.txt

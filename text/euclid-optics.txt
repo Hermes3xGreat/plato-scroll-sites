@@ -1,7 +1,7 @@
 Optics — Euclid
 ===============
 ΟΠΤΙΚΑ
-Translation/edition: R. C. Taliaferro
+Translation/edition: Harry Edwin Burton (1945)
 Language: English
 Read in Plato Scroll: https://plato-scroll.com/s/euclid-optics/
 This file: https://plato-scroll.com/text/euclid-optics.txt

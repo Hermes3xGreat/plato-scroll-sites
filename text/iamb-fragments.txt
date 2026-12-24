@@ -1,6 +1,6 @@
 Fragments & The Golden Verses — Iamblichus
 ==========================================
-Translation/edition: Thomas Taylor
+Translation/edition: Thomas Moore Johnson
 Language: English
 Read in Plato Scroll: https://plato-scroll.com/s/iamb-fragments/
 This file: https://plato-scroll.com/text/iamb-fragments.txt

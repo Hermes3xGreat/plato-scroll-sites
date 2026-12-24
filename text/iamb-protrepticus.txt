@@ -1,6 +1,6 @@
 Protrepticus (Exhortation to Philosophy) — Iamblichus
 =====================================================
-Translation/edition: Thomas Taylor
+Translation/edition: Thomas Moore Johnson
 Language: English
 Read in Plato Scroll: https://plato-scroll.com/s/iamb-protrepticus/
 This file: https://plato-scroll.com/text/iamb-protrepticus.txt
