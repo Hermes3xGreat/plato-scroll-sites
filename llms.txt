@@ -135,11 +135,11 @@ Sources and licences: https://plato-scroll.com/attribution.html
 
 - [Theoretic Arithmetic](https://plato-scroll.com/text/theoarith.txt): Thomas Taylor (1816) — page https://plato-scroll.com/s/theoarith/
 - [Life of Pythagoras](https://plato-scroll.com/text/iamb-lifepyth.txt): Thomas Taylor — page https://plato-scroll.com/s/iamb-lifepyth/; also [Greek text](https://plato-scroll.com/text/iamb-lifepyth-e.txt)
-- [Protrepticus (Exhortation to Philosophy)](https://plato-scroll.com/text/iamb-protrepticus.txt): Thomas Taylor — page https://plato-scroll.com/s/iamb-protrepticus/; also [Greek text](https://plato-scroll.com/text/iamb-protrepticus-e.txt)
+- [Protrepticus (Exhortation to Philosophy)](https://plato-scroll.com/text/iamb-protrepticus.txt): Thomas Moore Johnson — page https://plato-scroll.com/s/iamb-protrepticus/; also [Greek text](https://plato-scroll.com/text/iamb-protrepticus-e.txt)
 - [On the Mysteries (De Mysteriis)](https://plato-scroll.com/text/iamb-mysteries.txt): Thomas Taylor — page https://plato-scroll.com/s/iamb-mysteries/; also [Greek text](https://plato-scroll.com/text/iamb-mysteries-e.txt)
 - [On Nicomachus’ Introduction to Arithmetic](https://plato-scroll.com/text/iamb-nicomachus.txt): Claude AI — page https://plato-scroll.com/s/iamb-nicomachus/; also [Greek text](https://plato-scroll.com/text/iamb-nicomachus-e.txt)
 - [On the General Science of Mathematics](https://plato-scroll.com/text/iamb-dcms.txt): Claude AI — page https://plato-scroll.com/s/iamb-dcms/; also [Greek text](https://plato-scroll.com/text/iamb-dcms-e.txt)
-- [Fragments & The Golden Verses](https://plato-scroll.com/text/iamb-fragments.txt): Thomas Taylor — page https://plato-scroll.com/s/iamb-fragments/
+- [Fragments & The Golden Verses](https://plato-scroll.com/text/iamb-fragments.txt): Thomas Moore Johnson — page https://plato-scroll.com/s/iamb-fragments/
 
 ## Numenius
 
@@ -263,11 +263,11 @@ Sources and licences: https://plato-scroll.com/attribution.html
 
 ## Livy
 
-- [The History of Rome (Books 1–5)](https://plato-scroll.com/text/livy-1.txt): Rev. Canon Roberts (1912) — page https://plato-scroll.com/s/livy-1/; also [Latin text](https://plato-scroll.com/text/livy-1-b.txt)
-- [The History of Rome (Books 6–10)](https://plato-scroll.com/text/livy-2.txt): Rev. Canon Roberts (1912) — page https://plato-scroll.com/s/livy-2/; also [Latin text](https://plato-scroll.com/text/livy-2-b.txt)
-- [The History of Rome (Books 21–30)](https://plato-scroll.com/text/livy-3.txt): Rev. Canon Roberts (1912) — page https://plato-scroll.com/s/livy-3/; also [Latin text](https://plato-scroll.com/text/livy-3-b.txt)
-- [The History of Rome (Books 31–40)](https://plato-scroll.com/text/livy-4.txt): Rev. Canon Roberts (1912) — page https://plato-scroll.com/s/livy-4/; also [Latin text](https://plato-scroll.com/text/livy-4-b.txt)
-- [The History of Rome (Books 41–45)](https://plato-scroll.com/text/livy-5.txt): Rev. Canon Roberts (1912) — page https://plato-scroll.com/s/livy-5/; also [Latin text](https://plato-scroll.com/text/livy-5-b.txt)
+- [The History of Rome (Books 1–5)](https://plato-scroll.com/text/livy-1.txt): B. O. Foster — page https://plato-scroll.com/s/livy-1/; also [Latin text](https://plato-scroll.com/text/livy-1-b.txt)
+- [The History of Rome (Books 6–10)](https://plato-scroll.com/text/livy-2.txt): B. O. Foster — page https://plato-scroll.com/s/livy-2/; also [Latin text](https://plato-scroll.com/text/livy-2-b.txt)
+- [The History of Rome (Books 21–30)](https://plato-scroll.com/text/livy-3.txt): B. O. Foster; D. Spillan and Cyrus Edmonds — page https://plato-scroll.com/s/livy-3/; also [Latin text](https://plato-scroll.com/text/livy-3-b.txt)
+- [The History of Rome (Books 31–40)](https://plato-scroll.com/text/livy-4.txt): Cyrus Edmonds and William A. McDevitte (1850) — page https://plato-scroll.com/s/livy-4/; also [Latin text](https://plato-scroll.com/text/livy-4-b.txt)
+- [The History of Rome (Books 41–45)](https://plato-scroll.com/text/livy-5.txt): William A. McDevitte (1850) — page https://plato-scroll.com/s/livy-5/; also [Latin text](https://plato-scroll.com/text/livy-5-b.txt)
 
 ## Strabo
 
@@ -323,15 +323,15 @@ Sources and licences: https://plato-scroll.com/attribution.html
 
 ## Porphyry
 
-- [Life of Plotinus](https://plato-scroll.com/text/porph-lifeplotinus.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-lifeplotinus/
-- [Life of Pythagoras](https://plato-scroll.com/text/porph-lifepyth.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-lifepyth/; also [Greek text](https://plato-scroll.com/text/porph-lifepyth-e.txt)
-- [Isagoge (Introduction)](https://plato-scroll.com/text/porph-isagoge.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-isagoge/; also [Greek text](https://plato-scroll.com/text/porph-isagoge-e.txt)
-- [On the Faculties of the Soul](https://plato-scroll.com/text/porph-faculties.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-faculties/
+- [Life of Plotinus](https://plato-scroll.com/text/porph-lifeplotinus.txt): Stephen MacKenna (1917) — page https://plato-scroll.com/s/porph-lifeplotinus/
+- [Life of Pythagoras](https://plato-scroll.com/text/porph-lifepyth.txt): Kenneth Sylvan Guthrie (1920) — page https://plato-scroll.com/s/porph-lifepyth/; also [Greek text](https://plato-scroll.com/text/porph-lifepyth-e.txt)
+- [Isagoge (Introduction)](https://plato-scroll.com/text/porph-isagoge.txt): Octavius Freire Owen (1853) — page https://plato-scroll.com/s/porph-isagoge/; also [Greek text](https://plato-scroll.com/text/porph-isagoge-e.txt)
+- [On the Faculties of the Soul](https://plato-scroll.com/text/porph-faculties.txt): Kenneth Sylvan Guthrie (1920) — page https://plato-scroll.com/s/porph-faculties/
 - [Against the Christians](https://plato-scroll.com/text/porph-christians.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-christians/
 - [On the Cave of the Nymphs](https://plato-scroll.com/text/porph-cave.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-cave/
 - [On Abstinence from Animal Food](https://plato-scroll.com/text/porph-abstinence.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-abstinence/; also [Greek text](https://plato-scroll.com/text/porph-abstinence-e.txt)
 - [Aids to the Study of the Intelligibles](https://plato-scroll.com/text/porph-sentences.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-sentences/
-- [Letter to Marcella](https://plato-scroll.com/text/porph-marcella.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-marcella/; also [Greek text](https://plato-scroll.com/text/porph-marcella-e.txt)
+- [Letter to Marcella](https://plato-scroll.com/text/porph-marcella.txt): Alice Zimmern (1896) — page https://plato-scroll.com/s/porph-marcella/; also [Greek text](https://plato-scroll.com/text/porph-marcella-e.txt)
 - [Letter to the Egyptian Anebo](https://plato-scroll.com/text/porph-anebo.txt): Thomas Taylor — page https://plato-scroll.com/s/porph-anebo/
 
 ## Proclus
@@ -340,7 +340,7 @@ Sources and licences: https://plato-scroll.com/attribution.html
 - [Commentary on the First Alcibiades](https://plato-scroll.com/text/proclus-alcibiades.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-alcibiades/
 - [An Apology for the Fables of Homer](https://plato-scroll.com/text/proclus-homer.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-homer/
 - [Commentary on Euclid's Elements, Book I](https://plato-scroll.com/text/proclus-euclid.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-euclid/
-- [Elements of Physics](https://plato-scroll.com/text/proclus-physics.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-physics/
+- [Elements of Physics](https://plato-scroll.com/text/proclus-physics.txt): Kenneth Sylvan Guthrie (1925) — page https://plato-scroll.com/s/proclus-physics/
 - [Elements of Theology](https://plato-scroll.com/text/proclus-eltheo.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-eltheo/
 - [On the Theology of Plato](https://plato-scroll.com/text/proclus-theology.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-theology/
 - [Ten Doubts Concerning Providence](https://plato-scroll.com/text/proclus-tendoubts.txt): Thomas Taylor — page https://plato-scroll.com/s/proclus-tendoubts/
@@ -659,8 +659,8 @@ Sources and licences: https://plato-scroll.com/attribution.html
 ## Euclid
 
 - [The Elements](https://plato-scroll.com/text/euclid-elements.txt): Thomas L. Heath — page https://plato-scroll.com/s/euclid-elements/; also [Greek text](https://plato-scroll.com/text/euclid-elements-gr.txt)
-- [Data](https://plato-scroll.com/text/euclid-data.txt): Thomas L. Heath — page https://plato-scroll.com/s/euclid-data/
-- [Optics](https://plato-scroll.com/text/euclid-optics.txt): R. C. Taliaferro — page https://plato-scroll.com/s/euclid-optics/
+- [Data](https://plato-scroll.com/text/euclid-data.txt): Robert Simson (1830) — page https://plato-scroll.com/s/euclid-data/
+- [Optics](https://plato-scroll.com/text/euclid-optics.txt): Harry Edwin Burton (1945) — page https://plato-scroll.com/s/euclid-optics/
 
 ## Archimedes
 
@@ -764,7 +764,7 @@ Sources and licences: https://plato-scroll.com/attribution.html
 - [On Hunting](https://plato-scroll.com/text/on-hunting.txt): H. G. Dakyns — page https://plato-scroll.com/s/on-hunting/; also [Greek text](https://plato-scroll.com/text/on-hunting-b.txt)
 - [Hiero](https://plato-scroll.com/text/hiero.txt): H. G. Dakyns — page https://plato-scroll.com/s/hiero/; also [Greek text](https://plato-scroll.com/text/hiero-b.txt)
 - [Ways and Means](https://plato-scroll.com/text/ways-and-means.txt): H. G. Dakyns — page https://plato-scroll.com/s/ways-and-means/; also [Greek text](https://plato-scroll.com/text/ways-and-means-b.txt)
-- [Constitution of Sparta](https://plato-scroll.com/text/constitution-of-sparta.txt): H. G. Dakyns — page https://plato-scroll.com/s/constitution-of-sparta/; also [Greek text](https://plato-scroll.com/text/constitution-of-sparta-b.txt)
+- [Constitution of Sparta](https://plato-scroll.com/text/constitution-of-sparta.txt): E. C. Marchant — page https://plato-scroll.com/s/constitution-of-sparta/; also [Greek text](https://plato-scroll.com/text/constitution-of-sparta-b.txt)
 - [Constitution of Athens](https://plato-scroll.com/text/constitution-of-athens.txt): H. G. Dakyns — page https://plato-scroll.com/s/constitution-of-athens/; also [Greek text](https://plato-scroll.com/text/constitution-of-athens-b.txt)
 
 ## Theophrastus
